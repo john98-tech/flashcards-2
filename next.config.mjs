@@ -4,7 +4,7 @@ const nextConfig = {
     agentUpgrade: 'security',
     serverActions: {
       bodySizeLimit: '12mb',
-      allowedOrigins: ['*.app.github.dev'],
+      allowedOrigins: ['*.app.github.dev', '*.preview.app.github.dev'],
     },
   },
   images: {
