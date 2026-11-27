@@ -63,7 +63,7 @@ export function HomeHub({ groups, hasPaid }: Props) {
       <div className="hub-hero">
         <span className="hub-badge">Kart w Ketab</span>
         <h1 className="hub-title text-gradient" dir="rtl">ابدأ مذاكرتك</h1>
-        <p className="hub-sub" dir="rtl">كل الكروت والمواد في مكان واحد (تجربة)</p>
+        <p className="hub-sub" dir="rtl">كل الكروت والمواد في مكان واحد</p>
       </div>
       <div className="hub-grid">
         <HubCard onClick={openCards} />
