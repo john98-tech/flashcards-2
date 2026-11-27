@@ -2,7 +2,7 @@
 
 import { useCallback, useEffect, useState } from 'react'
 import Link from 'next/link'
-import { ArrowLeft, ArrowRight, FolderOpen, Layers, Lock } from 'lucide-react'
+import { ArrowLeft, ArrowRight, FolderOpen, Layers, Lock, Search } from 'lucide-react'
 import { cn } from '@/lib/utils'
 import type { DeckGroup, DeckSummary } from '@/lib/decks'
 import { demoDeckSummary, demoGroup } from '@/lib/demo-data'
@@ -13,6 +13,7 @@ type BrowserGroup = DeckGroup & { decks: BrowserDeck[] }
 
 export function GroupBrowser({ groups: realGroups }: { groups: BrowserGroup[] }) {
   const [selectedGroupId, setSelectedGroupId] = useState<string | null>(null)
+  const [query, setQuery] = useState('')
 
   useEffect(() => {
     const groupId = new URLSearchParams(window.location.search).get('group')
@@ -84,6 +85,32 @@ export function GroupBrowser({ groups: realGroups }: { groups: BrowserGroup[] })
     ? [{ ...demoGroup, decks: [{ ...demoDeckSummary, open: demo.unlocked }] }]
     : realGroups
   const selectedGroup = groups.find((group) => group.id === selectedGroupId)
+  const q = query.trim().toLowerCase()
+  const matches = (text: string) => q === '' || text.toLowerCase().includes(q)
+  const visibleGroups = groups.filter(
+    (group) =>
+      matches(group.name) ||
+      group.decks.some((deck) => matches(deck.title) || matches(deck.subject)),
+  )
+  const visibleDecks = selectedGroup
+    ? selectedGroup.decks.filter(
+        (deck) => matches(deck.title) || matches(deck.subject) || matches(deck.description),
+      )
+    : []
+
+  const searchBox = (
+    <div className="relative" dir="rtl">
+      <Search className="pointer-events-none absolute right-3.5 top-1/2 size-4 -translate-y-1/2 text-muted-foreground" aria-hidden />
+      <input
+        type="search"
+        value={query}
+        onChange={(e) => setQuery(e.target.value)}
+        placeholder="ابحث عن مادة أو مجموعة كروت..."
+        aria-label="ابحث عن مادة أو مجموعة كروت"
+        className="w-full rounded-full border bg-card py-2.5 pl-4 pr-10 text-sm outline-none transition-colors placeholder:text-muted-foreground focus:border-primary/60 focus:ring-2 focus:ring-ring/40"
+      />
+    </div>
+  )
 
   if (groups.length === 0) {
     return (
@@ -112,8 +139,14 @@ export function GroupBrowser({ groups: realGroups }: { groups: BrowserGroup[] })
             رجوع
           </button>
         </div>
+        <div className="mb-5">{searchBox}</div>
+        {visibleDecks.length === 0 ? (
+          <p className="rounded-xl border border-dashed p-10 text-center text-sm text-muted-foreground">
+            مفيش نتائج مطابقة لـ «{query}» — جرّب كلمة تانية.
+          </p>
+        ) : (
         <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {selectedGroup.decks.map((deck, index) => (
+          {visibleDecks.map((deck, index) => (
             <li key={deck.id} className="group-card-enter" style={{ animationDelay: `${Math.min(index * 65, 390)}ms` }}>
               <Link
                 href={`/decks/${deck.id}?group=${encodeURIComponent(selectedGroup.id)}`}
@@ -171,13 +204,21 @@ export function GroupBrowser({ groups: realGroups }: { groups: BrowserGroup[] })
             </li>
           ))}
         </ul>
+        )}
       </section>
     )
   }
 
   return (
+    <div className="flex flex-col gap-5">
+      {searchBox}
+      {visibleGroups.length === 0 ? (
+        <p className="rounded-xl border border-dashed p-10 text-center text-sm text-muted-foreground">
+          مفيش نتائج مطابقة لـ «{query}» — جرّب كلمة تانية.
+        </p>
+      ) : (
     <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-      {groups.map((group, index) => {
+      {visibleGroups.map((group, index) => {
         const cardCount = group.decks.reduce((sum, deck) => sum + deck.cardCount, 0)
         return (
           <li key={group.id} className="group-card-enter" style={{ animationDelay: `${Math.min(index * 90, 450)}ms` }}>
@@ -217,5 +258,7 @@ export function GroupBrowser({ groups: realGroups }: { groups: BrowserGroup[] })
         )
       })}
     </ul>
+      )}
+    </div>
   )
 }

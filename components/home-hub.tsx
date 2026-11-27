@@ -1,7 +1,8 @@
 'use client'
 
 import { useCallback, useEffect, useRef, useState } from 'react'
-import { ArrowLeft, ArrowRight, Layers, Trophy } from 'lucide-react'
+import { ArrowLeft, ArrowRight, BookOpen, FolderOpen, Layers, TrendingUp, Trophy, Zap } from 'lucide-react'
+import Link from 'next/link'
 import { GroupBrowser } from '@/components/group-browser'
 import { RedeemForm } from '@/components/redeem-form'
 import type { DeckGroup, DeckSummary } from '@/lib/decks'
@@ -19,7 +20,38 @@ type Props = {
 export function HomeHub({ groups, hasPaid }: Props) {
   const demo = useDemoState()
   const [showCards, setShowCards] = useState(false)
+  const [progress, setProgress] = useState<{ known: number; decks: number } | null>(null)
   const cardsVisible = showCards || demo.active
+
+  const totalDecks = groups.reduce((sum, group) => sum + group.decks.length, 0)
+  const totalCards = groups.reduce(
+    (sum, group) => sum + group.decks.reduce((deckSum, deck) => deckSum + deck.cardCount, 0),
+    0,
+  )
+
+  useEffect(() => {
+    try {
+      let known = 0
+      let decks = 0
+      for (let i = 0; i < localStorage.length; i++) {
+        const key = localStorage.key(i)
+        if (!key?.startsWith('sammaa-progress-')) continue
+        const saved: unknown = JSON.parse(localStorage.getItem(key) ?? '[]')
+        const ids = Array.isArray(saved)
+          ? saved
+          : saved && typeof saved === 'object' && 'known' in saved && Array.isArray(saved.known)
+            ? saved.known
+            : []
+        if (ids.length > 0) {
+          known += ids.length
+          decks += 1
+        }
+      }
+      setProgress({ known, decks })
+    } catch {
+      setProgress({ known: 0, decks: 0 })
+    }
+  }, [])
 
   useEffect(() => {
     if (window.location.hash === '#flashcards' || new URLSearchParams(window.location.search).has('group')) {
@@ -69,6 +101,98 @@ export function HomeHub({ groups, hasPaid }: Props) {
         <HubCard onClick={openCards} />
         <HubQuizCard />
       </div>
+
+      {/* Live stats */}
+      <div className="grid grid-cols-3 gap-3 text-center" dir="rtl">
+        <div className="rounded-2xl border bg-card p-4">
+          <p className="text-2xl font-bold text-primary" dir="ltr">{groups.length}</p>
+          <p className="mt-1 text-xs text-muted-foreground sm:text-sm">مادة دراسية</p>
+        </div>
+        <div className="rounded-2xl border bg-card p-4">
+          <p className="text-2xl font-bold text-primary" dir="ltr">{totalDecks}</p>
+          <p className="mt-1 text-xs text-muted-foreground sm:text-sm">مجموعة كروت</p>
+        </div>
+        <div className="rounded-2xl border bg-card p-4">
+          <p className="text-2xl font-bold text-primary" dir="ltr">{totalCards.toLocaleString('en-US')}</p>
+          <p className="mt-1 text-xs text-muted-foreground sm:text-sm">كارت تسميع</p>
+        </div>
+      </div>
+
+      {/* Your progress */}
+      {progress && progress.known > 0 && (
+        <div className="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-primary/30 bg-card p-5" dir="rtl">
+          <p className="flex items-center gap-2 font-semibold">
+            <TrendingUp className="size-5 text-primary" aria-hidden />
+            تقدمك: أتقنت {progress.known} كارت في {progress.decks} {progress.decks === 1 ? 'مجموعة' : 'مجموعات'}
+          </p>
+          <button
+            type="button"
+            onClick={openCards}
+            className="rounded-full bg-primary px-5 py-2 text-sm font-semibold text-primary-foreground transition-opacity hover:opacity-85"
+          >
+            كمّل مذاكرة
+          </button>
+        </div>
+      )}
+
+      {/* All features */}
+      <section dir="rtl">
+        <h2 className="text-center text-xl font-bold sm:text-2xl">كل اللي في الموقع</h2>
+        <p className="mt-1 text-center text-sm text-muted-foreground">كل أداة في مكانها — دوس على أي واحدة وابدأ على طول.</p>
+        <div className="mt-5 grid gap-4 sm:grid-cols-3">
+          <button
+            type="button"
+            onClick={openCards}
+            className="group flex flex-col gap-3 rounded-2xl border bg-card p-5 text-right transition-colors hover:border-primary/40"
+          >
+            <span className="grid size-11 place-items-center rounded-xl border border-primary/30 bg-primary/10 text-primary">
+              <BookOpen className="size-5" aria-hidden />
+            </span>
+            <span className="font-bold">تسميع بالفلاش كاردس</span>
+            <span className="text-sm leading-relaxed text-muted-foreground">جمل الكتاب زي ما هي، والكلمات المهمة فاضية — راجع وسمّع على نفسك.</span>
+          </button>
+          <Link
+            href="/quiz"
+            className="group flex flex-col gap-3 rounded-2xl border bg-card p-5 text-right transition-colors hover:border-primary/40"
+          >
+            <span className="grid size-11 place-items-center rounded-xl border border-primary/30 bg-primary/10 text-primary">
+              <Trophy className="size-5" aria-hidden />
+            </span>
+            <span className="font-bold">تحدي الأسئلة</span>
+            <span className="text-sm leading-relaxed text-muted-foreground">مباريات لايف وتحدي بالنقاط وملك القمة — وجوائز شهرية من الإعلانات.</span>
+          </Link>
+          <Link
+            href="/active-recall"
+            className="group flex flex-col gap-3 rounded-2xl border bg-card p-5 text-right transition-colors hover:border-primary/40"
+          >
+            <span className="grid size-11 place-items-center rounded-xl border border-primary/30 bg-primary/10 text-primary">
+              <Zap className="size-5" aria-hidden />
+            </span>
+            <span className="font-bold">التسميع النشط</span>
+            <span className="text-sm leading-relaxed text-muted-foreground">اختبر نفسك من غير ما تشوف الإجابة — الطريقة الأقوى لتثبيت المعلومة.</span>
+          </Link>
+        </div>
+      </section>
+
+      {/* How it works */}
+      <section dir="rtl">
+        <h2 className="text-center text-xl font-bold sm:text-2xl">ازاي تبدأ؟</h2>
+        <div className="mt-5 grid gap-4 sm:grid-cols-3">
+          {[
+            { icon: FolderOpen, title: '1. اختار المادة', desc: 'اختار المادة والمجموعة اللي عايز تراجعها من الكروت.' },
+            { icon: Layers, title: '2. ذاكر بالكروت', desc: 'راجع الجمل وسمّع الكلمات الفاضية لحد ما تتقنها.' },
+            { icon: Trophy, title: '3. اختبر نفسك', desc: 'ادخل تحدي الأسئلة واكسب نقاط ونافس زمايلك.' },
+          ].map((step) => (
+            <div key={step.title} className="flex flex-col items-center gap-2 rounded-2xl border bg-card p-5 text-center">
+              <span className="grid size-11 place-items-center rounded-full bg-primary text-primary-foreground">
+                <step.icon className="size-5" aria-hidden />
+              </span>
+              <p className="font-bold">{step.title}</p>
+              <p className="text-sm leading-relaxed text-muted-foreground">{step.desc}</p>
+            </div>
+          ))}
+        </div>
+      </section>
     </div>
   )
 }
