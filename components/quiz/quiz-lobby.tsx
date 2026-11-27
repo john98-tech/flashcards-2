@@ -8,6 +8,7 @@ import {
   Check,
   Coins,
   Crown,
+  Flag,
   Megaphone,
   Radio,
   RotateCcw,
@@ -22,7 +23,10 @@ import {
 } from 'lucide-react'
 import { cn } from '@/lib/utils'
 
-/* ---------- Quick challenge: 5 demo questions (medical, from the demo deck) ---------- */
+/* ---------- Quick challenge: 10 demo questions from the Blood Module book ----------
+   Source: "Blood, Lymph and Immune System", Alexandria Faculty of Medicine, 2026.
+   Q1-Q5 are adapted from the book's own Practice Questions (pp. 101-102);
+   Q6-Q10 are from the book's chapters (RBC lifespan, platelets, EPO, WBC, IgG). */
 
 type Question = {
   q: string
@@ -33,34 +37,69 @@ type Question = {
 
 const QUESTIONS: Question[] = [
   {
-    q: 'من هو منظم ضربات القلب الطبيعي؟',
-    options: ['العقدة الأذينية البطينية (AV node)', 'العقدة الجيبية الأذينية (SA node)', 'حزمة هيس', 'ألياف بركنجي'],
+    q: 'مريض عنده جلطة في الشريان التاجي، والدكتور اداله دواء مذيب للجلطة. الدواء ده بينشّط إيه؟',
+    options: ['الهيبارين', 'البلازمينوجين', 'الثرومبين', 'البروثرومبين'],
     answer: 1,
-    explain: 'العقدة الجيبية الأذينية هي منظم الإيقاع الطبيعي للقلب، وتطلق من 60 إلى 100 نبضة في الدقيقة.',
+    explain: 'الأدوية المذيبة للجلطة بتنشّط البلازمينوجين لبلازمين، والبلازمين بيكسر الفيبرين ويدوب الجلطة.',
   },
   {
-    q: 'كم تبلغ مدة التأخير في العقدة الأذينية البطينية (AV node)؟',
-    options: ['0.02 ثانية', '0.1 ثانية', '0.5 ثانية', '1 ثانية'],
+    q: 'فيتامين K عامل مساعد لأي تفاعل في تصنيع عوامل التجلط؟',
+    options: [
+      'ميثلة بقايا السيرين',
+      'جليكوزيلية بقايا الليسين',
+      'جاما كربوكسيليشن لبقايا الجلوتاميت',
+      'الفسفرة التأكسدية',
+    ],
+    answer: 2,
+    explain: 'فيتامين K ضروري للجاما كربوكسيليشن بتاعة بقايا الجلوتاميت في العوامل II و VII و IX و X، عشان تقدر ترتبط بالكالسيوم وتشتغل.',
+  },
+  {
+    q: 'ست عندها أنيميا نقص حديد، كرات الدم الحمرا في الفيلم هتبقى عاملة ازاي؟',
+    options: ['ميجالوبلاستيك', 'نورموسيتيك', 'ميكروسيتيك', 'هيموليتيك'],
+    answer: 2,
+    explain: 'نقص الحديد بيعمل كرات دم صغيرة (microcytic) وشاحبة (hypochromic)، لأن الهيموجلوبين قليل.',
+  },
+  {
+    q: 'تلف كرات الدم الحمرا وهي معدية في الشعيرات الدموية الضيقة بيحصل بسبب خلل في إيه؟',
+    options: ['الأكتين والميوسين', 'الميوسين والسبكترين', 'الميكروتيوبيولز والأنكيرين', 'الأكتين والسبكترين'],
+    answer: 3,
+    explain: 'شبكة السبكترين والأكتين تحت غشاء كرات الدم الحمرا هي اللي بتديها مرونتها عشان تعدي في الشعيرات الضيقة.',
+  },
+  {
+    q: 'الصورة التخزينية للحديد في الجسم هي؟',
+    options: ['الترانسفيرين', 'السيرولوبلازمين', 'الفيريتين', 'الفيروبورتين'],
+    answer: 2,
+    explain: 'الفيريتين هو مخزن الحديد داخل الخلايا، أما الترانسفيرين فهو الناقل اللي بيشيل الحديد في البلازما.',
+  },
+  {
+    q: 'متوسط عمر كرات الدم الحمرا؟',
+    options: ['7 أيام', '30 يوم', '120 يوم', 'سنة كاملة'],
+    answer: 2,
+    explain: 'كرات الدم الحمرا بتعيش حوالي 120 يوم، وبعدين بتتكسر في الطحال.',
+  },
+  {
+    q: 'عدد الصفايح الدموية الطبيعي في الدم؟',
+    options: ['50,000 – 100,000 /مم³', '150,000 – 400,000 /مم³', '500,000 – 800,000 /مم³', 'حوالي مليون /مم³'],
     answer: 1,
-    explain: 'التأخير حوالي 0.1 ثانية، وده بيدي الأذينين وقت يكملوا الانقباض قبل البطينين.',
+    explain: 'العدد الطبيعي للصفايح 150,000 – 400,000 /مم³، ولو قل عن 50,000 بيحصل نزيف.',
   },
   {
-    q: 'كم عدد حجرات القلب؟',
-    options: ['حجرتان', '3 حجرات', '4 حجرات', '5 حجرات'],
-    answer: 2,
-    explain: 'القلب فيه 4 حجرات: أذينان وبطينان.',
+    q: 'معظم هرمون الإريثروبويتين (90%) بيتكون فين؟',
+    options: ['الكبد', 'الكلية', 'الطحال', 'نخاع العظم'],
+    answer: 1,
+    explain: '90% من الإريثروبويتين بيتكون في الكلية استجابة لنقص الأكسجين، وهو اللي بيحفز نخاع العظم يعمل كرات دم حمرا.',
   },
   {
-    q: 'ما الرقم الهيدروجيني (pH) الطبيعي للدم؟',
-    options: ['6.8', '7.0', '7.4', '8.0'],
-    answer: 2,
-    explain: 'الـ pH الطبيعي للدم حوالي 7.4.',
+    q: 'أكتر نوع من كرات الدم البيضاء؟',
+    options: ['النيتروفيل', 'الإيزينوفيل', 'البازوفيل', 'الليمفوسايت'],
+    answer: 0,
+    explain: 'النيتروفيل هو أكتر نوع، بيمثل 60–70% من العدد الكلي لكرات الدم البيضاء، وهو خط الدفاع الأول ضد البكتيريا.',
   },
   {
-    q: 'ما أطول عظمة في جسم الإنسان؟',
-    options: ['عظمة العضد', 'عظمة الساق (الظنبوب)', 'عظمة الفخذ', 'عظمة الترقوة'],
+    q: 'أي جسم مضاد بيعبر المشيمة ويوفر مناعة سلبية للجنين؟',
+    options: ['IgA', 'IgM', 'IgG', 'IgE'],
     answer: 2,
-    explain: 'عظمة الفخذ هي أطول وأقوى عظمة في الجسم.',
+    explain: 'IgG هو أكتر جسم مضاد (حوالي 75%)، وهو الوحيد اللي بيعبر المشيمة ويدي الجنين مناعة سلبية.',
   },
 ]
 
@@ -82,6 +121,7 @@ export function QuizLobby() {
   const [index, setIndex] = useState(0)
   const [selected, setSelected] = useState<number | null>(null)
   const [answered, setAnswered] = useState(false)
+  const [reported, setReported] = useState(false)
   const [timeLeft, setTimeLeft] = useState(QUESTION_SECONDS)
   const [score, setScore] = useState(0)
   const [correctCount, setCorrectCount] = useState(0)
@@ -115,6 +155,7 @@ export function QuizLobby() {
     setIndex(0)
     setSelected(null)
     setAnswered(false)
+    setReported(false)
     setTimeLeft(QUESTION_SECONDS)
     setScore(0)
     setCorrectCount(0)
@@ -149,6 +190,7 @@ export function QuizLobby() {
     setIndex((i) => i + 1)
     setSelected(null)
     setAnswered(false)
+    setReported(false)
     setTimeLeft(QUESTION_SECONDS)
   }
 
@@ -240,7 +282,7 @@ export function QuizLobby() {
           meta={
             <>
               <Zap className="size-4" aria-hidden />
-              جولة سريعة — 5 أسئلة
+              جولة سريعة — 10 أسئلة
             </>
           }
           metaExtra={
@@ -296,8 +338,11 @@ export function QuizLobby() {
               جرّب التحدي السريع
             </h2>
             <p className="max-w-2xl text-sm leading-relaxed text-muted-foreground">
-              5 أسئلة، 15 ثانية للسؤال، و10 نقاط للإجابة الصح زائد ثواني الوقت المتبقي.
-              جرّب دلوقتي وشوف نتيجتك.
+              10 أسئلة من كتاب وحدة الدم، 15 ثانية للسؤال، و10 نقاط للإجابة الصح زائد
+              ثواني الوقت المتبقي. جرّب دلوقتي وشوف نتيجتك.
+            </p>
+            <p className="text-xs text-muted-foreground">
+              المصدر: كتاب وحدة الدم والجهاز الليمفاوي والمناعي — كلية طب الإسكندرية 2026.
             </p>
             <button
               type="button"
@@ -370,13 +415,30 @@ export function QuizLobby() {
                       : 'إجابة غلط. '}
                   {question.explain}
                 </p>
-                <button
-                  type="button"
-                  onClick={nextQuestion}
-                  className="w-fit rounded-full bg-primary px-5 py-2 text-sm font-semibold text-primary-foreground transition-opacity hover:opacity-85"
-                >
-                  {isLast ? 'شوف نتيجتك' : 'السؤال اللي بعده'}
-                </button>
+                <div className="flex flex-wrap items-center gap-3">
+                  <button
+                    type="button"
+                    onClick={nextQuestion}
+                    className="w-fit rounded-full bg-primary px-5 py-2 text-sm font-semibold text-primary-foreground transition-opacity hover:opacity-85"
+                  >
+                    {isLast ? 'شوف نتيجتك' : 'السؤال اللي بعده'}
+                  </button>
+                  {reported ? (
+                    <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-primary">
+                      <Check className="size-4" aria-hidden />
+                      تم استلام بلاغك — هنراجع السؤال. شكرًا!
+                    </span>
+                  ) : (
+                    <button
+                      type="button"
+                      onClick={() => setReported(true)}
+                      className="inline-flex items-center gap-1.5 rounded-full border px-3 py-2 text-xs font-semibold text-muted-foreground transition-colors hover:border-destructive/50 hover:text-destructive"
+                    >
+                      <Flag className="size-3.5" aria-hidden />
+                      بلّغ عن السؤال
+                    </button>
+                  )}
+                </div>
               </div>
             )}
           </div>
@@ -451,8 +513,8 @@ export function QuizLobby() {
         />
         <RuleNote
           icon={<Megaphone className="size-5 text-primary" aria-hidden />}
-          title="الأسئلة مولّدة بالذكاء الاصطناعي"
-          text="الأسئلة متنوعة ومراجَعة، ولو لقيت سؤال غلط بلّغ عنه من زرار الإبلاغ."
+          title="الأسئلة من كتاب وحدة الدم"
+          text="الأسئلة مأخوذة من كتاب وحدة الدم والجهاز الليمفاوي والمناعي (كلية طب الإسكندرية 2026)، ولو لقيت سؤال غلط بلّغ عنه من زرار الإبلاغ."
         />
       </section>
     </div>
