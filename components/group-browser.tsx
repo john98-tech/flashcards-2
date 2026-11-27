@@ -130,7 +130,7 @@ export function GroupBrowser({ groups: realGroups }: { groups: BrowserGroup[] })
               >
                 <div className="absolute inset-x-0 top-0 h-1.5 bg-muted" aria-hidden>
                   <div
-                    className="h-full rounded-r-full bg-gradient-to-r from-sky-500 via-violet-500 to-emerald-400 transition-[width] duration-700 ease-out"
+                    className="h-full rounded-r-full bg-primary transition-[width] duration-700 ease-out"
                     style={{ width: `${deckProgress[deck.id]?.percent ?? 0}%` }}
                   />
                 </div>

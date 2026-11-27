@@ -35,34 +35,37 @@
 }
 
 :root {
-  color-scheme: light;
-  --background: oklch(0.975 0.008 85);
-  --foreground: oklch(0.24 0.02 250);
-  --card: oklch(0.995 0.003 85);
-  --card-foreground: oklch(0.24 0.02 250);
-  --popover: oklch(0.995 0.003 85);
-  --popover-foreground: oklch(0.24 0.02 250);
-  --primary: oklch(0.46 0.08 195);
-  --primary-foreground: oklch(0.985 0.005 85);
-  --secondary: oklch(0.94 0.012 85);
-  --secondary-foreground: oklch(0.28 0.02 250);
-  --muted: oklch(0.945 0.01 85);
-  --muted-foreground: oklch(0.5 0.015 250);
-  --accent: oklch(0.93 0.03 195);
-  --accent-foreground: oklch(0.3 0.06 195);
-  --highlight: oklch(0.88 0.11 85);
-  --highlight-foreground: oklch(0.3 0.05 60);
-  --success: oklch(0.55 0.13 150);
-  --destructive: oklch(0.56 0.2 27);
-  --border: oklch(0.9 0.012 85);
-  --input: oklch(0.88 0.012 85);
-  --ring: oklch(0.46 0.08 195);
+  color-scheme: dark;
+  --background: oklch(0 0 0);
+  --foreground: oklch(0.985 0 0);
+  --card: oklch(0.16 0 0);
+  --card-foreground: oklch(0.985 0 0);
+  --popover: oklch(0.14 0 0);
+  --popover-foreground: oklch(0.985 0 0);
+  --primary: oklch(0.85 0.21 155);
+  --primary-foreground: oklch(0.16 0 0);
+  --secondary: oklch(0.22 0 0);
+  --secondary-foreground: oklch(0.985 0 0);
+  --muted: oklch(0.2 0 0);
+  --muted-foreground: oklch(0.68 0 0);
+  --accent: oklch(0.21 0.02 155);
+  --accent-foreground: oklch(0.9 0.15 155);
+  --highlight: oklch(0.85 0.21 155);
+  --highlight-foreground: oklch(0.16 0 0);
+  --success: oklch(0.7 0.16 150);
+  --destructive: oklch(0.62 0.2 27);
+  --border: oklch(0.28 0 0);
+  --input: oklch(0.24 0 0);
+  --ring: oklch(0.85 0.21 155);
   --radius: 0.75rem;
 }
 
 :root {
   --coral: oklch(0.7 0.16 30);
   --violet: oklch(0.62 0.16 290);
+  --sphere-blue: oklch(0.62 0.16 250);
+  --sphere-pink: oklch(0.68 0.17 350);
+  --sphere-teal: oklch(0.65 0.12 195);
 }
 
 .dictation-board .excalidraw {
@@ -203,34 +206,44 @@
 
 .blob {
   position: absolute;
-  width: 42vmax;
-  height: 42vmax;
+  width: 13vmax;
+  height: 13vmax;
   border-radius: 9999px;
-  filter: blur(80px);
-  opacity: 0.35;
-  animation: drift 22s ease-in-out infinite alternate;
+  filter: blur(46px);
+  opacity: 0.55;
+  animation: drift 26s ease-in-out infinite alternate;
 }
 .blob-a {
-  background: var(--primary);
-  top: -12vmax;
-  left: -10vmax;
+  background: var(--sphere-blue);
+  top: -4vmax;
+  left: -3vmax;
 }
 .blob-b {
-  background: var(--highlight);
-  bottom: -14vmax;
-  right: -8vmax;
-  animation-duration: 26s;
+  background: var(--sphere-pink);
+  bottom: -5vmax;
+  right: -3vmax;
+  animation-duration: 30s;
   animation-delay: -6s;
 }
 .blob-c {
-  background: var(--coral);
-  top: 30%;
-  left: 45%;
-  width: 28vmax;
-  height: 28vmax;
-  opacity: 0.18;
-  animation-duration: 30s;
+  background: var(--violet);
+  top: 34%;
+  left: 52%;
+  width: 10vmax;
+  height: 10vmax;
+  opacity: 0.4;
+  animation-duration: 34s;
   animation-delay: -12s;
+}
+.blob-d {
+  background: var(--sphere-teal);
+  bottom: -4vmax;
+  left: 22%;
+  width: 11vmax;
+  height: 11vmax;
+  opacity: 0.45;
+  animation-duration: 28s;
+  animation-delay: -18s;
 }
 @keyframes drift {
   0% {
@@ -250,12 +263,11 @@
 }
 
 .text-gradient {
-  background: linear-gradient(110deg, var(--primary), var(--violet), var(--coral), var(--primary));
-  background-size: 300% 100%;
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
-  animation: gradient-pan 8s linear infinite;
+  background: none;
+  -webkit-background-clip: unset;
+  background-clip: unset;
+  color: var(--foreground);
+  animation: none;
 }
 @keyframes gradient-pan {
   to {
@@ -265,8 +277,7 @@
 
 .glow-border {
   position: relative;
-  background: conic-gradient(from var(--angle, 0deg), var(--primary), var(--highlight), var(--coral), var(--violet), var(--primary));
-  animation: spin-angle 6s linear infinite;
+  background: linear-gradient(135deg, var(--primary), color-mix(in oklch, var(--primary) 25%, transparent));
   box-shadow: 0 20px 60px -20px color-mix(in oklch, var(--primary) 50%, transparent);
 }
 @property --angle {
@@ -308,7 +319,7 @@
   bottom: -1px;
   width: 5rem;
   height: 2px;
-  background: linear-gradient(90deg, var(--primary), var(--coral), transparent);
+  background: linear-gradient(90deg, var(--primary), transparent);
   content: '';
   transition: width 0.45s cubic-bezier(0.2, 0.8, 0.2, 1);
 }
@@ -683,9 +694,9 @@
 }
 .hub-card:hover .hub-card-glow { opacity: 1; }
 .hub-icon {
-  display: grid; place-items: center; width: 4rem; height: 4rem; border-radius: 1.2rem; color: #fff;
-  background: linear-gradient(135deg, var(--tone), color-mix(in oklch, var(--tone) 55%, var(--violet)));
-  box-shadow: 0 10px 24px -8px var(--tone);
+  display: grid; place-items: center; width: 4rem; height: 4rem; border-radius: 1.2rem; color: var(--primary);
+  background: color-mix(in oklch, var(--primary) 12%, transparent);
+  border: 1px solid color-mix(in oklch, var(--primary) 30%, transparent);
   animation: hub-float 5s ease-in-out infinite;
 }
 .hub-card-coral .hub-icon { animation-delay: -2.4s; }
@@ -694,9 +705,10 @@
 .hub-card-desc { color: var(--muted-foreground); line-height: 1.8; font-size: .98rem; max-width: 30rem; }
 .hub-cta {
   margin-top: auto; display: inline-flex; align-items: center; gap: .5rem; padding: .6rem 1.2rem;
-  border-radius: 9999px; font-weight: 600; font-size: .95rem; color: #fff;
-  background: linear-gradient(135deg, var(--tone), color-mix(in oklch, var(--tone) 60%, var(--violet)));
-  transition: gap .25s, transform .25s;
+  border-radius: 9999px; font-weight: 600; font-size: .95rem; color: var(--primary);
+  background: transparent;
+  border: 1px solid color-mix(in oklch, var(--primary) 45%, transparent);
+  transition: gap .25s, transform .25s, background .25s;
 }
 .hub-card:hover .hub-cta { gap: .9rem; transform: translateX(-4px); }
 
@@ -768,21 +780,18 @@ body {
    borders, shimmer CTAs, scroll reveal, refined header/footer.
    ===================================================================== */
 :root {
-  --background: oklch(0.972 0.014 95);
-  --primary: oklch(0.52 0.11 196);
-  --accent: oklch(0.94 0.045 196);
-  --highlight: oklch(0.86 0.15 88);
+  --background: oklch(0 0 0);
+  --primary: oklch(0.85 0.21 155);
+  --accent: oklch(0.21 0.02 155);
+  --highlight: oklch(0.85 0.21 155);
   --coral: oklch(0.7 0.19 32);
   --violet: oklch(0.58 0.2 292);
   --pink: oklch(0.72 0.19 350);
-  --shadow-color: 215 40% 30%;
+  --shadow-color: 0 0% 0%;
 }
 
 body {
-  background-image:
-    radial-gradient(60rem 40rem at 85% -10%, color-mix(in oklch, var(--violet) 14%, transparent), transparent 60%),
-    radial-gradient(50rem 36rem at -10% 10%, color-mix(in oklch, var(--primary) 16%, transparent), transparent 60%),
-    radial-gradient(46rem 34rem at 50% 115%, color-mix(in oklch, var(--coral) 14%, transparent), transparent 60%);
+  background-image: none;
   background-attachment: fixed;
 }
 
@@ -798,8 +807,8 @@ body::after {
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
 }
 
-.blob { opacity: 0.42; filter: blur(90px); }
-.blob-c { background: var(--violet); opacity: 0.22; }
+.blob { opacity: 0.55; filter: blur(46px); }
+.blob-c { background: var(--violet); opacity: 0.4; }
 
 /* scrollbar */
 * { scrollbar-width: thin; scrollbar-color: color-mix(in oklch, var(--primary) 55%, transparent) transparent; }
@@ -824,7 +833,7 @@ header.sticky::after {
   inset-inline: 0;
   bottom: -1px;
   height: 2px;
-  background: linear-gradient(90deg, transparent, var(--primary), var(--violet), var(--coral), transparent);
+  background: linear-gradient(90deg, transparent, var(--primary), transparent);
   background-size: 200% 100%;
   opacity: 0.75;
   animation: header-line 9s linear infinite;
@@ -924,7 +933,7 @@ button:not(:disabled), a[href] { -webkit-tap-highlight-color: transparent; }
 footer.mt-auto { position: relative; background: color-mix(in oklch, var(--card) 55%, transparent) !important; backdrop-filter: blur(14px); }
 footer.mt-auto::before {
   content: ''; position: absolute; inset-inline: 0; top: -1px; height: 1px;
-  background: linear-gradient(90deg, transparent, var(--primary), var(--coral), transparent);
+  background: linear-gradient(90deg, transparent, var(--primary), transparent);
 }
 
 /* ---------- WhatsApp / floating buttons ---------- */
@@ -954,7 +963,7 @@ footer.mt-auto::before {
    classes instead of per-page hardcoded colors.
    ===================================================================== */
 :root {
-  --brand-grad: linear-gradient(135deg, var(--primary), var(--violet) 55%, var(--coral));
+  --brand-grad: linear-gradient(135deg, var(--primary), color-mix(in oklch, var(--primary) 55%, transparent));
   --brand-shadow: color-mix(in oklch, var(--primary) 45%, transparent);
 }
 

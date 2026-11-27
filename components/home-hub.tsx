@@ -1,7 +1,7 @@
 'use client'
 
 import { useCallback, useEffect, useRef, useState } from 'react'
-import { ArrowLeft, ArrowRight, Layers } from 'lucide-react'
+import { ArrowLeft, ArrowRight, Layers, Trophy } from 'lucide-react'
 import { GroupBrowser } from '@/components/group-browser'
 import { RedeemForm } from '@/components/redeem-form'
 import type { DeckGroup, DeckSummary } from '@/lib/decks'
@@ -67,8 +67,58 @@ export function HomeHub({ groups, hasPaid }: Props) {
       </div>
       <div className="hub-grid">
         <HubCard onClick={openCards} />
+        <HubQuizCard />
       </div>
     </div>
+  )
+}
+
+function HubQuizCard() {
+  const ref = useRef<HTMLElement | null>(null)
+
+  const onMove = (e: React.PointerEvent<HTMLElement>) => {
+    if (e.pointerType !== 'mouse') return
+    const el = ref.current
+    if (!el) return
+    const r = el.getBoundingClientRect()
+    const x = (e.clientX - r.left) / r.width
+    const y = (e.clientY - r.top) / r.height
+    el.style.setProperty('--mx', `${x * 100}%`)
+    el.style.setProperty('--my', `${y * 100}%`)
+    el.style.setProperty('--rx', `${(0.5 - y) * 9}deg`)
+    el.style.setProperty('--ry', `${(x - 0.5) * 11}deg`)
+  }
+
+  const onLeave = () => {
+    const el = ref.current
+    if (!el) return
+    el.style.setProperty('--rx', '0deg')
+    el.style.setProperty('--ry', '0deg')
+  }
+
+  return (
+    <a
+      href="/quiz"
+      ref={(node) => { ref.current = node }}
+      onClick={() => {
+        unlockAudio()
+        sfx.success()
+      }}
+      onPointerMove={onMove}
+      onPointerLeave={onLeave}
+      className="hub-card hub-card-teal"
+      data-tour="hub-quiz"
+      data-n="02"
+    >
+      <span className="hub-card-glow" aria-hidden />
+      <span className="hub-icon"><Trophy className="size-8" aria-hidden /></span>
+      <span className="hub-card-title" dir="rtl">تحدي الأسئلة</span>
+      <span className="hub-card-desc" dir="rtl">مباريات لايف وتحدي بالنقاط وملك القمة — اختبر نفسك قدام زمايلك واكسب نقاط.</span>
+      <span className="hub-cta" dir="rtl">
+        ادخل التحدي
+        <ArrowRight className="size-4 rotate-180" aria-hidden />
+      </span>
+    </a>
   )
 }
 
