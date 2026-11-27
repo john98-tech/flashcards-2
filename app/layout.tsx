@@ -56,16 +56,19 @@ export const metadata: Metadata = {
 }
 
 export const viewport: Viewport = {
-  colorScheme: 'dark',
+  colorScheme: 'light dark',
   themeColor: '#000000',
 }
+
+const THEME_SCRIPT = `(function(){try{var t=localStorage.getItem('kart-theme');var dark=t!=='light';document.documentElement.classList.toggle('dark',dark);var m=document.querySelector('meta[name="theme-color"]');if(m){m.setAttribute('content',dark?'#000000':'#f8f5ef')}}catch(e){document.documentElement.classList.add('dark')}})();`
 
 export default async function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   const session = await getSession()
 
   return (
-    <html lang="ar" dir="rtl" className={plex.variable}>
+    <html lang="ar" dir="rtl" className={plex.variable} suppressHydrationWarning>
       <body className="font-sans antialiased">
+        <script dangerouslySetInnerHTML={{ __html: THEME_SCRIPT }} />
         <AmbientBackground />
         {children}
         {session && (

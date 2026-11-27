@@ -2,6 +2,7 @@ import Link from 'next/link'
 import { LogOut, ShieldCheck } from 'lucide-react'
 import { Logo } from '@/components/logo'
 import { SettingsMenu } from '@/components/settings-menu'
+import { ThemeToggle } from '@/components/theme-toggle'
 import { getSession } from '@/lib/auth'
 import { signOut } from '@/app/auth/actions'
 
@@ -30,6 +31,7 @@ export async function SiteHeader({ children }: { children?: React.ReactNode }) {
               {session.email}
             </span>
           )}
+          <ThemeToggle />
           <SettingsMenu showTutorialButton={!!session} />
           {session && (
             <form action={signOut}>
