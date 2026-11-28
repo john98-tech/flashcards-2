@@ -4,5 +4,8 @@
       "path": "/api/ai-correction/cleanup",
       "schedule": "0 3 * * *"
     }
-  ]
+  ],
+  "git": {
+    "deploymentEnabled": false
+  }
 }
