@@ -117,7 +117,7 @@ if(window.DeviceOrientationEvent){
 // ===== حلقة الهيرو =====
 let cur=0;const hw=$('#hw'),stage=$('#stage'),copy=$('#copy'),fb=$('#fb');
 function loop(){
-  const rc=hw.getBoundingClientRect(),p=clamp(-rc.top/(rc.height-innerHeight));cur+=(p-cur)*.15;
+  const rc=hw.getBoundingClientRect(),p=clamp(-rc.top/(rc.height-innerHeight));cur+=(p-cur)*.15;if(Math.abs(p-cur)<.5/(FRAMES-1))cur=p; // لما توقف سكرول: اقفز لآخر فريم فورًا بدل الزحف البطيء اللي بيبيّن التقطيعة
   cx+=(tx-cx)*.07;cy+=(ty-cy)*.07;
   stage.style.transform=`translate3d(${-cx*16}px,${-cy*10}px,0) rotate(${cx*.4}deg)`;
   copy.style.transform=`translateY(calc(-50% - ${cur*70}px))`;copy.style.opacity=1-sm(.3,.65,cur);
