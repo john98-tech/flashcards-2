@@ -89,10 +89,15 @@ footer{margin-top:80px;padding:40px 20px;text-align:center;color:var(--mut);bord
 
 <script>
 // ===== تسلسل الصور من Blender (الصور في public/frames/ بأسماء f_0001.webp ...) =====
-const FRAMES=72, SRC=i=>`../frames/f_${String(i).padStart(4,'0')}.webp`;
+// 143 فريم: 72 أصلي + 71 وسيط محسوب بـ ffmpeg minterpolate (بدون إعادة رندر)
+// الزوجي = أصلي f_XXXX.webp ، الفردي = وسيط f_XXXX_5.webp
+const FRAMES=143;
+const SRC=i=>{const n=Math.floor(i/2)+1;return i%2===0?`../frames/f_${String(n).padStart(4,'0')}.webp`:`../frames/f_${String(n).padStart(4,'0')}_5.webp`};
 const $=s=>document.querySelector(s),clamp=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),sm=(a,b,x)=>{x=clamp((x-a)/(b-a));return x*x*(3-2*x)};
 const cv=$('#seq'),X=cv.getContext('2d'),imgs=[];let W,H,ok=false;
-for(let i=1;i<=FRAMES;i++){const im=new Image();im.decoding='async';im.src=SRC(i);imgs.push(im)}
+for(let i=0;i<FRAMES;i++){const im=new Image();im.decoding='async';im.src=SRC(i);
+  im.onerror=()=>{if(!im._fb){im._fb=1;const n=Math.floor(i/2)+1;im.src=`../frames/f_${String(n).padStart(4,'0')}.webp`}}; // لو الوسيط مش موجود، ارجع للأصلي
+  imgs.push(im)}
 imgs[0].onload=()=>{ok=true};imgs[0].onerror=()=>document.body.classList.add('nofr');
 function rs(){const d=Math.min(devicePixelRatio,2);W=cv.clientWidth;H=cv.clientHeight;cv.width=W*d;cv.height=H*d;X.setTransform(d,0,0,d,0,0)}
 addEventListener('resize',rs);rs();
