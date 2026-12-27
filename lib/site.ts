@@ -15,6 +15,14 @@ export function whatsappLink(message?: string) {
   return message ? `${base}?text=${encodeURIComponent(message)}` : base
 }
 
+export const LEARN_LINKS = [
+  { href: '/learn', label: 'Free lessons' },
+  { href: '/learn/practice', label: 'MCQ practice' },
+  { href: '/learn/glossary', label: 'Medical glossary' },
+  { href: '/learn/study-tips', label: 'Study method' },
+  { href: '/learn/faq', label: 'FAQ' },
+] as const
+
 export const FOOTER_LINKS = [
   { href: '/about', label: 'About us' },
   { href: '/contact', label: 'Contact us' },

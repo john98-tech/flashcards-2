@@ -1,8 +1,18 @@
+import type { Metadata } from 'next'
+import Link from 'next/link'
+import { ArrowRight, BookOpen, GraduationCap, HelpCircle, ListChecks, Sparkles } from 'lucide-react'
 import { SiteHeader } from '@/components/site-header'
 import { SiteFooter } from '@/components/site-footer'
 import { HomeHub } from '@/components/home-hub'
 import { getDeckGroups, getDeckSummaries } from '@/lib/decks'
 import { canOpen, getAccess } from '@/lib/access'
+import { LESSONS, SUBJECTS, TOTAL_MCQ } from '@/lib/learn'
+
+export const metadata: Metadata = {
+  title: 'Kart w Ketab | Medical Flashcards, Free Lessons and MCQ Practice',
+  description:
+    'Memorize your medical textbook word for word with fill-in-the-blank flashcards, free biochemistry, blood and physiology lessons, and MCQ practice with explanations.',
+}
 
 // Home page now loads flashcards only; the removed study sections are not passed to HomeHub.
 export default async function HomePage() {
@@ -50,6 +60,110 @@ export default async function HomePage() {
             }))
             .filter((group) => group.decks.length > 0)}
         />
+
+        <section aria-label="Free lessons" className="mt-16">
+          <div className="flex flex-wrap items-end justify-between gap-3">
+            <div>
+              <p className="text-xs font-semibold uppercase tracking-wider text-primary">
+                Free, no account needed
+              </p>
+              <h2 className="mt-1 text-2xl font-bold sm:text-3xl">
+                Learn the topic, then drill the cards
+              </h2>
+            </div>
+            <Link
+              href="/learn"
+              className="inline-flex items-center gap-1.5 rounded-full border bg-card/80 px-4 py-2 text-sm font-semibold transition-colors hover:text-primary"
+            >
+              All {LESSONS.length} lessons <ArrowRight className="size-4" aria-hidden />
+            </Link>
+          </div>
+          <p className="mt-3 max-w-3xl leading-relaxed text-muted-foreground">
+            Kart w Ketab pairs fill-in-the-blank flashcards with structured lessons in biochemistry,
+            blood and physiology. Read a lesson to understand the mechanism, answer its MCQ set to
+            find your gaps, then drill the matching deck until every textbook sentence comes back
+            word for word. The lessons, {TOTAL_MCQ} practice questions, glossary and study guide are
+            open to everyone.
+          </p>
+
+          <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {SUBJECTS.flatMap((subject) => subject.lessons.slice(0, 2)).map((lesson) => (
+              <Link
+                key={lesson.slug}
+                href={`/learn/${lesson.slug}`}
+                className="group flex flex-col rounded-3xl border bg-card/80 p-5 shadow-sm transition-colors hover:border-primary/50"
+              >
+                <span className="text-xs font-semibold uppercase tracking-wider text-primary">
+                  {lesson.subject}
+                </span>
+                <span className="mt-2 font-bold leading-snug group-hover:text-primary">
+                  {lesson.title}
+                </span>
+                <span className="mt-2 line-clamp-3 text-sm leading-relaxed text-muted-foreground">
+                  {lesson.intro}
+                </span>
+                <span className="mt-4 text-xs text-muted-foreground">
+                  {lesson.minutes} min read · {lesson.mcqs.length} MCQ with explanations
+                </span>
+              </Link>
+            ))}
+          </div>
+
+          <div className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            {[
+              {
+                href: '/learn/practice',
+                icon: ListChecks,
+                title: 'MCQ practice',
+                text: `${TOTAL_MCQ} questions with instant explanations.`,
+              },
+              {
+                href: '/learn/glossary',
+                icon: BookOpen,
+                title: 'Medical glossary',
+                text: 'Key terms defined in plain words.',
+              },
+              {
+                href: '/learn/study-tips',
+                icon: Sparkles,
+                title: 'Study method',
+                text: 'Active recall and spacing, explained practically.',
+              },
+              {
+                href: '/learn/faq',
+                icon: HelpCircle,
+                title: 'FAQ',
+                text: 'What is free, who it is for, how it works.',
+              },
+            ].map((item) => (
+              <Link
+                key={item.href}
+                href={item.href}
+                className="group rounded-3xl border bg-card/80 p-5 shadow-sm transition-colors hover:border-primary/50"
+              >
+                <item.icon className="size-5 text-primary" aria-hidden />
+                <span className="mt-3 block font-bold group-hover:text-primary">{item.title}</span>
+                <span className="mt-1 block text-sm leading-relaxed text-muted-foreground">
+                  {item.text}
+                </span>
+              </Link>
+            ))}
+          </div>
+
+          <div className="mt-8 rounded-3xl border bg-card/80 p-6 shadow-sm sm:p-8">
+            <h3 className="flex items-center gap-2 text-lg font-bold">
+              <GraduationCap className="size-5 text-primary" aria-hidden />
+              Why word for word?
+            </h3>
+            <p className="mt-3 leading-relaxed text-foreground/85">
+              Medical exams reward precision: the exact enzyme, the exact percentage, the exact
+              direction of a change. Reading a chapter twice makes it look familiar, but familiarity
+              is not memory. Hiding the key words of a textbook sentence and forcing yourself to
+              recall them trains the exact skill the exam tests — producing the fact when nothing is
+              in front of you. That is the whole idea behind every deck and lesson on this site.
+            </p>
+          </div>
+        </section>
       </main>
       <SiteFooter />
     </div>
