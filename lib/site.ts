@@ -17,6 +17,8 @@ export function whatsappLink(message?: string) {
 
 export const LEARN_LINKS = [
   { href: '/learn', label: 'Free lessons' },
+  { href: '/learn/flashcards', label: '1000 flashcards' },
+  { href: '/learn/mcq', label: '1000 MCQs' },
   { href: '/learn/practice', label: 'MCQ practice' },
   { href: '/learn/glossary', label: 'Medical glossary' },
   { href: '/learn/study-tips', label: 'Study method' },

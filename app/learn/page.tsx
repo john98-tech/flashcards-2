@@ -1,8 +1,9 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
-import { ArrowRight, BookOpen, Clock3, GraduationCap, HelpCircle, ListChecks, Sparkles } from 'lucide-react'
+import { ArrowRight, BookOpen, Clock3, GraduationCap, HelpCircle, Layers, ListChecks, Sparkles } from 'lucide-react'
 import { PageShell } from '@/components/legal-page'
 import { LESSONS, SUBJECTS, TOTAL_MCQ } from '@/lib/learn'
+import { TOTAL_BANK_MCQ, TOTAL_FLASHCARDS } from '@/lib/learn/bank'
 
 export const metadata: Metadata = {
   title: 'Learn: Free Biochemistry, Blood and Physiology Lessons | Kart w Ketab',
@@ -11,6 +12,18 @@ export const metadata: Metadata = {
 }
 
 const EXTRA = [
+  {
+    href: '/learn/flashcards',
+    icon: Layers,
+    title: 'Flashcard decks',
+    text: `${TOTAL_FLASHCARDS} flashcards in ten topic decks: flip, shuffle, and mark what you know.`,
+  },
+  {
+    href: '/learn/mcq',
+    icon: ListChecks,
+    title: 'MCQ bank',
+    text: `${TOTAL_BANK_MCQ} exam-style questions across ten topics, each with an instant explanation.`,
+  },
   {
     href: '/learn/practice',
     icon: ListChecks,
@@ -44,7 +57,7 @@ export default function LearnPage() {
       eyebrow="Learn"
       title="Free lessons for medical students"
       intro="Short, structured lessons in biochemistry, blood and physiology, written for students who need the facts exactly as their books state them. Every lesson ends with the key points, the traps examiners love, and MCQ practice with explanations. Everything on this page is free and open — no account needed."
-      meta={`${LESSONS.length} lessons · ${TOTAL_MCQ} MCQ questions · free, no login`}
+      meta={`${LESSONS.length} lessons · ${TOTAL_FLASHCARDS} flashcards · ${TOTAL_BANK_MCQ + TOTAL_MCQ} MCQ questions · free, no login`}
     >
       <div className="flex flex-col gap-12">
         {SUBJECTS.map((subject) => (

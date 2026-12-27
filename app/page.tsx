@@ -1,12 +1,13 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
-import { ArrowRight, BookOpen, GraduationCap, HelpCircle, ListChecks, Sparkles } from 'lucide-react'
+import { ArrowRight, BookOpen, GraduationCap, HelpCircle, Layers, ListChecks, Sparkles } from 'lucide-react'
 import { SiteHeader } from '@/components/site-header'
 import { SiteFooter } from '@/components/site-footer'
 import { HomeHub } from '@/components/home-hub'
 import { getDeckGroups, getDeckSummaries } from '@/lib/decks'
 import { canOpen, getAccess } from '@/lib/access'
 import { LESSONS, SUBJECTS, TOTAL_MCQ } from '@/lib/learn'
+import { TOTAL_BANK_MCQ, TOTAL_FLASHCARDS } from '@/lib/learn/bank'
 
 export const metadata: Metadata = {
   title: 'Kart w Ketab | Medical Flashcards, Free Lessons and MCQ Practice',
@@ -82,8 +83,8 @@ export default async function HomePage() {
             Kart w Ketab pairs fill-in-the-blank flashcards with structured lessons in biochemistry,
             blood and physiology. Read a lesson to understand the mechanism, answer its MCQ set to
             find your gaps, then drill the matching deck until every textbook sentence comes back
-            word for word. The lessons, {TOTAL_MCQ} practice questions, glossary and study guide are
-            open to everyone.
+            word for word. The lessons, {TOTAL_FLASHCARDS} flashcards, {TOTAL_BANK_MCQ + TOTAL_MCQ}{' '}
+            practice questions, glossary and study guide are open to everyone.
           </p>
 
           <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
@@ -109,13 +110,25 @@ export default async function HomePage() {
             ))}
           </div>
 
-          <div className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {[
+              {
+                href: '/learn/flashcards',
+                icon: Layers,
+                title: 'Flashcard decks',
+                text: `${TOTAL_FLASHCARDS} flashcards across ten topic decks.`,
+              },
+              {
+                href: '/learn/mcq',
+                icon: ListChecks,
+                title: 'MCQ bank',
+                text: `${TOTAL_BANK_MCQ} questions with instant explanations.`,
+              },
               {
                 href: '/learn/practice',
                 icon: ListChecks,
                 title: 'MCQ practice',
-                text: `${TOTAL_MCQ} questions with instant explanations.`,
+                text: `${TOTAL_MCQ} lesson questions with instant explanations.`,
               },
               {
                 href: '/learn/glossary',

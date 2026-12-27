@@ -1,5 +1,6 @@
 import type { MetadataRoute } from 'next'
 import { LESSONS } from '@/lib/learn'
+import { BANK_DECKS } from '@/lib/learn/bank'
 
 const SITE_URL = 'https://kartwketab.com'
 
@@ -10,6 +11,20 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${SITE_URL}/learn`, lastModified: now, changeFrequency: 'weekly', priority: 0.9 },
     ...LESSONS.map((lesson) => ({
       url: `${SITE_URL}/learn/${lesson.slug}`,
+      lastModified: now,
+      changeFrequency: 'monthly' as const,
+      priority: 0.8,
+    })),
+    { url: `${SITE_URL}/learn/flashcards`, lastModified: now, changeFrequency: 'weekly', priority: 0.9 },
+    ...BANK_DECKS.map((deck) => ({
+      url: `${SITE_URL}/learn/flashcards/${deck.slug}`,
+      lastModified: now,
+      changeFrequency: 'monthly' as const,
+      priority: 0.8,
+    })),
+    { url: `${SITE_URL}/learn/mcq`, lastModified: now, changeFrequency: 'weekly', priority: 0.9 },
+    ...BANK_DECKS.map((deck) => ({
+      url: `${SITE_URL}/learn/mcq/${deck.slug}`,
       lastModified: now,
       changeFrequency: 'monthly' as const,
       priority: 0.8,
