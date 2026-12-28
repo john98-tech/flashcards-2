@@ -1,0 +1,1508 @@
+{
+  "subject": "Anatomy",
+  "topic": "Head, neck, neuroanatomy and limbs anatomy",
+  "flashcards": [
+    {
+      "front": "Which cranial nerve carries smell and passes through the cribriform plate?",
+      "back": "CN I, olfactory nerve; its fila pass through cribriform foramina to the olfactory bulb."
+    },
+    {
+      "front": "Through which opening does the optic nerve enter the cranial cavity?",
+      "back": "Optic canal, together with the ophthalmic artery."
+    },
+    {
+      "front": "Which extraocular muscles are supplied by CN III?",
+      "back": "Medial rectus, superior rectus, inferior rectus, inferior oblique and levator palpebrae superioris; parasympathetics supply sphincter pupillae and ciliary muscle."
+    },
+    {
+      "front": "Which muscle is supplied by the trochlear nerve and what is its main action?",
+      "back": "Superior oblique; it depresses, abducts and intorts the eyeball, especially depression in adduction."
+    },
+    {
+      "front": "Name the three divisions of CN V and their skull exits.",
+      "back": "Ophthalmic V1 via superior orbital fissure, maxillary V2 via foramen rotundum, mandibular V3 via foramen ovale."
+    },
+    {
+      "front": "Which nerve supplies lateral rectus?",
+      "back": "CN VI, abducens nerve, producing abduction of the eye."
+    },
+    {
+      "front": "Where does the facial nerve exit the skull and what does it supply?",
+      "back": "Stylomastoid foramen; muscles of facial expression, stapedius, posterior digastric, stylohyoid, taste anterior two-thirds of tongue and parasympathetics to lacrimal, submandibular and sublingual glands."
+    },
+    {
+      "front": "Which nerves pass through the internal acoustic meatus?",
+      "back": "CN VII and CN VIII, with the labyrinthine artery."
+    },
+    {
+      "front": "What are the main functions of CN IX?",
+      "back": "Taste and sensation from posterior third of tongue, pharyngeal sensation, stylopharyngeus motor supply, parotid parasympathetics and carotid sinus/body afferents."
+    },
+    {
+      "front": "Name three major branches or functions of the vagus nerve in the neck.",
+      "back": "Superior laryngeal nerve, recurrent laryngeal nerve (left in thorax), cardiac branches, and parasympathetic supply to thoracic and most abdominal viscera."
+    },
+    {
+      "front": "Which muscles are supplied by the spinal accessory nerve?",
+      "back": "Sternocleidomastoid and trapezius."
+    },
+    {
+      "front": "Which nerve supplies intrinsic and most extrinsic tongue muscles, and where does it exit?",
+      "back": "CN XII hypoglossal nerve via hypoglossal canal; palatoglossus is the exception, supplied via vagus/pharyngeal plexus."
+    },
+    {
+      "front": "What passes through the foramen magnum?",
+      "back": "Medulla/spinal cord junction, vertebral arteries, anterior and posterior spinal arteries, and spinal roots of CN XI."
+    },
+    {
+      "front": "What passes through foramen rotundum?",
+      "back": "Maxillary division of trigeminal nerve, V2."
+    },
+    {
+      "front": "What passes through foramen ovale?",
+      "back": "Mandibular division V3, accessory meningeal artery and emissary veins."
+    },
+    {
+      "front": "What passes through foramen spinosum and why is it clinically important?",
+      "back": "Middle meningeal artery and vein and meningeal branch of V3; injury can cause extradural haematoma."
+    },
+    {
+      "front": "What passes through the carotid canal?",
+      "back": "Internal carotid artery and internal carotid sympathetic plexus."
+    },
+    {
+      "front": "What passes through the jugular foramen?",
+      "back": "CN IX, X and XI and the internal jugular vein, continuing from sigmoid sinus."
+    },
+    {
+      "front": "What passes through the superior orbital fissure?",
+      "back": "CN III, IV, V1 and VI and the superior ophthalmic vein."
+    },
+    {
+      "front": "Why is the pterion clinically vulnerable?",
+      "back": "Thin skull overlying the anterior branch of middle meningeal artery; fracture may cause extradural haematoma."
+    },
+    {
+      "front": "Where is the anterior fontanelle and which sutures meet there?",
+      "back": "Bregma, junction of sagittal and coronal sutures; usually closes by about 18 months."
+    },
+    {
+      "front": "Where is the posterior fontanelle?",
+      "back": "Lambda, junction of sagittal and lambdoid sutures; closes early in infancy."
+    },
+    {
+      "front": "Which structures lie in the cavernous sinus?",
+      "back": "Internal carotid artery and CN VI within the sinus; CN III, IV, V1 and V2 in its lateral wall."
+    },
+    {
+      "front": "What is the tentorium cerebelli?",
+      "back": "Dural fold separating occipital lobes above from cerebellum below, with an opening for the midbrain."
+    },
+    {
+      "front": "Where is most CSF produced?",
+      "back": "Choroid plexus of the ventricles, mainly lateral ventricles."
+    },
+    {
+      "front": "Trace CSF flow from lateral ventricles to subarachnoid space.",
+      "back": "Lateral ventricles -> interventricular foramina of Monro -> third ventricle -> cerebral aqueduct -> fourth ventricle -> foramina of Magendie and Luschka -> subarachnoid space."
+    },
+    {
+      "front": "At what level is lumbar puncture usually performed and why?",
+      "back": "L3/L4 or L4/L5, below the conus medullaris which normally ends at L1/L2."
+    },
+    {
+      "front": "List the components of the circle of Willis.",
+      "back": "Anterior cerebral and anterior communicating arteries, internal carotid arteries, posterior communicating arteries, posterior cerebral arteries and basilar tip."
+    },
+    {
+      "front": "What territory does the anterior cerebral artery supply?",
+      "back": "Medial frontal and parietal lobes including paracentral lobule, so leg and foot function predominate."
+    },
+    {
+      "front": "What territory does the middle cerebral artery supply?",
+      "back": "Most lateral cerebral hemisphere including face/arm motor and sensory areas and, in dominant hemisphere, Broca and Wernicke areas."
+    },
+    {
+      "front": "What territory does the posterior cerebral artery supply?",
+      "back": "Occipital lobe and inferomedial temporal lobe, including primary visual cortex."
+    },
+    {
+      "front": "How is the basilar artery formed?",
+      "back": "Union of the two vertebral arteries at the pontomedullary junction."
+    },
+    {
+      "front": "What does the anterior spinal artery supply?",
+      "back": "Anterior two-thirds of spinal cord, including corticospinal and spinothalamic tracts."
+    },
+    {
+      "front": "Which artery supplies the lateral medulla and what syndrome follows occlusion?",
+      "back": "Posterior inferior cerebellar artery; lateral medullary (Wallenberg) syndrome."
+    },
+    {
+      "front": "Name the branches of the external carotid artery.",
+      "back": "Superior thyroid, ascending pharyngeal, lingual, facial, occipital, posterior auricular, maxillary and superficial temporal arteries."
+    },
+    {
+      "front": "At what level does the common carotid artery bifurcate?",
+      "back": "At the upper border of thyroid cartilage, approximately C4 (C3/C4 disc)."
+    },
+    {
+      "front": "What is the function of the carotid sinus?",
+      "back": "Baroreceptor detecting blood pressure change; afferents travel mainly in CN IX."
+    },
+    {
+      "front": "What is the function of the carotid body?",
+      "back": "Peripheral chemoreceptor sensing low oxygen, high carbon dioxide and low pH; afferents mainly via CN IX."
+    },
+    {
+      "front": "Through which cervical transverse foramina does the vertebral artery usually pass?",
+      "back": "C6 to C1, then through foramen magnum; it does not usually pass through C7."
+    },
+    {
+      "front": "What muscle divides the subclavian artery into three parts?",
+      "back": "Scalenus anterior."
+    },
+    {
+      "front": "Give the order of brachial plexus organisation.",
+      "back": "Roots C5-T1 -> trunks -> divisions -> cords -> terminal branches."
+    },
+    {
+      "front": "What causes Erb palsy and what posture results?",
+      "back": "Upper trunk C5-C6 injury; arm hangs adducted, medially rotated and pronated, the waiter tip posture."
+    },
+    {
+      "front": "What causes Klumpke palsy?",
+      "back": "Lower trunk C8-T1 injury, causing intrinsic hand muscle weakness and claw hand, sometimes Horner syndrome."
+    },
+    {
+      "front": "Which nerve is at risk in surgical neck of humerus fracture and what is lost?",
+      "back": "Axillary nerve; deltoid and teres minor weakness and sensory loss over regimental badge area."
+    },
+    {
+      "front": "Which nerve is injured in midshaft humeral fracture and what deficit follows?",
+      "back": "Radial nerve in spiral groove; wrist and finger extension weakness causing wrist drop."
+    },
+    {
+      "front": "What are the motor effects of median nerve injury at the wrist?",
+      "back": "Thenar weakness and loss of thumb opposition, with impaired precision grip; forearm flexors are spared."
+    },
+    {
+      "front": "What deformity follows ulnar nerve injury and why?",
+      "back": "Clawing especially of ring and little fingers from loss of interossei and medial lumbricals with unopposed long extensors/flexors."
+    },
+    {
+      "front": "Which nerve supplies coracobrachialis, biceps and brachialis?",
+      "back": "Musculocutaneous nerve, C5-C7, continuing as lateral cutaneous nerve of forearm."
+    },
+    {
+      "front": "Which nerve supplies serratus anterior and what happens if injured?",
+      "back": "Long thoracic nerve C5-C7; winged scapula, especially on pushing against a wall."
+    },
+    {
+      "front": "Which muscles form the rotator cuff?",
+      "back": "Supraspinatus, infraspinatus, teres minor and subscapularis."
+    },
+    {
+      "front": "Which muscle initiates arm abduction and which continues it to 90 degrees?",
+      "back": "Supraspinatus initiates abduction; deltoid is the main abductor to about 90 degrees."
+    },
+    {
+      "front": "What are the actions of biceps brachii?",
+      "back": "Elbow flexion and powerful supination, especially with elbow flexed; weak shoulder flexion."
+    },
+    {
+      "front": "Which nerve supplies triceps brachii?",
+      "back": "Radial nerve; triceps extends the elbow."
+    },
+    {
+      "front": "Which muscle is the main elbow flexor in all forearm positions?",
+      "back": "Brachialis, supplied mainly by musculocutaneous nerve."
+    },
+    {
+      "front": "Which muscles form the thenar eminence and what nerve supplies most of them?",
+      "back": "Abductor pollicis brevis, flexor pollicis brevis and opponens pollicis; mainly recurrent branch of median nerve."
+    },
+    {
+      "front": "Which nerve supplies hypothenar muscles and interossei?",
+      "back": "Deep branch of ulnar nerve."
+    },
+    {
+      "front": "What do palmar and dorsal interossei do?",
+      "back": "Palmar interossei adduct fingers (PAD); dorsal interossei abduct fingers (DAB)."
+    },
+    {
+      "front": "Which lumbricals are supplied by median and ulnar nerves?",
+      "back": "Lateral two by median nerve; medial two by ulnar nerve."
+    },
+    {
+      "front": "What lies in the anatomical snuffbox floor and crosses it?",
+      "back": "Floor is scaphoid and trapezium; radial artery crosses the floor, cephalic vein and superficial radial nerve are superficial."
+    },
+    {
+      "front": "What passes through the carpal tunnel?",
+      "back": "Median nerve, four flexor digitorum superficialis tendons, four flexor digitorum profundus tendons and flexor pollicis longus."
+    },
+    {
+      "front": "What passes through Guyon canal?",
+      "back": "Ulnar nerve and ulnar artery at the wrist, superficial to flexor retinaculum."
+    },
+    {
+      "front": "What are the roots and main actions of the femoral nerve?",
+      "back": "L2-L4; supplies quadriceps and other anterior thigh muscles, knee extension and hip flexion contribution, sensation anteromedial thigh and medial leg via saphenous nerve."
+    },
+    {
+      "front": "What are the roots and function of the obturator nerve?",
+      "back": "L2-L4; supplies medial thigh adductors and sensation to medial thigh."
+    },
+    {
+      "front": "What are the two terminal divisions of the sciatic nerve?",
+      "back": "Tibial nerve and common fibular (peroneal) nerve."
+    },
+    {
+      "front": "Which nerve winds around the fibular neck and what injury causes?",
+      "back": "Common fibular nerve; foot drop with loss of dorsiflexion and eversion."
+    },
+    {
+      "front": "What movements and sensation are supplied by tibial nerve in the leg/foot?",
+      "back": "Plantarflexion, inversion, toe flexion and sensation to sole via medial and lateral plantar nerves."
+    },
+    {
+      "front": "Which nerve supplies gluteus medius and minimus and what sign follows injury?",
+      "back": "Superior gluteal nerve; Trendelenburg gait with pelvic drop on opposite side during stance."
+    },
+    {
+      "front": "Which nerve supplies gluteus maximus?",
+      "back": "Inferior gluteal nerve; gluteus maximus extends and laterally rotates hip."
+    },
+    {
+      "front": "What are the roots of pudendal nerve and its main role?",
+      "back": "S2-S4; motor and sensory supply to perineum including external anal and urethral sphincters."
+    },
+    {
+      "front": "List femoral triangle contents from lateral to medial.",
+      "back": "Femoral nerve, artery, vein and lymphatics (NAVL), within the femoral sheath except nerve lies outside sheath."
+    },
+    {
+      "front": "What passes through the adductor canal?",
+      "back": "Femoral artery and vein, saphenous nerve and nerve to vastus medialis."
+    },
+    {
+      "front": "What are the main contents of the popliteal fossa?",
+      "back": "Popliteal artery and vein, tibial nerve, common fibular nerve, small saphenous vein and lymph nodes."
+    },
+    {
+      "front": "Which nerve supplies anterior compartment of leg and what movement results?",
+      "back": "Deep fibular nerve; dorsiflexion and toe extension, sensation first web space."
+    },
+    {
+      "front": "Which nerve supplies lateral compartment of leg?",
+      "back": "Superficial fibular nerve; fibularis longus and brevis evert the foot."
+    },
+    {
+      "front": "Which nerve supplies posterior compartment of leg?",
+      "back": "Tibial nerve; plantarflexion and toe flexion."
+    },
+    {
+      "front": "Name the four parts of quadriceps femoris.",
+      "back": "Rectus femoris, vastus lateralis, vastus medialis and vastus intermedius."
+    },
+    {
+      "front": "Which muscles form the hamstrings and what is the exception to sciatic supply?",
+      "back": "Semitendinosus, semimembranosus and biceps femoris; short head of biceps is supplied by common fibular division, others by tibial division."
+    },
+    {
+      "front": "What is the main action of gluteus medius?",
+      "back": "Hip abduction and pelvic stabilisation during walking."
+    },
+    {
+      "front": "Which muscle is the strongest hip flexor and what supplies it?",
+      "back": "Iliopsoas; psoas major by lumbar plexus branches and iliacus by femoral nerve."
+    },
+    {
+      "front": "What does the anterior cruciate ligament prevent?",
+      "back": "Anterior translation of tibia relative to femur and excessive rotation."
+    },
+    {
+      "front": "What does the posterior cruciate ligament prevent?",
+      "back": "Posterior translation of tibia relative to femur, especially in knee flexion."
+    },
+    {
+      "front": "Which ankle ligament is most commonly sprained in inversion injury?",
+      "back": "Anterior talofibular ligament, part of lateral ligament complex."
+    },
+    {
+      "front": "What is the strongest ligament of the hip joint?",
+      "back": "Iliofemoral ligament, resisting hyperextension."
+    },
+    {
+      "front": "Why is the shoulder joint prone to dislocation?",
+      "back": "Large humeral head articulates with shallow glenoid; stability depends heavily on rotator cuff and labrum."
+    },
+    {
+      "front": "Where are the thyroid lobes and isthmus located?",
+      "back": "Lobes lie beside larynx/trachea, isthmus crosses trachea usually at second to fourth tracheal rings."
+    },
+    {
+      "front": "Where are parathyroid glands usually found and what do they secrete?",
+      "back": "Posterior surface of thyroid lobes; parathyroid hormone regulating calcium."
+    },
+    {
+      "front": "How do right and left recurrent laryngeal nerves differ in course?",
+      "back": "Right loops under right subclavian artery; left loops under aortic arch in thorax."
+    },
+    {
+      "front": "What does the external branch of superior laryngeal nerve supply?",
+      "back": "Cricothyroid muscle, tensing vocal cords for pitch."
+    },
+    {
+      "front": "Name the main laryngeal cartilages.",
+      "back": "Thyroid, cricoid, epiglottis, paired arytenoid, corniculate and cuneiform cartilages."
+    },
+    {
+      "front": "What are the three parts of the pharynx?",
+      "back": "Nasopharynx, oropharynx and laryngopharynx."
+    },
+    {
+      "front": "What structures form the basal ganglia?",
+      "back": "Caudate nucleus, putamen, globus pallidus, subthalamic nucleus and substantia nigra functionally."
+    },
+    {
+      "front": "What passes through the posterior limb of internal capsule?",
+      "back": "Corticospinal and corticobulbar fibres and somatosensory thalamocortical fibres."
+    },
+    {
+      "front": "Where is Broca area and what deficit follows damage?",
+      "back": "Inferior frontal gyrus of dominant hemisphere; expressive aphasia with relatively preserved comprehension."
+    },
+    {
+      "front": "Where is Wernicke area and what deficit follows damage?",
+      "back": "Posterior superior temporal gyrus of dominant hemisphere; receptive aphasia with fluent but meaningless speech."
+    },
+    {
+      "front": "What are the main functions of the hypothalamus?",
+      "back": "Autonomic, endocrine, temperature, thirst, hunger, sleep-wake and circadian regulation."
+    },
+    {
+      "front": "What is the main role of the thalamus?",
+      "back": "Major relay and integration centre for sensory pathways to cerebral cortex, except olfaction."
+    },
+    {
+      "front": "What tract carries fine touch, vibration and proprioception and where does it decussate?",
+      "back": "Dorsal column-medial lemniscus pathway; decussates in caudal medulla."
+    },
+    {
+      "front": "What tract carries pain and temperature and where does it decussate?",
+      "back": "Spinothalamic tract; fibres decussate in anterior white commissure near their spinal level."
+    },
+    {
+      "front": "Where do most corticospinal fibres decussate?",
+      "back": "Pyramidal decussation in caudal medulla, forming lateral corticospinal tract."
+    },
+    {
+      "front": "What are the boundaries of the posterior triangle of neck?",
+      "back": "Posterior border of sternocleidomastoid, anterior border of trapezius and middle third of clavicle."
+    }
+  ],
+  "mcqs": [
+    {
+      "question": "A patient cannot abduct the right eye. Which nerve is lesioned?",
+      "options": [
+        "Abducens nerve",
+        "Trochlear nerve",
+        "Oculomotor nerve",
+        "Facial nerve"
+      ],
+      "answer": 0,
+      "explanation": "CN VI supplies lateral rectus, the abductor of the eye."
+    },
+    {
+      "question": "Ptosis, a dilated pupil and a down-and-out eye suggest lesion of which nerve?",
+      "options": [
+        "Abducens nerve",
+        "Oculomotor nerve",
+        "Trochlear nerve",
+        "Trigeminal nerve"
+      ],
+      "answer": 1,
+      "explanation": "CN III supplies levator palpebrae, most extraocular muscles and pupillary constriction."
+    },
+    {
+      "question": "Loss of sensation over the cheek and upper teeth implicates which division?",
+      "options": [
+        "Ophthalmic division V1",
+        "Mandibular division V3",
+        "Maxillary division V2",
+        "Facial nerve"
+      ],
+      "answer": 2,
+      "explanation": "V2 supplies midface, maxilla and upper teeth."
+    },
+    {
+      "question": "Weakness of jaw closure after skull base injury suggests damage to which nerve division?",
+      "options": [
+        "Maxillary division V2",
+        "Ophthalmic division V1",
+        "Hypoglossal nerve",
+        "Mandibular division V3"
+      ],
+      "answer": 3,
+      "explanation": "Motor fibres of CN V travel with V3 to muscles of mastication."
+    },
+    {
+      "question": "A patient cannot close the eye or smile on one side, including forehead. Which nerve is affected?",
+      "options": [
+        "Facial nerve",
+        "Trigeminal nerve",
+        "Glossopharyngeal nerve",
+        "Accessory nerve"
+      ],
+      "answer": 0,
+      "explanation": "Lower motor neuron facial lesion affects whole ipsilateral face."
+    },
+    {
+      "question": "Tongue deviates to the right on protrusion. Which nerve is damaged?",
+      "options": [
+        "Left hypoglossal nerve",
+        "Right hypoglossal nerve",
+        "Right vagus nerve",
+        "Right glossopharyngeal nerve"
+      ],
+      "answer": 1,
+      "explanation": "Genioglossus pushes tongue toward the weak side."
+    },
+    {
+      "question": "Hoarseness after thyroid surgery most likely reflects injury to which nerve?",
+      "options": [
+        "Superior laryngeal internal branch",
+        "Phrenic nerve",
+        "Recurrent laryngeal nerve",
+        "Accessory nerve"
+      ],
+      "answer": 2,
+      "explanation": "Recurrent laryngeal nerve supplies most intrinsic laryngeal muscles."
+    },
+    {
+      "question": "Inability to shrug the shoulder suggests lesion of which nerve?",
+      "options": [
+        "Axillary nerve",
+        "Long thoracic nerve",
+        "Suprascapular nerve",
+        "Accessory nerve"
+      ],
+      "answer": 3,
+      "explanation": "CN XI supplies trapezius, used in shoulder shrugging."
+    },
+    {
+      "question": "An extradural haematoma after temporal bone fracture is classically from rupture of which artery?",
+      "options": [
+        "Middle meningeal artery",
+        "Anterior cerebral artery",
+        "Ophthalmic artery",
+        "Vertebral artery"
+      ],
+      "answer": 0,
+      "explanation": "Middle meningeal artery runs deep to pterion and temporal bone."
+    },
+    {
+      "question": "Which foramen transmits the mandibular nerve?",
+      "options": [
+        "Foramen rotundum",
+        "Foramen ovale",
+        "Foramen spinosum",
+        "Jugular foramen"
+      ],
+      "answer": 1,
+      "explanation": "V3 exits through foramen ovale."
+    },
+    {
+      "question": "Which structure passes through foramen rotundum?",
+      "options": [
+        "Mandibular nerve",
+        "Middle meningeal artery",
+        "Maxillary nerve",
+        "Internal carotid artery"
+      ],
+      "answer": 2,
+      "explanation": "V2 passes through foramen rotundum into pterygopalatine fossa."
+    },
+    {
+      "question": "CSF reaches the fourth ventricle through which channel?",
+      "options": [
+        "Interventricular foramen",
+        "Central canal only",
+        "Foramen of Magendie",
+        "Cerebral aqueduct"
+      ],
+      "answer": 3,
+      "explanation": "Aqueduct connects third and fourth ventricles."
+    },
+    {
+      "question": "Obstruction of the cerebral aqueduct causes enlargement mainly of which ventricles?",
+      "options": [
+        "Lateral and third ventricles",
+        "Fourth ventricle only",
+        "Lateral ventricles only",
+        "All ventricles equally"
+      ],
+      "answer": 0,
+      "explanation": "CSF accumulates upstream of aqueduct obstruction."
+    },
+    {
+      "question": "Lumbar puncture is safest below which vertebral level in adults?",
+      "options": [
+        "T12/L1",
+        "L1/L2",
+        "L5/S1 only",
+        "C7/T1"
+      ],
+      "answer": 1,
+      "explanation": "Conus normally ends at L1/L2, so lower levels avoid cord injury."
+    },
+    {
+      "question": "A medial frontal lobe infarct causing contralateral leg weakness is in which arterial territory?",
+      "options": [
+        "Middle cerebral artery",
+        "Posterior cerebral artery",
+        "Anterior cerebral artery",
+        "Basilar artery"
+      ],
+      "answer": 2,
+      "explanation": "ACA supplies paracentral lobule representing leg."
+    },
+    {
+      "question": "Expressive aphasia with face and arm weakness suggests occlusion of which artery?",
+      "options": [
+        "Anterior cerebral artery",
+        "Posterior cerebral artery",
+        "Anterior spinal artery",
+        "Middle cerebral artery"
+      ],
+      "answer": 3,
+      "explanation": "Dominant MCA supplies Broca area and lateral motor cortex."
+    },
+    {
+      "question": "Homonymous hemianopia with macular sparing suggests infarct of which artery?",
+      "options": [
+        "Posterior cerebral artery",
+        "Middle cerebral artery",
+        "Anterior cerebral artery",
+        "Ophthalmic artery"
+      ],
+      "answer": 0,
+      "explanation": "PCA supplies occipital visual cortex; macular sparing may occur from collateral supply."
+    },
+    {
+      "question": "Locked-in syndrome most often follows occlusion of which artery?",
+      "options": [
+        "Anterior cerebral artery",
+        "Basilar artery",
+        "Internal carotid artery",
+        "Posterior inferior cerebellar artery"
+      ],
+      "answer": 1,
+      "explanation": "Ventral pontine infarction interrupts descending motor tracts."
+    },
+    {
+      "question": "Loss of pain and temperature with preserved vibration after spinal cord infarct suggests which artery occlusion?",
+      "options": [
+        "Posterior spinal artery",
+        "Middle cerebral artery",
+        "Anterior spinal artery",
+        "Vertebral artery only"
+      ],
+      "answer": 2,
+      "explanation": "Anterior cord syndrome affects spinothalamic and corticospinal tracts, sparing dorsal columns."
+    },
+    {
+      "question": "Ipsilateral facial pain loss and contralateral body pain loss occur in lateral medullary syndrome from occlusion of which artery?",
+      "options": [
+        "Anterior inferior cerebellar artery",
+        "Superior cerebellar artery",
+        "Basilar artery",
+        "Posterior inferior cerebellar artery"
+      ],
+      "answer": 3,
+      "explanation": "PICA supplies lateral medulla."
+    },
+    {
+      "question": "Which artery is palpated in the anatomical snuffbox?",
+      "options": [
+        "Radial artery",
+        "Ulnar artery",
+        "Brachial artery",
+        "Axillary artery"
+      ],
+      "answer": 0,
+      "explanation": "Radial artery crosses scaphoid in snuffbox."
+    },
+    {
+      "question": "Which nerve is damaged by a fractured surgical neck of humerus?",
+      "options": [
+        "Radial nerve",
+        "Axillary nerve",
+        "Median nerve",
+        "Ulnar nerve"
+      ],
+      "answer": 1,
+      "explanation": "Axillary nerve winds around surgical neck with posterior circumflex humeral artery."
+    },
+    {
+      "question": "Wrist drop after humeral shaft fracture indicates injury to which nerve?",
+      "options": [
+        "Median nerve",
+        "Ulnar nerve",
+        "Radial nerve",
+        "Musculocutaneous nerve"
+      ],
+      "answer": 2,
+      "explanation": "Radial nerve supplies wrist and finger extensors."
+    },
+    {
+      "question": "Loss of thumb opposition and thenar wasting indicate compression of which nerve?",
+      "options": [
+        "Ulnar nerve",
+        "Radial nerve",
+        "Anterior interosseous nerve",
+        "Median nerve"
+      ],
+      "answer": 3,
+      "explanation": "Carpal tunnel syndrome affects median nerve thenar branch."
+    },
+    {
+      "question": "Claw hand with sensory loss over little finger indicates lesion of which nerve?",
+      "options": [
+        "Ulnar nerve",
+        "Median nerve",
+        "Radial nerve",
+        "Axillary nerve"
+      ],
+      "answer": 0,
+      "explanation": "Ulnar nerve supplies most intrinsic hand muscles and medial hand sensation."
+    },
+    {
+      "question": "Winged scapula after mastectomy suggests injury to which nerve?",
+      "options": [
+        "Dorsal scapular nerve",
+        "Long thoracic nerve",
+        "Thoracodorsal nerve",
+        "Suprascapular nerve"
+      ],
+      "answer": 1,
+      "explanation": "Long thoracic nerve supplies serratus anterior."
+    },
+    {
+      "question": "Weakness of elbow flexion and forearm supination with lateral forearm numbness suggests which nerve lesion?",
+      "options": [
+        "Radial nerve",
+        "Median nerve",
+        "Musculocutaneous nerve",
+        "Ulnar nerve"
+      ],
+      "answer": 2,
+      "explanation": "Musculocutaneous supplies anterior arm and lateral forearm sensation."
+    },
+    {
+      "question": "Which muscle is tested by resisted abduction of the arm in the scapular plane with thumb down?",
+      "options": [
+        "Infraspinatus",
+        "Subscapularis",
+        "Teres minor",
+        "Supraspinatus"
+      ],
+      "answer": 3,
+      "explanation": "Empty-can test assesses supraspinatus."
+    },
+    {
+      "question": "Which rotator cuff muscle is the main lateral rotator tested with elbow at side?",
+      "options": [
+        "Infraspinatus",
+        "Supraspinatus",
+        "Subscapularis",
+        "Deltoid"
+      ],
+      "answer": 0,
+      "explanation": "Infraspinatus laterally rotates humerus."
+    },
+    {
+      "question": "Ape hand deformity results from loss of which nerve function?",
+      "options": [
+        "Ulnar interossei",
+        "Median thenar muscles",
+        "Radial extensors",
+        "Axillary deltoid"
+      ],
+      "answer": 1,
+      "explanation": "Thenar wasting flattens thumb eminence."
+    },
+    {
+      "question": "Froment sign tests weakness of which muscle?",
+      "options": [
+        "Abductor pollicis brevis",
+        "Opponens pollicis",
+        "Adductor pollicis",
+        "Flexor pollicis longus"
+      ],
+      "answer": 2,
+      "explanation": "Ulnar-innervated adductor pollicis weakness causes thumb IP flexion during pinch."
+    },
+    {
+      "question": "Which nerve supplies skin of the first dorsal web space of hand?",
+      "options": [
+        "Median nerve",
+        "Ulnar nerve",
+        "Musculocutaneous nerve",
+        "Radial nerve"
+      ],
+      "answer": 3,
+      "explanation": "Superficial radial nerve supplies dorsolateral hand."
+    },
+    {
+      "question": "Which structure is most superficial in the carpal tunnel?",
+      "options": [
+        "Median nerve",
+        "Flexor pollicis longus",
+        "Flexor digitorum profundus",
+        "Ulnar artery"
+      ],
+      "answer": 0,
+      "explanation": "Median nerve lies just deep to flexor retinaculum."
+    },
+    {
+      "question": "Scaphoid fracture pain is classically felt where?",
+      "options": [
+        "Hypothenar eminence",
+        "Anatomical snuffbox",
+        "Palmar wrist crease",
+        "Elbow"
+      ],
+      "answer": 1,
+      "explanation": "Scaphoid forms floor of snuffbox."
+    },
+    {
+      "question": "Which nerve roots form the upper trunk of brachial plexus?",
+      "options": [
+        "C7 only",
+        "C8 and T1",
+        "C5 and C6",
+        "C3 and C4"
+      ],
+      "answer": 2,
+      "explanation": "Upper trunk is C5-C6."
+    },
+    {
+      "question": "Which nerve roots form the lower trunk of brachial plexus?",
+      "options": [
+        "C5 and C6",
+        "C6 and C7",
+        "T1 and T2",
+        "C8 and T1"
+      ],
+      "answer": 3,
+      "explanation": "Lower trunk is C8-T1."
+    },
+    {
+      "question": "Horner syndrome with claw hand after brachial plexus injury suggests lesion at which level?",
+      "options": [
+        "T1 root/lower trunk",
+        "C5 root",
+        "Posterior cord",
+        "Lateral cord"
+      ],
+      "answer": 0,
+      "explanation": "T1 carries sympathetic outflow to head."
+    },
+    {
+      "question": "Which cord gives rise to axillary and radial nerves?",
+      "options": [
+        "Lateral cord",
+        "Posterior cord",
+        "Medial cord",
+        "Upper trunk"
+      ],
+      "answer": 1,
+      "explanation": "Posterior cord continues as radial and gives axillary nerve."
+    },
+    {
+      "question": "Which cord gives rise to musculocutaneous nerve?",
+      "options": [
+        "Medial cord",
+        "Posterior cord",
+        "Lateral cord",
+        "Lower trunk"
+      ],
+      "answer": 2,
+      "explanation": "Lateral cord gives musculocutaneous and lateral root of median."
+    },
+    {
+      "question": "Which cord gives rise to ulnar nerve?",
+      "options": [
+        "Lateral cord",
+        "Posterior cord",
+        "Upper trunk",
+        "Medial cord"
+      ],
+      "answer": 3,
+      "explanation": "Medial cord continues as ulnar nerve and gives medial root of median."
+    },
+    {
+      "question": "Loss of knee extension and absent knee jerk indicate lesion of which nerve?",
+      "options": [
+        "Femoral nerve",
+        "Obturator nerve",
+        "Sciatic nerve",
+        "Superior gluteal nerve"
+      ],
+      "answer": 0,
+      "explanation": "Femoral nerve supplies quadriceps and patellar reflex."
+    },
+    {
+      "question": "Weak thigh adduction and medial thigh numbness indicate which nerve lesion?",
+      "options": [
+        "Femoral nerve",
+        "Obturator nerve",
+        "Lateral femoral cutaneous nerve",
+        "Pudendal nerve"
+      ],
+      "answer": 1,
+      "explanation": "Obturator nerve supplies adductor compartment."
+    },
+    {
+      "question": "Meralgia paraesthetica involves compression of which nerve?",
+      "options": [
+        "Femoral nerve",
+        "Obturator nerve",
+        "Lateral femoral cutaneous nerve",
+        "Saphenous nerve"
+      ],
+      "answer": 2,
+      "explanation": "It supplies anterolateral thigh sensation."
+    },
+    {
+      "question": "Foot drop after fibular neck fracture is due to injury of which nerve?",
+      "options": [
+        "Tibial nerve",
+        "Deep fibular nerve only",
+        "Superficial fibular nerve only",
+        "Common fibular nerve"
+      ],
+      "answer": 3,
+      "explanation": "Common fibular divides into deep and superficial branches."
+    },
+    {
+      "question": "Loss of plantarflexion and absent ankle jerk suggest lesion of which nerve/root?",
+      "options": [
+        "Tibial nerve/S1",
+        "Common fibular nerve/L4",
+        "Femoral nerve/L3",
+        "Obturator nerve/L2"
+      ],
+      "answer": 0,
+      "explanation": "S1 contributes to plantarflexors and ankle reflex."
+    },
+    {
+      "question": "Trendelenburg sign indicates weakness of which muscle group?",
+      "options": [
+        "Hip flexors",
+        "Hip abductors",
+        "Hip extensors",
+        "Knee extensors"
+      ],
+      "answer": 1,
+      "explanation": "Gluteus medius/minimus stabilise pelvis."
+    },
+    {
+      "question": "Which nerve supplies gluteus maximus?",
+      "options": [
+        "Superior gluteal nerve",
+        "Pudendal nerve",
+        "Inferior gluteal nerve",
+        "Sciatic nerve"
+      ],
+      "answer": 2,
+      "explanation": "Inferior gluteal nerve supplies gluteus maximus."
+    },
+    {
+      "question": "Which muscle is the main hip flexor crossing from lumbar spine to femur?",
+      "options": [
+        "Gluteus medius",
+        "Rectus femoris only",
+        "Sartorius",
+        "Psoas major"
+      ],
+      "answer": 3,
+      "explanation": "Psoas major joins iliacus to lesser trochanter."
+    },
+    {
+      "question": "Which ligament prevents hyperextension of the hip?",
+      "options": [
+        "Iliofemoral ligament",
+        "Pubofemoral ligament",
+        "Ischiofemoral ligament",
+        "Ligamentum teres"
+      ],
+      "answer": 0,
+      "explanation": "Iliofemoral is strongest hip ligament."
+    },
+    {
+      "question": "Anterior drawer test of knee assesses integrity of which ligament?",
+      "options": [
+        "Posterior cruciate ligament",
+        "Anterior cruciate ligament",
+        "Medial collateral ligament",
+        "Lateral collateral ligament"
+      ],
+      "answer": 1,
+      "explanation": "ACL resists anterior tibial translation."
+    },
+    {
+      "question": "Posterior sag sign indicates injury to which ligament?",
+      "options": [
+        "Anterior cruciate ligament",
+        "Patellar ligament",
+        "Posterior cruciate ligament",
+        "Arcuate ligament"
+      ],
+      "answer": 2,
+      "explanation": "PCL resists posterior tibial displacement."
+    },
+    {
+      "question": "Valgus stress injury of knee primarily damages which ligament?",
+      "options": [
+        "Lateral collateral ligament",
+        "Anterior cruciate ligament only",
+        "Posterior cruciate ligament only",
+        "Medial collateral ligament"
+      ],
+      "answer": 3,
+      "explanation": "MCL resists valgus force."
+    },
+    {
+      "question": "Unhappy triad of knee involves ACL, MCL and which structure?",
+      "options": [
+        "Medial meniscus",
+        "Lateral meniscus",
+        "Patella",
+        "Quadriceps tendon"
+      ],
+      "answer": 0,
+      "explanation": "Classic triad is ACL, MCL and medial meniscus."
+    },
+    {
+      "question": "Inversion ankle sprain most commonly injures which ligament?",
+      "options": [
+        "Deltoid ligament",
+        "Anterior talofibular ligament",
+        "Calcaneofibular ligament only",
+        "Spring ligament"
+      ],
+      "answer": 1,
+      "explanation": "ATFL is weakest lateral ligament."
+    },
+    {
+      "question": "Which tendon is palpated behind medial malleolus and supports medial arch?",
+      "options": [
+        "Tibialis anterior",
+        "Fibularis longus",
+        "Tibialis posterior",
+        "Flexor hallucis longus only"
+      ],
+      "answer": 2,
+      "explanation": "Tibialis posterior inverts and supports arch."
+    },
+    {
+      "question": "Which compartment of leg contains tibialis anterior?",
+      "options": [
+        "Lateral compartment",
+        "Superficial posterior compartment",
+        "Deep posterior compartment",
+        "Anterior compartment"
+      ],
+      "answer": 3,
+      "explanation": "Tibialis anterior dorsiflexes and inverts."
+    },
+    {
+      "question": "Which muscle everts foot and supports transverse arch?",
+      "options": [
+        "Fibularis longus",
+        "Tibialis posterior",
+        "Gastrocnemius",
+        "Soleus"
+      ],
+      "answer": 0,
+      "explanation": "Fibularis longus crosses sole to first metatarsal base."
+    },
+    {
+      "question": "Which muscle is tested by standing on tiptoe?",
+      "options": [
+        "Tibialis anterior",
+        "Gastrocnemius and soleus",
+        "Fibularis tertius",
+        "Extensor hallucis longus"
+      ],
+      "answer": 1,
+      "explanation": "Triceps surae plantarflexes ankle."
+    },
+    {
+      "question": "Which nerve supplies skin of medial leg and foot arch?",
+      "options": [
+        "Sural nerve",
+        "Superficial fibular nerve",
+        "Saphenous nerve",
+        "Tibial nerve"
+      ],
+      "answer": 2,
+      "explanation": "Saphenous is branch of femoral nerve."
+    },
+    {
+      "question": "Which vessel is most medial in femoral triangle?",
+      "options": [
+        "Femoral artery",
+        "Femoral nerve",
+        "Great saphenous vein",
+        "Femoral vein"
+      ],
+      "answer": 3,
+      "explanation": "Order lateral to medial is nerve, artery, vein."
+    },
+    {
+      "question": "Femoral hernia protrudes through which canal?",
+      "options": [
+        "Femoral canal",
+        "Inguinal canal",
+        "Adductor canal",
+        "Obturator canal"
+      ],
+      "answer": 0,
+      "explanation": "Femoral canal is medial compartment of femoral sheath."
+    },
+    {
+      "question": "Which artery becomes popliteal artery at adductor hiatus?",
+      "options": [
+        "External iliac artery",
+        "Femoral artery",
+        "Profunda femoris artery",
+        "Anterior tibial artery"
+      ],
+      "answer": 1,
+      "explanation": "Femoral artery passes through adductor magnus opening."
+    },
+    {
+      "question": "Which nerve lies most superficial and lateral in popliteal fossa?",
+      "options": [
+        "Tibial nerve",
+        "Popliteal artery",
+        "Common fibular nerve",
+        "Popliteal vein"
+      ],
+      "answer": 2,
+      "explanation": "Common fibular nerve runs along biceps femoris."
+    },
+    {
+      "question": "Which muscle unlocks the knee to initiate flexion?",
+      "options": [
+        "Quadriceps",
+        "Gastrocnemius",
+        "Semimembranosus",
+        "Popliteus"
+      ],
+      "answer": 3,
+      "explanation": "Popliteus laterally rotates femur on tibia in standing."
+    },
+    {
+      "question": "Which structure passes behind lateral malleolus?",
+      "options": [
+        "Fibularis longus and brevis tendons",
+        "Tibialis posterior tendon",
+        "Flexor hallucis longus tendon",
+        "Anterior tibial artery"
+      ],
+      "answer": 0,
+      "explanation": "Fibular tendons lie behind lateral malleolus."
+    },
+    {
+      "question": "Which artery pulse is felt behind medial malleolus?",
+      "options": [
+        "Dorsalis pedis artery",
+        "Posterior tibial artery",
+        "Anterior tibial artery",
+        "Fibular artery"
+      ],
+      "answer": 1,
+      "explanation": "Posterior tibial artery passes behind medial malleolus."
+    },
+    {
+      "question": "Dorsalis pedis pulse is palpated lateral to which tendon?",
+      "options": [
+        "Tibialis anterior",
+        "Extensor digitorum longus",
+        "Extensor hallucis longus",
+        "Fibularis tertius"
+      ],
+      "answer": 2,
+      "explanation": "Dorsalis pedis lies between EHL and EDL tendons."
+    },
+    {
+      "question": "Which cranial nerve carries parasympathetics to parotid gland?",
+      "options": [
+        "Facial nerve",
+        "Vagus nerve",
+        "Trigeminal nerve",
+        "Glossopharyngeal nerve"
+      ],
+      "answer": 3,
+      "explanation": "CN IX via otic ganglion supplies parotid."
+    },
+    {
+      "question": "Which ganglion relays parasympathetics to lacrimal gland?",
+      "options": [
+        "Pterygopalatine ganglion",
+        "Otic ganglion",
+        "Submandibular ganglion",
+        "Ciliary ganglion"
+      ],
+      "answer": 0,
+      "explanation": "Facial nerve fibres relay in pterygopalatine ganglion."
+    },
+    {
+      "question": "Which ganglion relays parasympathetics for pupillary constriction?",
+      "options": [
+        "Pterygopalatine ganglion",
+        "Ciliary ganglion",
+        "Otic ganglion",
+        "Submandibular ganglion"
+      ],
+      "answer": 1,
+      "explanation": "CN III parasympathetics relay in ciliary ganglion."
+    },
+    {
+      "question": "Taste from anterior two-thirds of tongue travels in which nerve?",
+      "options": [
+        "Glossopharyngeal nerve",
+        "Lingual nerve alone",
+        "Facial nerve via chorda tympani",
+        "Hypoglossal nerve"
+      ],
+      "answer": 2,
+      "explanation": "Chorda tympani joins lingual nerve."
+    },
+    {
+      "question": "General sensation from anterior two-thirds of tongue is carried by which nerve?",
+      "options": [
+        "Chorda tympani",
+        "Glossopharyngeal nerve",
+        "Hypoglossal nerve",
+        "Lingual branch of V3"
+      ],
+      "answer": 3,
+      "explanation": "Lingual nerve carries general sensation."
+    },
+    {
+      "question": "Which muscle opens the jaw by depressing mandible and protruding it?",
+      "options": [
+        "Lateral pterygoid",
+        "Masseter",
+        "Temporalis",
+        "Medial pterygoid"
+      ],
+      "answer": 0,
+      "explanation": "Lateral pterygoid protrudes and depresses mandible."
+    },
+    {
+      "question": "Which muscle is the main elevator of mandible palpated at angle of jaw?",
+      "options": [
+        "Temporalis",
+        "Masseter",
+        "Lateral pterygoid",
+        "Buccinator"
+      ],
+      "answer": 1,
+      "explanation": "Masseter elevates mandible."
+    },
+    {
+      "question": "Which salivary gland duct opens opposite upper second molar?",
+      "options": [
+        "Submandibular duct",
+        "Sublingual duct",
+        "Parotid duct",
+        "Lacrimal duct"
+      ],
+      "answer": 2,
+      "explanation": "Stensen duct opens into oral vestibule."
+    },
+    {
+      "question": "Which gland wraps around posterior border of mylohyoid?",
+      "options": [
+        "Parotid gland",
+        "Sublingual gland",
+        "Thyroid gland",
+        "Submandibular gland"
+      ],
+      "answer": 3,
+      "explanation": "Deep part of submandibular gland hooks around mylohyoid."
+    },
+    {
+      "question": "Which nerve is at risk during parotid surgery?",
+      "options": [
+        "Facial nerve",
+        "Glossopharyngeal nerve",
+        "Accessory nerve",
+        "Hypoglossal nerve"
+      ],
+      "answer": 0,
+      "explanation": "Facial nerve branches within parotid gland."
+    },
+    {
+      "question": "Which vein is formed by retromandibular and posterior auricular veins?",
+      "options": [
+        "Internal jugular vein",
+        "External jugular vein",
+        "Anterior jugular vein",
+        "Subclavian vein"
+      ],
+      "answer": 1,
+      "explanation": "External jugular crosses sternocleidomastoid superficially."
+    },
+    {
+      "question": "Which muscle divides neck into anterior and posterior triangles?",
+      "options": [
+        "Trapezius",
+        "Platysma",
+        "Sternocleidomastoid",
+        "Omohyoid"
+      ],
+      "answer": 2,
+      "explanation": "SCM is key landmark."
+    },
+    {
+      "question": "Which nerve supplies platysma?",
+      "options": [
+        "Accessory nerve",
+        "Cervical plexus motor branches",
+        "Hypoglossal nerve",
+        "Facial nerve"
+      ],
+      "answer": 3,
+      "explanation": "Platysma is muscle of facial expression."
+    },
+    {
+      "question": "Ansa cervicalis supplies which muscle group?",
+      "options": [
+        "Infrahyoid strap muscles except thyrohyoid",
+        "Suprahyoid muscles",
+        "Prevertebral muscles",
+        "Scalene muscles"
+      ],
+      "answer": 0,
+      "explanation": "Ansa cervicalis from C1-C3 supplies strap muscles."
+    },
+    {
+      "question": "Which nerve supplies thyrohyoid muscle?",
+      "options": [
+        "Ansa cervicalis inferior root",
+        "C1 fibres via hypoglossal nerve",
+        "Vagus nerve",
+        "Accessory nerve"
+      ],
+      "answer": 1,
+      "explanation": "C1 hitchhikes with CN XII."
+    },
+    {
+      "question": "Phrenic nerve roots are which spinal levels?",
+      "options": [
+        "C5, C6, C7",
+        "C1, C2, C3",
+        "C3, C4, C5",
+        "T1, T2, T3"
+      ],
+      "answer": 2,
+      "explanation": "C3-5 keeps diaphragm alive."
+    },
+    {
+      "question": "Which scalene muscle is pierced or lies anterior to phrenic nerve?",
+      "options": [
+        "Scalenus medius",
+        "Scalenus posterior",
+        "Longus colli",
+        "Phrenic nerve lies on scalenus anterior"
+      ],
+      "answer": 3,
+      "explanation": "Phrenic nerve descends on anterior surface of scalenus anterior."
+    },
+    {
+      "question": "Brachial plexus emerges between which two muscles?",
+      "options": [
+        "Scalenus anterior and scalenus medius",
+        "Sternocleidomastoid and trapezius",
+        "Longus colli and longus capitis",
+        "Mylohyoid and hyoglossus"
+      ],
+      "answer": 0,
+      "explanation": "Roots/trunks pass through interscalene triangle."
+    },
+    {
+      "question": "Which structure passes anterior to scalenus anterior with phrenic nerve nearby?",
+      "options": [
+        "Subclavian artery",
+        "Subclavian vein",
+        "Brachial plexus trunks",
+        "Vertebral artery"
+      ],
+      "answer": 1,
+      "explanation": "Subclavian vein is anterior to scalenus anterior; artery and plexus posterior."
+    },
+    {
+      "question": "Thyroid ima artery, when present, usually arises from which vessel?",
+      "options": [
+        "External carotid artery",
+        "Subclavian artery",
+        "Brachiocephalic trunk or aortic arch",
+        "Internal carotid artery"
+      ],
+      "answer": 2,
+      "explanation": "It is a variant ascending to thyroid isthmus."
+    },
+    {
+      "question": "Which artery supplies most of thyroid gland along with inferior thyroid artery?",
+      "options": [
+        "Lingual artery",
+        "Facial artery",
+        "Ascending pharyngeal artery",
+        "Superior thyroid artery"
+      ],
+      "answer": 3,
+      "explanation": "Superior thyroid is first branch of external carotid."
+    },
+    {
+      "question": "Inferior thyroid artery is a branch of which trunk?",
+      "options": [
+        "Thyrocervical trunk",
+        "Costocervical trunk",
+        "External carotid artery",
+        "Internal thoracic artery"
+      ],
+      "answer": 0,
+      "explanation": "Thyrocervical trunk arises from subclavian artery."
+    },
+    {
+      "question": "Which cartilage forms the Adam apple prominence?",
+      "options": [
+        "Cricoid cartilage",
+        "Thyroid cartilage",
+        "Arytenoid cartilage",
+        "Epiglottis"
+      ],
+      "answer": 1,
+      "explanation": "Thyroid laminae meet anteriorly."
+    },
+    {
+      "question": "Which is the only complete ring cartilage of airway?",
+      "options": [
+        "Thyroid cartilage",
+        "Tracheal cartilage",
+        "Cricoid cartilage",
+        "Arytenoid cartilage"
+      ],
+      "answer": 2,
+      "explanation": "Cricoid forms complete signet ring."
+    },
+    {
+      "question": "Which muscle abducts vocal cords?",
+      "options": [
+        "Lateral cricoarytenoid",
+        "Thyroarytenoid",
+        "Cricothyroid",
+        "Posterior cricoarytenoid"
+      ],
+      "answer": 3,
+      "explanation": "Posterior cricoarytenoid opens rima glottidis."
+    },
+    {
+      "question": "Which muscle tenses vocal cords and raises pitch?",
+      "options": [
+        "Cricothyroid",
+        "Posterior cricoarytenoid",
+        "Interarytenoid",
+        "Vocalis"
+      ],
+      "answer": 0,
+      "explanation": "Cricothyroid is supplied by external superior laryngeal nerve."
+    },
+    {
+      "question": "Sensory supply above vocal cords is mainly by which nerve?",
+      "options": [
+        "Recurrent laryngeal nerve",
+        "Internal branch of superior laryngeal nerve",
+        "Glossopharyngeal nerve",
+        "Hypoglossal nerve"
+      ],
+      "answer": 1,
+      "explanation": "Internal laryngeal nerve pierces thyrohyoid membrane."
+    },
+    {
+      "question": "Sensory supply below vocal cords is mainly by which nerve?",
+      "options": [
+        "Internal superior laryngeal nerve",
+        "External superior laryngeal nerve",
+        "Recurrent laryngeal nerve",
+        "Accessory nerve"
+      ],
+      "answer": 2,
+      "explanation": "Recurrent laryngeal supplies infraglottic larynx."
+    },
+    {
+      "question": "Which tonsil lies in nasopharynx?",
+      "options": [
+        "Palatine tonsil",
+        "Lingual tonsil",
+        "Tubal tonsil only",
+        "Pharyngeal tonsil (adenoid)"
+      ],
+      "answer": 3,
+      "explanation": "Adenoid is in roof/posterior nasopharynx."
+    },
+    {
+      "question": "Auditory tube opens into which part of pharynx?",
+      "options": [
+        "Nasopharynx",
+        "Oropharynx",
+        "Laryngopharynx",
+        "Nasal cavity directly"
+      ],
+      "answer": 0,
+      "explanation": "Eustachian tube connects middle ear to nasopharynx."
+    },
+    {
+      "question": "Which muscle forms most of soft palate and elevates it?",
+      "options": [
+        "Tensor veli palatini",
+        "Levator veli palatini",
+        "Palatoglossus",
+        "Uvular muscle only"
+      ],
+      "answer": 1,
+      "explanation": "Levator veli palatini elevates soft palate."
+    },
+    {
+      "question": "Damage to which nucleus causes resting tremor, rigidity and bradykinesia in Parkinson disease?",
+      "options": [
+        "Red nucleus",
+        "Subthalamic nucleus",
+        "Substantia nigra pars compacta",
+        "Dentate nucleus"
+      ],
+      "answer": 2,
+      "explanation": "Dopaminergic nigrostriatal loss causes Parkinson disease."
+    },
+    {
+      "question": "Hemiballismus follows lesion of which structure?",
+      "options": [
+        "Globus pallidus internus",
+        "Caudate nucleus",
+        "Substantia nigra",
+        "Subthalamic nucleus"
+      ],
+      "answer": 3,
+      "explanation": "Subthalamic lesion disinhibits thalamocortical movement."
+    }
+  ]
+}

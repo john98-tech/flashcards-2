@@ -79,7 +79,7 @@ export function BankDeckIndex({ mode }: { mode: 'flashcards' | 'mcq' }) {
   const subjects = useMemo(() => [...new Set(BANK_DECKS.map((d) => d.subject))], [])
   if (mode === 'mcq') return <McqDeckBrowser subjects={subjects} />
   return <div dir="rtl" className="space-y-8">
-    <div className="hub-hero"><span className="hub-badge">Kart w Ketab</span><h1 className="hub-title text-gradient">فلاش كاردس</h1><p className="hub-sub">1000 فلاش كارد للمراجعة والتسميع</p></div>
+    <div className="hub-hero"><span className="hub-badge">Kart w Ketab</span><h1 className="hub-title text-gradient">فلاش كاردس</h1><p className="hub-sub">2000 فلاش كارد للمراجعة والتسميع</p></div>
     {subjects.map((s) => <section key={s}><h2 className="mb-4 text-xl font-bold" dir="ltr">{s}</h2><div className="grid gap-4 sm:grid-cols-2">
       {BANK_DECKS.filter((d) => d.subject === s).map((d) => <Link key={d.slug} href={`/bank/flashcards/${d.slug}`} className="group flex flex-col gap-3 rounded-2xl border bg-card p-5 text-right transition-colors hover:border-primary/40">
         <span className="font-bold" dir="ltr">{d.topic}</span><span className="text-sm text-muted-foreground">100 فلاش كارد</span></Link>)}

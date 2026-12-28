@@ -1,0 +1,1508 @@
+{
+  "subject": "Biochemistry",
+  "topic": "Molecular biology, genetics and clinical biochemistry",
+  "flashcards": [
+    {
+      "front": "What is the orientation of the two DNA strands and which bonds hold bases together?",
+      "back": "Antiparallel 5' to 3' strands; hydrogen bonds between complementary bases (A-T 2 bonds, G-C 3 bonds), with phosphodiester bonds in each backbone."
+    },
+    {
+      "front": "What is a nucleosome?",
+      "back": "About 146 bp of DNA wrapped around a histone octamer (2 each of H2A, H2B, H3, H4), the basic unit of chromatin."
+    },
+    {
+      "front": "Euchromatin vs heterochromatin?",
+      "back": "Euchromatin is loosely packed and transcriptionally active; heterochromatin is densely packed and largely transcriptionally silent."
+    },
+    {
+      "front": "Which activity gives DNA polymerase proofreading?",
+      "back": "3' to 5' exonuclease activity removes a mismatched nucleotide just added."
+    },
+    {
+      "front": "Leading vs lagging strand synthesis?",
+      "back": "Leading strand is synthesized continuously toward the fork; lagging strand discontinuously as Okazaki fragments away from the fork, later joined by DNA ligase."
+    },
+    {
+      "front": "What does telomerase do and where is it active?",
+      "back": "A reverse transcriptase that extends telomeres using its RNA template; active in germ cells, stem cells and many cancers, low in most somatic cells."
+    },
+    {
+      "front": "Defective mismatch repair causes which syndrome and cancers?",
+      "back": "Lynch syndrome (e.g. MLH1, MSH2); colorectal and endometrial cancers, microsatellite instability."
+    },
+    {
+      "front": "Defective nucleotide excision repair causes what disease?",
+      "back": "Xeroderma pigmentosum: inability to repair UV-induced thymine dimers, photosensitivity and skin cancers."
+    },
+    {
+      "front": "First step of base excision repair?",
+      "back": "DNA glycosylase removes the damaged base, leaving an apurinic/apyrimidinic site."
+    },
+    {
+      "front": "BRCA1/2 function in DNA repair?",
+      "back": "Homologous recombination repair of double-strand breaks; loss causes genomic instability and breast/ovarian cancer predisposition."
+    },
+    {
+      "front": "Which RNA polymerase makes mRNA in eukaryotes?",
+      "back": "RNA polymerase II; Pol I makes most rRNA, Pol III makes tRNA and 5S rRNA."
+    },
+    {
+      "front": "Promoter vs enhancer?",
+      "back": "Promoter is adjacent to the transcription start site and binds basal machinery; enhancer can be distant, in either orientation, and boosts transcription via activators and looping."
+    },
+    {
+      "front": "Splicing: what is removed and by what, with which consensus ends?",
+      "back": "Introns removed by the spliceosome (snRNPs); introns typically start GU and end AG."
+    },
+    {
+      "front": "What is alternative splicing?",
+      "back": "Different exon combinations from one pre-mRNA, producing different protein isoforms from one gene."
+    },
+    {
+      "front": "Functions of 5' cap and poly-A tail?",
+      "back": "5' 7-methylguanosine cap protects from degradation and aids translation initiation; poly-A tail stabilizes mRNA and aids export/translation."
+    },
+    {
+      "front": "Roles of mRNA, tRNA and rRNA?",
+      "back": "mRNA carries coding sequence; tRNA delivers amino acids via anticodon pairing; rRNA is the catalytic/structural core of the ribosome."
+    },
+    {
+      "front": "Why is the genetic code degenerate and what is wobble?",
+      "back": "Most amino acids have multiple codons; wobble is flexible pairing at the third codon position with the tRNA anticodon."
+    },
+    {
+      "front": "Start and stop codons?",
+      "back": "Start AUG (methionine); stops UAA, UAG, UGA, recognized by release factors, no tRNA."
+    },
+    {
+      "front": "Kozak vs Shine-Dalgarno sequence?",
+      "back": "Kozak is the eukaryotic context around AUG for ribosome initiation; Shine-Dalgarno is the prokaryotic ribosome-binding sequence upstream of AUG."
+    },
+    {
+      "front": "Signal peptide and SRP pathway?",
+      "back": "N-terminal signal peptide binds signal recognition particle, targets ribosome to ER translocon for secretory/membrane proteins, then is cleaved."
+    },
+    {
+      "front": "Common post-translational modifications?",
+      "back": "Phosphorylation, glycosylation, ubiquitination, methylation, acetylation, lipidation and proteolytic cleavage, altering activity, location or stability."
+    },
+    {
+      "front": "Ubiquitin-proteasome system?",
+      "back": "Ubiquitin tags proteins for degradation by the 26S proteasome; E1 activates, E2 conjugates, E3 ligates and confers specificity."
+    },
+    {
+      "front": "Role of molecular chaperones/heat shock proteins?",
+      "back": "Assist protein folding, prevent aggregation and refold or target damaged proteins for degradation."
+    },
+    {
+      "front": "Silent, missense, nonsense and frameshift mutations?",
+      "back": "Silent: same amino acid; missense: different amino acid; nonsense: premature stop; frameshift: insertion/deletion not multiple of 3 shifts reading frame."
+    },
+    {
+      "front": "Transition vs transversion?",
+      "back": "Transition: purine to purine or pyrimidine to pyrimidine; transversion: purine to pyrimidine or vice versa."
+    },
+    {
+      "front": "Trinucleotide repeat examples?",
+      "back": "Huntington CAG, Fragile X CGG, myotonic dystrophy CTG; expansion often causes anticipation."
+    },
+    {
+      "front": "Genomic imprinting and 15q11-13 disorders?",
+      "back": "Parent-of-origin-specific expression; paternal deletion causes Prader-Willi, maternal deletion causes Angelman syndrome."
+    },
+    {
+      "front": "Mitochondrial inheritance pattern?",
+      "back": "Maternal inheritance only, heteroplasmy causes variable severity; e.g. MELAS, Leber hereditary optic neuropathy."
+    },
+    {
+      "front": "X-linked recessive inheritance features?",
+      "back": "Males more severely affected, carrier females usually unaffected, no male-to-male transmission; e.g. hemophilia A, Duchenne dystrophy."
+    },
+    {
+      "front": "Autosomal dominant vs recessive examples?",
+      "back": "Dominant: Huntington, Marfan, familial hypercholesterolemia. Recessive: cystic fibrosis, sickle cell disease, phenylketonuria."
+    },
+    {
+      "front": "Hardy-Weinberg equations?",
+      "back": "p+q=1 and p^2+2pq+q^2=1 for genotype frequencies under random mating without selection, mutation, migration or drift."
+    },
+    {
+      "front": "PCR cycle steps and temperatures conceptually?",
+      "back": "Denaturation separates strands, annealing binds primers, extension by Taq polymerase synthesizes DNA; repeated cycles exponentially amplify target."
+    },
+    {
+      "front": "RT-PCR vs quantitative PCR?",
+      "back": "RT-PCR first reverse-transcribes RNA to cDNA; qPCR measures fluorescence each cycle to quantify starting amount in real time."
+    },
+    {
+      "front": "Sanger sequencing principle?",
+      "back": "Chain-terminating dideoxynucleotides produce fragments of different lengths; capillary electrophoresis reads sequence."
+    },
+    {
+      "front": "Next-generation sequencing principle?",
+      "back": "Massively parallel sequencing of many fragments, enabling whole-exome/genome sequencing at lower cost per base."
+    },
+    {
+      "front": "Southern, Northern and Western blots detect what?",
+      "back": "Southern: DNA; Northern: RNA; Western: protein, each after separation and probe/antibody detection."
+    },
+    {
+      "front": "What is FISH used for?",
+      "back": "Fluorescent probes hybridize to specific DNA sequences to detect deletions, amplifications and translocations in cells."
+    },
+    {
+      "front": "Karyotype vs chromosomal microarray?",
+      "back": "Karyotype sees large numerical/structural changes and balanced translocations; microarray detects smaller copy-number deletions/duplications but not balanced rearrangements."
+    },
+    {
+      "front": "CRISPR-Cas9 mechanism?",
+      "back": "Guide RNA directs Cas9 nuclease to a complementary DNA sequence next to a PAM, creating a double-strand break for editing."
+    },
+    {
+      "front": "Plasmid vector essentials for cloning?",
+      "back": "Origin of replication, selectable marker (e.g. antibiotic resistance) and multiple cloning site."
+    },
+    {
+      "front": "DNA methylation and histone acetylation effects?",
+      "back": "CpG methylation generally represses transcription; histone acetylation loosens chromatin and generally activates transcription."
+    },
+    {
+      "front": "X-inactivation and Barr body?",
+      "back": "One X in female cells is randomly inactivated early in development and condenses as a Barr body; basis of Lyon hypothesis and mosaicism."
+    },
+    {
+      "front": "Zinc finger, helix-turn-helix and leucine zipper?",
+      "back": "Common DNA-binding / dimerization motifs in transcription factors."
+    },
+    {
+      "front": "Lac operon regulation?",
+      "back": "Lactose (allolactose) inactivates repressor allowing transcription; glucose lowers cAMP-CAP activation, so expression is highest with lactose and no glucose."
+    },
+    {
+      "front": "p53 and Rb checkpoint roles?",
+      "back": "p53 responds to DNA damage with arrest/apoptosis; Rb blocks G1 to S transition until phosphorylated by cyclin-CDKs."
+    },
+    {
+      "front": "Intrinsic apoptosis pathway?",
+      "back": "Cytochrome c release from mitochondria activates caspase-9 then executioner caspases; Bcl-2 is anti-apoptotic, Bax pro-apoptotic."
+    },
+    {
+      "front": "Oncogene vs tumor suppressor, two-hit hypothesis?",
+      "back": "Oncogenes: gain of function, one hit can suffice. Tumor suppressors: loss of function, usually both alleles lost (Knudson two hits)."
+    },
+    {
+      "front": "RAS-MAPK pathway relevance?",
+      "back": "RAS GTPase activates RAF-MEK-ERK proliferation signaling; activating KRAS mutations are common in pancreatic, colorectal and lung cancers."
+    },
+    {
+      "front": "Philadelphia chromosome?",
+      "back": "t(9;22) BCR-ABL fusion tyrosine kinase in chronic myeloid leukemia; targeted by imatinib."
+    },
+    {
+      "front": "HPV E6 and E7 actions?",
+      "back": "E6 promotes p53 degradation, E7 inactivates Rb, driving cervical and oropharyngeal cancers."
+    },
+    {
+      "front": "Cystic fibrosis molecular defect?",
+      "back": "CFTR chloride channel defect, most commonly deltaF508 deletion causing misfolding; thick secretions, pancreatic insufficiency, bronchiectasis."
+    },
+    {
+      "front": "Sickle cell mutation?",
+      "back": "Beta-globin codon 6 glutamate to valine (GAG to GTG), causing HbS polymerization when deoxygenated."
+    },
+    {
+      "front": "Alpha vs beta thalassemia basis?",
+      "back": "Reduced/absent alpha or beta globin chains causing chain imbalance, ineffective erythropoiesis and hemolysis."
+    },
+    {
+      "front": "G6PD deficiency features?",
+      "back": "X-linked, reduced NADPH/glutathione in RBCs, oxidative hemolysis with Heinz bodies and bite cells after triggers like fava beans or primaquine."
+    },
+    {
+      "front": "Phenylketonuria defect and treatment?",
+      "back": "Phenylalanine hydroxylase deficiency, phenylalanine accumulation; low-phenylalanine diet, musty odor, intellectual disability if untreated."
+    },
+    {
+      "front": "Tay-Sachs enzyme and substrate?",
+      "back": "Hexosaminidase A deficiency, GM2 ganglioside accumulation, cherry-red macula, neurodegeneration, no hepatosplenomegaly."
+    },
+    {
+      "front": "Gaucher disease enzyme?",
+      "back": "Glucocerebrosidase deficiency, glucocerebroside in macrophages, hepatosplenomegaly, bone pain, pancytopenia."
+    },
+    {
+      "front": "Wilson disease gene and labs?",
+      "back": "ATP7B copper transport defect; low ceruloplasmin, high urinary copper, Kayser-Fleischer rings, liver and basal ganglia disease."
+    },
+    {
+      "front": "Hereditary hemochromatosis gene and labs?",
+      "back": "Usually HFE C282Y; high ferritin and transferrin saturation, iron deposition in liver, pancreas, heart, skin."
+    },
+    {
+      "front": "Marfan syndrome gene/protein?",
+      "back": "FBN1 fibrillin-1 defect; tall stature, arachnodactyly, lens dislocation upward, aortic root dilatation."
+    },
+    {
+      "front": "Trisomies 21, 18 and 13?",
+      "back": "21 Down syndrome, 18 Edwards syndrome, 13 Patau syndrome."
+    },
+    {
+      "front": "Turner vs Klinefelter karyotypes?",
+      "back": "Turner 45,X (short stature, streak ovaries, webbed neck); Klinefelter 47,XXY (tall, small testes, infertility)."
+    },
+    {
+      "front": "DiGeorge syndrome deletion and features?",
+      "back": "22q11.2 deletion (TBX1); conotruncal heart defects, thymic aplasia/T-cell deficiency, hypocalcemia, cleft palate."
+    },
+    {
+      "front": "Williams syndrome deletion clue?",
+      "back": "7q11.23 deletion including elastin; supravalvular aortic stenosis, elfin facies, friendly personality, hypercalcemia in infancy."
+    },
+    {
+      "front": "Fragile X gene, repeat and features?",
+      "back": "FMR1 CGG expansion and methylation; intellectual disability, long face, large ears, macroorchidism."
+    },
+    {
+      "front": "Duchenne vs Becker dystrophy mutation type?",
+      "back": "Duchenne: frameshift/deletion causing absent dystrophin, severe early; Becker: in-frame deletion, reduced/abnormal dystrophin, milder."
+    },
+    {
+      "front": "Huntington disease inheritance and pathology?",
+      "back": "Autosomal dominant HTT CAG expansion, caudate atrophy, chorea, psychiatric and cognitive decline, anticipation."
+    },
+    {
+      "front": "NF1 vs NF2 genes?",
+      "back": "NF1 neurofibromin (RAS regulation): cafe-au-lait, neurofibromas. NF2 merlin: bilateral vestibular schwannomas."
+    },
+    {
+      "front": "MEN1 vs MEN2 genes/tumors?",
+      "back": "MEN1 menin: parathyroid, pituitary, pancreatic tumors. MEN2 RET: medullary thyroid cancer, pheochromocytoma, parathyroid (2A)."
+    },
+    {
+      "front": "BRCA1/2 cancers and inheritance?",
+      "back": "Autosomal dominant predisposition, breast, ovarian, prostate and pancreatic cancers; defective homologous recombination."
+    },
+    {
+      "front": "ALT/AST vs ALP/GGT pattern?",
+      "back": "ALT/AST rise in hepatocellular injury (ALT more liver-specific); ALP/GGT rise in cholestasis/biliary obstruction."
+    },
+    {
+      "front": "Cardiac biomarkers troponin vs CK-MB?",
+      "back": "High-sensitivity troponin is most specific/sensitive for myocardial injury; CK-MB rises and falls faster, useful for reinfarction timing."
+    },
+    {
+      "front": "Amylase vs lipase in pancreatitis?",
+      "back": "Lipase is more specific and remains elevated longer than amylase."
+    },
+    {
+      "front": "HbA1c vs fructosamine time window?",
+      "back": "HbA1c reflects average glucose over 2-3 months; fructosamine over about 2-3 weeks."
+    },
+    {
+      "front": "Diabetes diagnostic glucose thresholds?",
+      "back": "Fasting >=126 mg/dL, 2-hour OGTT >=200 mg/dL, random >=200 with symptoms, or HbA1c >=6.5%, usually confirmed."
+    },
+    {
+      "front": "When is Friedewald LDL calculation invalid?",
+      "back": "When triglycerides are high (roughly >400 mg/dL) or in non-fasting/chylomicronemia; use direct LDL or other equations."
+    },
+    {
+      "front": "Unconjugated vs conjugated hyperbilirubinemia examples?",
+      "back": "Unconjugated: hemolysis, Gilbert/Crigler-Najjar UGT1A1 defects. Conjugated: biliary obstruction, hepatocellular disease, Dubin-Johnson."
+    },
+    {
+      "front": "Liver synthetic function tests?",
+      "back": "Albumin (slow change), PT/INR (rapid, clotting factors) and bilirubin; transaminases indicate injury not function."
+    },
+    {
+      "front": "Creatinine, urea and cystatin C in renal assessment?",
+      "back": "Creatinine depends on muscle mass; urea rises with dehydration/high protein/GI bleed; cystatin C is less muscle-dependent for eGFR."
+    },
+    {
+      "front": "Corrected sodium in hyperglycemia and pseudohyponatremia?",
+      "back": "Glucose draws water lowering measured Na; correct upward about 1.6 mEq/L per 100 mg/dL glucose above normal. Severe hyperlipidemia/hyperproteinemia can cause pseudohyponatremia with some assays."
+    },
+    {
+      "front": "Anion gap formula and use?",
+      "back": "Na - (Cl + HCO3); high gap metabolic acidosis suggests added acids, normal gap suggests bicarbonate loss or chloride gain."
+    },
+    {
+      "front": "High anion gap metabolic acidosis causes?",
+      "back": "Ketoacidosis, lactic acidosis, renal failure, methanol, ethylene glycol, salicylates (GOLDMARK/MUDPILES)."
+    },
+    {
+      "front": "ECG changes in hyperkalemia vs hypokalemia?",
+      "back": "Hyperkalemia: peaked T, flattened P, wide QRS. Hypokalemia: flattened T, U waves, ST depression."
+    },
+    {
+      "front": "Corrected calcium for albumin and PTH/vitamin D axis?",
+      "back": "Corrected Ca = measured + 0.8 x (4.0 - albumin g/dL) mg/dL. PTH raises Ca, lowers phosphate; vitamin D increases gut Ca/phosphate absorption."
+    },
+    {
+      "front": "Refeeding syndrome electrolytes?",
+      "back": "After starvation refeeding, insulin drives phosphate, potassium and magnesium into cells; hypophosphatemia is hallmark and can be fatal."
+    },
+    {
+      "front": "Iron studies in iron deficiency vs anemia of chronic disease?",
+      "back": "Deficiency: low ferritin, low iron, high TIBC/transferrin, low saturation. Chronic disease: ferritin normal/high, low iron, low/normal TIBC."
+    },
+    {
+      "front": "B12 vs folate deficiency metabolites?",
+      "back": "Both raise homocysteine; only B12 deficiency raises methylmalonic acid. B12 also causes neurologic symptoms."
+    },
+    {
+      "front": "Thyroid function pattern in primary hypothyroidism and sick euthyroid?",
+      "back": "Primary hypothyroid: high TSH, low free T4. Sick euthyroid: low T3, variable TSH/T4 during severe illness, usually no treatment."
+    },
+    {
+      "front": "Cushing vs Addison key labs?",
+      "back": "Cushing: excess cortisol, loss of diurnal rhythm, failure to suppress with dexamethasone. Addison: low cortisol, high ACTH in primary, hyperkalemia/hyponatremia."
+    },
+    {
+      "front": "Tumor markers AFP, CEA, CA-125, PSA limitations?",
+      "back": "AFP hepatocellular/yolk sac, CEA colorectal monitoring, CA-125 ovarian monitoring, PSA prostate; none are sufficiently specific alone for screening/diagnosis."
+    },
+    {
+      "front": "Phenytoin kinetics and monitoring?",
+      "back": "Zero-order/saturable kinetics near therapeutic range, small dose increases can cause toxicity; monitor levels, albumin affects free fraction."
+    },
+    {
+      "front": "Acetaminophen toxicity mechanism and antidote?",
+      "back": "NAPQI accumulation after glutathione depletion causes hepatic necrosis; N-acetylcysteine replenishes glutathione."
+    },
+    {
+      "front": "Methanol/ethylene glycol toxicity clues and treatment?",
+      "back": "High osmolar gap early, high anion gap later, visual loss (methanol) or calcium oxalate renal failure (ethylene glycol); fomepizole blocks alcohol dehydrogenase."
+    },
+    {
+      "front": "Lead poisoning enzyme effects and blood film?",
+      "back": "Inhibits ALA dehydratase and ferrochelatase, basophilic stippling, abdominal pain, neuropathy, sideroblastic anemia."
+    },
+    {
+      "front": "Acute intermittent porphyria vs porphyria cutanea tarda?",
+      "back": "AIP: porphobilinogen deaminase, neurovisceral attacks, no photosensitivity. PCT: uroporphyrinogen decarboxylase, photosensitive blistering."
+    },
+    {
+      "front": "Gout biochemistry and Lesch-Nyhan?",
+      "back": "Uric acid from purine metabolism; HGPRT deficiency causes overproduction, intellectual disability and self-mutilation. Allopurinol inhibits xanthine oxidase."
+    },
+    {
+      "front": "Diabetes insipidus vs SIADH?",
+      "back": "DI: ADH deficiency/resistance, dilute urine, hypernatremia. SIADH: excess ADH, concentrated urine, hyponatremia, euvolemia."
+    },
+    {
+      "front": "Lipoprotein apolipoproteins ApoB48 vs ApoB100 and LDL receptor?",
+      "back": "ApoB48 on intestinal chylomicrons; ApoB100 on VLDL/IDL/LDL. LDL receptor defect causes familial hypercholesterolemia."
+    },
+    {
+      "front": "Urea cycle OTC deficiency clues?",
+      "back": "X-linked ornithine transcarbamylase deficiency, hyperammonemia with high orotic acid, low citrulline/arginine."
+    },
+    {
+      "front": "Maple syrup urine disease and homocystinuria enzymes?",
+      "back": "MSUD: branched-chain alpha-ketoacid dehydrogenase. Homocystinuria: cystathionine beta-synthase, lens dislocation downward, thrombosis, responds sometimes to B6."
+    }
+  ],
+  "mcqs": [
+    {
+      "question": "A DNA sequence reads 5'-ATG-3' on coding strand. mRNA sequence is?",
+      "options": [
+        "5'-AUG-3'",
+        "5'-UAC-3'",
+        "5'-CAU-3'",
+        "3'-AUG-5'"
+      ],
+      "answer": 0,
+      "explanation": "Coding strand matches mRNA except T to U."
+    },
+    {
+      "question": "Which histone is not in the nucleosome core octamer?",
+      "options": [
+        "H2A",
+        "H1",
+        "H3",
+        "H4"
+      ],
+      "answer": 1,
+      "explanation": "H1 is linker histone."
+    },
+    {
+      "question": "Transcriptionally active chromatin is typically:",
+      "options": [
+        "Heterochromatin with dense methylation",
+        "Condensed Barr body",
+        "Euchromatin with histone acetylation",
+        "Telomeric heterochromatin only"
+      ],
+      "answer": 2,
+      "explanation": "Acetylation opens chromatin."
+    },
+    {
+      "question": "Proofreading by DNA polymerase uses:",
+      "options": [
+        "5' to 3' exonuclease",
+        "Helicase activity",
+        "Ligase activity",
+        "3' to 5' exonuclease"
+      ],
+      "answer": 3,
+      "explanation": "It excises mismatched base."
+    },
+    {
+      "question": "Okazaki fragments are joined by:",
+      "options": [
+        "DNA ligase",
+        "Primase",
+        "Topoisomerase",
+        "Telomerase"
+      ],
+      "answer": 0,
+      "explanation": "Ligase seals nicks."
+    },
+    {
+      "question": "Telomerase is best described as:",
+      "options": [
+        "DNA polymerase I",
+        "Reverse transcriptase with RNA template",
+        "RNA polymerase III",
+        "Restriction enzyme"
+      ],
+      "answer": 1,
+      "explanation": "It extends telomeres."
+    },
+    {
+      "question": "Microsatellite instability in colon cancer suggests defect in:",
+      "options": [
+        "Nucleotide excision repair",
+        "Base excision repair only",
+        "Mismatch repair",
+        "Homologous recombination only"
+      ],
+      "answer": 2,
+      "explanation": "Lynch syndrome genes."
+    },
+    {
+      "question": "Child with severe photosensitivity and skin cancers likely has defect in:",
+      "options": [
+        "Mismatch repair",
+        "DNA ligase IV only",
+        "Telomerase",
+        "Nucleotide excision repair"
+      ],
+      "answer": 3,
+      "explanation": "Xeroderma pigmentosum."
+    },
+    {
+      "question": "DNA glycosylase initiates:",
+      "options": [
+        "Base excision repair",
+        "Mismatch repair",
+        "Splicing",
+        "Translation"
+      ],
+      "answer": 0,
+      "explanation": "Removes damaged base."
+    },
+    {
+      "question": "BRCA2 loss impairs:",
+      "options": [
+        "Base excision repair",
+        "Homologous recombination",
+        "Transcription termination",
+        "tRNA charging"
+      ],
+      "answer": 1,
+      "explanation": "Double-strand break repair."
+    },
+    {
+      "question": "mRNA is synthesized by:",
+      "options": [
+        "RNA polymerase I",
+        "RNA polymerase III",
+        "RNA polymerase II",
+        "DNA polymerase alpha"
+      ],
+      "answer": 2,
+      "explanation": "Pol II makes hnRNA/mRNA."
+    },
+    {
+      "question": "Enhancers differ from promoters because enhancers:",
+      "options": [
+        "Must overlap start site",
+        "Encode protein",
+        "Are only in introns",
+        "Can act at distance in either orientation"
+      ],
+      "answer": 3,
+      "explanation": "They loop to promoters."
+    },
+    {
+      "question": "Intron consensus ends are typically:",
+      "options": [
+        "GU ... AG",
+        "AUG ... UAA",
+        "TATA ... CAAT",
+        "5' cap ... poly-A"
+      ],
+      "answer": 0,
+      "explanation": "Splice donor/acceptor."
+    },
+    {
+      "question": "One gene producing multiple proteins via exon choice is:",
+      "options": [
+        "RNA editing only",
+        "Alternative splicing",
+        "Transposition",
+        "Gene duplication"
+      ],
+      "answer": 1,
+      "explanation": "Different isoforms."
+    },
+    {
+      "question": "5' cap consists of:",
+      "options": [
+        "Polyadenine",
+        "CCA end",
+        "7-methylguanosine",
+        "Modified uridine only"
+      ],
+      "answer": 2,
+      "explanation": "Protects mRNA."
+    },
+    {
+      "question": "Amino acid delivery to ribosome is by:",
+      "options": [
+        "mRNA",
+        "rRNA",
+        "snRNA",
+        "tRNA"
+      ],
+      "answer": 3,
+      "explanation": "Anticodon pairing."
+    },
+    {
+      "question": "Degeneracy of code mainly reflects variation at:",
+      "options": [
+        "Third codon position",
+        "First position only",
+        "Start codon",
+        "Stop codon"
+      ],
+      "answer": 0,
+      "explanation": "Wobble."
+    },
+    {
+      "question": "Which is a stop codon?",
+      "options": [
+        "AUG",
+        "UGA",
+        "UGG",
+        "UUU"
+      ],
+      "answer": 1,
+      "explanation": "UAA, UAG, UGA stop."
+    },
+    {
+      "question": "Eukaryotic initiation context around AUG is:",
+      "options": [
+        "Shine-Dalgarno",
+        "Pribnow box",
+        "Kozak sequence",
+        "TATA box"
+      ],
+      "answer": 2,
+      "explanation": "Kozak aids initiation."
+    },
+    {
+      "question": "Secretory proteins enter ER via:",
+      "options": [
+        "Nuclear pore",
+        "Proteasome",
+        "Lysosome",
+        "Signal peptide and SRP"
+      ],
+      "answer": 3,
+      "explanation": "Co-translational translocation."
+    },
+    {
+      "question": "Phosphorylation most often occurs on:",
+      "options": [
+        "Serine, threonine, tyrosine",
+        "Alanine, glycine",
+        "Lysine only",
+        "Cysteine only"
+      ],
+      "answer": 0,
+      "explanation": "Hydroxyl side chains."
+    },
+    {
+      "question": "E3 ubiquitin ligase provides:",
+      "options": [
+        "ATP hydrolysis only",
+        "Substrate specificity",
+        "Ribosome binding",
+        "DNA unwinding"
+      ],
+      "answer": 1,
+      "explanation": "Tags specific proteins."
+    },
+    {
+      "question": "Heat shock proteins primarily:",
+      "options": [
+        "Synthesize DNA",
+        "Degrade lipids",
+        "Assist folding and prevent aggregation",
+        "Transport oxygen"
+      ],
+      "answer": 2,
+      "explanation": "Chaperones."
+    },
+    {
+      "question": "A mutation creating premature stop is:",
+      "options": [
+        "Silent",
+        "Missense",
+        "Conservative",
+        "Nonsense"
+      ],
+      "answer": 3,
+      "explanation": "Truncated protein."
+    },
+    {
+      "question": "A to G mutation is a:",
+      "options": [
+        "Transition",
+        "Transversion",
+        "Frameshift",
+        "Inversion"
+      ],
+      "answer": 0,
+      "explanation": "Purine to purine."
+    },
+    {
+      "question": "Anticipation is classic in:",
+      "options": [
+        "Mitochondrial deletion only",
+        "Trinucleotide repeat expansion",
+        "Balanced translocation",
+        "Aneuploidy"
+      ],
+      "answer": 1,
+      "explanation": "Earlier/severe in generations."
+    },
+    {
+      "question": "Paternal deletion 15q11-13 causes:",
+      "options": [
+        "Angelman syndrome",
+        "Williams syndrome",
+        "Prader-Willi syndrome",
+        "DiGeorge syndrome"
+      ],
+      "answer": 2,
+      "explanation": "Imprinting."
+    },
+    {
+      "question": "Mitochondrial disease is transmitted:",
+      "options": [
+        "Father to sons only",
+        "Autosomal dominant",
+        "X-linked recessive",
+        "By mother to all children variably"
+      ],
+      "answer": 3,
+      "explanation": "Maternal inheritance."
+    },
+    {
+      "question": "No male-to-male transmission suggests:",
+      "options": [
+        "X-linked inheritance",
+        "Autosomal dominant",
+        "Mitochondrial",
+        "Autosomal recessive"
+      ],
+      "answer": 0,
+      "explanation": "Father gives Y to son."
+    },
+    {
+      "question": "Cystic fibrosis inheritance is:",
+      "options": [
+        "Autosomal dominant",
+        "Autosomal recessive",
+        "X-linked dominant",
+        "Mitochondrial"
+      ],
+      "answer": 1,
+      "explanation": "CFTR both alleles."
+    },
+    {
+      "question": "Carrier frequency approx 2q when q is small in Hardy-Weinberg because:",
+      "options": [
+        "p^2",
+        "q^2",
+        "2pq with p near 1",
+        "p+q"
+      ],
+      "answer": 2,
+      "explanation": "Heterozygotes 2pq."
+    },
+    {
+      "question": "Taq polymerase is used in PCR because it:",
+      "options": [
+        "Proofreads perfectly",
+        "Needs RNA primer",
+        "Works at 0C",
+        "Withstands high denaturation temperature"
+      ],
+      "answer": 3,
+      "explanation": "Thermophilic enzyme."
+    },
+    {
+      "question": "qPCR Ct value inversely relates to:",
+      "options": [
+        "Starting template amount",
+        "Primer length only",
+        "Amplicon color",
+        "Cycle temperature"
+      ],
+      "answer": 0,
+      "explanation": "Lower Ct, more template."
+    },
+    {
+      "question": "Sanger sequencing uses:",
+      "options": [
+        "Guide RNA",
+        "Dideoxynucleotides",
+        "Fluorescent probes only",
+        "Restriction digest"
+      ],
+      "answer": 1,
+      "explanation": "Chain termination."
+    },
+    {
+      "question": "Whole-exome sequencing targets:",
+      "options": [
+        "Only mitochondria",
+        "Only repeats",
+        "Protein-coding regions",
+        "Ribosomal RNA"
+      ],
+      "answer": 2,
+      "explanation": "Exons."
+    },
+    {
+      "question": "Western blot detects:",
+      "options": [
+        "DNA",
+        "RNA",
+        "Lipid",
+        "Protein"
+      ],
+      "answer": 3,
+      "explanation": "Antibody detection."
+    },
+    {
+      "question": "FISH is best to detect:",
+      "options": [
+        "Specific deletion/amplification in cells",
+        "Single nucleotide only always",
+        "Protein folding",
+        "Enzyme activity"
+      ],
+      "answer": 0,
+      "explanation": "Probe hybridization."
+    },
+    {
+      "question": "Balanced translocation is detected by:",
+      "options": [
+        "Microarray reliably",
+        "Karyotype",
+        "Western blot",
+        "PCR of exon only"
+      ],
+      "answer": 1,
+      "explanation": "No copy change."
+    },
+    {
+      "question": "CRISPR-Cas9 requires adjacent:",
+      "options": [
+        "TATA box",
+        "Poly-A tail",
+        "PAM sequence",
+        "CCA end"
+      ],
+      "answer": 2,
+      "explanation": "For Cas9 binding/cutting."
+    },
+    {
+      "question": "Selectable marker in plasmid allows:",
+      "options": [
+        "DNA sequencing",
+        "Protein secretion",
+        "Splicing",
+        "Growth only of bacteria with plasmid"
+      ],
+      "answer": 3,
+      "explanation": "Antibiotic resistance."
+    },
+    {
+      "question": "CpG methylation usually:",
+      "options": [
+        "Represses transcription",
+        "Activates always",
+        "Causes splicing",
+        "Adds amino acid"
+      ],
+      "answer": 0,
+      "explanation": "Epigenetic silencing."
+    },
+    {
+      "question": "Barr body is:",
+      "options": [
+        "Y chromosome",
+        "Inactivated X chromosome",
+        "Mitochondrion",
+        "Nucleolus"
+      ],
+      "answer": 1,
+      "explanation": "Lyonization."
+    },
+    {
+      "question": "Leucine zipper motif mediates:",
+      "options": [
+        "DNA repair",
+        "Translation",
+        "Dimerization of transcription factors",
+        "Lipid binding"
+      ],
+      "answer": 2,
+      "explanation": "Protein-protein interaction."
+    },
+    {
+      "question": "Lac operon maximal expression requires:",
+      "options": [
+        "Glucose present, lactose absent",
+        "Both absent",
+        "Both high",
+        "Lactose present, glucose absent"
+      ],
+      "answer": 3,
+      "explanation": "CAP-cAMP activation."
+    },
+    {
+      "question": "Rb protein blocks:",
+      "options": [
+        "G1 to S transition",
+        "Mitosis exit",
+        "DNA repair",
+        "Apoptosis only"
+      ],
+      "answer": 0,
+      "explanation": "E2F inhibition."
+    },
+    {
+      "question": "Cytochrome c release activates:",
+      "options": [
+        "Caspase-8 only",
+        "Caspase-9",
+        "Telomerase",
+        "DNA ligase"
+      ],
+      "answer": 1,
+      "explanation": "Apoptosome."
+    },
+    {
+      "question": "Knudson two-hit applies to:",
+      "options": [
+        "Oncogenes",
+        "Mitochondrial genes",
+        "Tumor suppressor genes",
+        "tRNA genes"
+      ],
+      "answer": 2,
+      "explanation": "Both alleles lost."
+    },
+    {
+      "question": "KRAS mutation locks RAS in:",
+      "options": [
+        "GDP inactive state",
+        "Nucleus",
+        "Proteasome",
+        "GTP-bound active state"
+      ],
+      "answer": 3,
+      "explanation": "Impaired GTP hydrolysis."
+    },
+    {
+      "question": "Imatinib targets:",
+      "options": [
+        "BCR-ABL tyrosine kinase",
+        "EGFR only",
+        "VEGF",
+        "CD20"
+      ],
+      "answer": 0,
+      "explanation": "CML therapy."
+    },
+    {
+      "question": "HPV E7 inactivates:",
+      "options": [
+        "p53",
+        "Rb",
+        "BRCA1",
+        "APC"
+      ],
+      "answer": 1,
+      "explanation": "E6 targets p53."
+    },
+    {
+      "question": "Most common CFTR mutation deltaF508 causes:",
+      "options": [
+        "No transcription always",
+        "Gain of channel",
+        "Misfolding and degradation",
+        "Splicing of globin"
+      ],
+      "answer": 2,
+      "explanation": "Trafficking defect."
+    },
+    {
+      "question": "Sickle mutation changes beta-globin amino acid 6 to:",
+      "options": [
+        "Lysine",
+        "Glutamine",
+        "Alanine",
+        "Valine"
+      ],
+      "answer": 3,
+      "explanation": "Glu to Val."
+    },
+    {
+      "question": "Beta thalassemia major shows increased:",
+      "options": [
+        "HbF and HbA2 proportion",
+        "HbS",
+        "HbC",
+        "Carboxyhemoglobin"
+      ],
+      "answer": 0,
+      "explanation": "Compensatory chains."
+    },
+    {
+      "question": "Bite cells and Heinz bodies suggest:",
+      "options": [
+        "Iron deficiency",
+        "G6PD deficiency hemolysis",
+        "B12 deficiency",
+        "Spherocytosis only"
+      ],
+      "answer": 1,
+      "explanation": "Oxidative damage."
+    },
+    {
+      "question": "PKU newborn screening detects high:",
+      "options": [
+        "Tyrosine only",
+        "Galactose",
+        "Phenylalanine",
+        "Ammonia only"
+      ],
+      "answer": 2,
+      "explanation": "PAH deficiency."
+    },
+    {
+      "question": "Tay-Sachs lacks hepatosplenomegaly unlike:",
+      "options": [
+        "Gaucher only",
+        "Hurler",
+        "Pompe",
+        "Niemann-Pick disease"
+      ],
+      "answer": 3,
+      "explanation": "Classic distinction."
+    },
+    {
+      "question": "Gaucher cells are macrophages filled with:",
+      "options": [
+        "Glucocerebroside",
+        "Sphingomyelin",
+        "Glycogen",
+        "Ceramide only"
+      ],
+      "answer": 0,
+      "explanation": "Enzyme deficiency."
+    },
+    {
+      "question": "Kayser-Fleischer rings indicate:",
+      "options": [
+        "Hemochromatosis",
+        "Wilson disease",
+        "Marfan",
+        "NF1"
+      ],
+      "answer": 1,
+      "explanation": "Copper in cornea."
+    },
+    {
+      "question": "Bronze diabetes is associated with:",
+      "options": [
+        "Wilson",
+        "PKU",
+        "Hemochromatosis",
+        "Gaucher"
+      ],
+      "answer": 2,
+      "explanation": "Iron pancreas/skin."
+    },
+    {
+      "question": "Upward lens dislocation occurs in:",
+      "options": [
+        "Homocystinuria",
+        "Wilson",
+        "Down syndrome",
+        "Marfan syndrome"
+      ],
+      "answer": 3,
+      "explanation": "Fibrillin defect."
+    },
+    {
+      "question": "Edwards syndrome is trisomy:",
+      "options": [
+        "18",
+        "21",
+        "13",
+        "8"
+      ],
+      "answer": 0,
+      "explanation": "Patau 13, Down 21."
+    },
+    {
+      "question": "47,XXY karyotype is:",
+      "options": [
+        "Turner",
+        "Klinefelter syndrome",
+        "Down",
+        "Fragile X"
+      ],
+      "answer": 1,
+      "explanation": "Male hypogonadism."
+    },
+    {
+      "question": "Hypocalcemia, absent thymus and conotruncal defect:",
+      "options": [
+        "Williams",
+        "Angelman",
+        "DiGeorge 22q11 deletion",
+        "Prader-Willi"
+      ],
+      "answer": 2,
+      "explanation": "TBX1 region."
+    },
+    {
+      "question": "Supravalvular aortic stenosis and elfin facies:",
+      "options": [
+        "Marfan",
+        "Noonan",
+        "Turner",
+        "Williams syndrome"
+      ],
+      "answer": 3,
+      "explanation": "Elastin deletion."
+    },
+    {
+      "question": "Macroorchidism and intellectual disability in male:",
+      "options": [
+        "Fragile X syndrome",
+        "Klinefelter",
+        "Down",
+        "NF1"
+      ],
+      "answer": 0,
+      "explanation": "FMR1 expansion."
+    },
+    {
+      "question": "Becker dystrophy differs by:",
+      "options": [
+        "Absent dystrophin",
+        "In-frame dystrophin deletion",
+        "Autosomal inheritance",
+        "Female only"
+      ],
+      "answer": 1,
+      "explanation": "Milder course."
+    },
+    {
+      "question": "Caudate atrophy with chorea:",
+      "options": [
+        "Parkinson",
+        "Alzheimer",
+        "Huntington disease",
+        "ALS"
+      ],
+      "answer": 2,
+      "explanation": "HTT CAG."
+    },
+    {
+      "question": "Bilateral vestibular schwannomas:",
+      "options": [
+        "NF1",
+        "MEN1",
+        "VHL",
+        "NF2"
+      ],
+      "answer": 3,
+      "explanation": "Merlin gene."
+    },
+    {
+      "question": "Medullary thyroid cancer and pheochromocytoma:",
+      "options": [
+        "MEN2 RET",
+        "MEN1 menin",
+        "NF1",
+        "BRCA1"
+      ],
+      "answer": 0,
+      "explanation": "RET proto-oncogene."
+    },
+    {
+      "question": "PARP inhibitors exploit BRCA defect via:",
+      "options": [
+        "Blocking translation",
+        "Synthetic lethality in DNA repair",
+        "Inhibiting proteasome",
+        "Activating telomerase"
+      ],
+      "answer": 1,
+      "explanation": "Homologous recombination loss."
+    },
+    {
+      "question": "Cholestasis pattern shows predominant rise in:",
+      "options": [
+        "ALT only",
+        "Troponin",
+        "ALP and GGT",
+        "Lipase"
+      ],
+      "answer": 2,
+      "explanation": "Biliary enzymes."
+    },
+    {
+      "question": "Most specific marker of myocardial injury:",
+      "options": [
+        "AST",
+        "LDH",
+        "Myoglobin",
+        "Cardiac troponin"
+      ],
+      "answer": 3,
+      "explanation": "Troponin I/T."
+    },
+    {
+      "question": "Lipase preferred over amylase because:",
+      "options": [
+        "More specific and longer elevation",
+        "Cheaper always",
+        "Rises in mumps",
+        "Normal in pancreatitis"
+      ],
+      "answer": 0,
+      "explanation": "Pancreatitis."
+    },
+    {
+      "question": "Fructosamine reflects glucose over:",
+      "options": [
+        "2-3 months",
+        "2-3 weeks",
+        "24 hours",
+        "1 year"
+      ],
+      "answer": 1,
+      "explanation": "Glycated albumin."
+    },
+    {
+      "question": "HbA1c diagnostic threshold for diabetes:",
+      "options": [
+        "5.0%",
+        "5.7% exactly diagnostic",
+        "6.5% or higher",
+        "7.5% minimum"
+      ],
+      "answer": 2,
+      "explanation": "Confirm if asymptomatic."
+    },
+    {
+      "question": "Friedewald equation fails with high:",
+      "options": [
+        "HDL",
+        "Glucose",
+        "Albumin",
+        "Triglycerides"
+      ],
+      "answer": 3,
+      "explanation": "TG >400 mg/dL."
+    },
+    {
+      "question": "Gilbert syndrome defect:",
+      "options": [
+        "Reduced UGT1A1 conjugation",
+        "Absent bile duct",
+        "Hemolysis only",
+        "Copper transport"
+      ],
+      "answer": 0,
+      "explanation": "Unconjugated bilirubin."
+    },
+    {
+      "question": "Best rapid marker of liver synthetic failure:",
+      "options": [
+        "ALT",
+        "PT/INR",
+        "ALP",
+        "GGT"
+      ],
+      "answer": 1,
+      "explanation": "Clotting factors short half-life."
+    },
+    {
+      "question": "Cystatin C advantage over creatinine:",
+      "options": [
+        "Measures urine output",
+        "Direct GFR tracer always",
+        "Less dependent on muscle mass",
+        "Unaffected by thyroid/steroids completely"
+      ],
+      "answer": 2,
+      "explanation": "eGFR marker."
+    },
+    {
+      "question": "Severe hyperglycemia causes measured sodium to be:",
+      "options": [
+        "High",
+        "Unchanged always",
+        "Zero",
+        "Falsely low by dilution"
+      ],
+      "answer": 3,
+      "explanation": "Water shift."
+    },
+    {
+      "question": "A patient has Na 140, Cl 100, HCO3 15 mmol/L. His anion gap is:",
+      "options": [
+        "25 mmol/L",
+        "40 mmol/L",
+        "15 mmol/L",
+        "55 mmol/L"
+      ],
+      "answer": 0,
+      "explanation": "Anion gap = Na - (Cl + HCO3) = 140 - 115 = 25 mmol/L, elevated."
+    },
+    {
+      "question": "Methanol poisoning metabolic acidosis is:",
+      "options": [
+        "Normal gap",
+        "High anion gap",
+        "Respiratory alkalosis only",
+        "Metabolic alkalosis"
+      ],
+      "answer": 1,
+      "explanation": "Formic acid."
+    },
+    {
+      "question": "Peaked T waves suggest:",
+      "options": [
+        "Hypokalemia",
+        "Hypocalcemia",
+        "Hyperkalemia",
+        "Hypernatremia"
+      ],
+      "answer": 2,
+      "explanation": "ECG emergency."
+    },
+    {
+      "question": "PTH effect on phosphate:",
+      "options": [
+        "Raises phosphate always",
+        "No effect",
+        "Blocks vitamin D only",
+        "Increases renal excretion, lowers serum phosphate"
+      ],
+      "answer": 3,
+      "explanation": "Phosphaturic."
+    },
+    {
+      "question": "Refeeding hallmark electrolyte fall:",
+      "options": [
+        "Phosphate",
+        "Sodium",
+        "Calcium only",
+        "Chloride"
+      ],
+      "answer": 0,
+      "explanation": "Insulin shift."
+    },
+    {
+      "question": "Low ferritin indicates:",
+      "options": [
+        "Iron overload",
+        "Iron deficiency",
+        "Chronic disease always",
+        "B12 deficiency"
+      ],
+      "answer": 1,
+      "explanation": "Storage iron."
+    },
+    {
+      "question": "Elevated methylmalonic acid distinguishes:",
+      "options": [
+        "Folate from iron",
+        "B6 from B1",
+        "B12 deficiency from folate",
+        "Vitamin D deficiency"
+      ],
+      "answer": 2,
+      "explanation": "B12 cofactor."
+    },
+    {
+      "question": "Primary hyperthyroidism labs:",
+      "options": [
+        "High TSH, low T4",
+        "High TSH, high T4 always",
+        "Low TSH, low T4",
+        "Low TSH, high free T4"
+      ],
+      "answer": 3,
+      "explanation": "Graves etc."
+    },
+    {
+      "question": "Primary adrenal insufficiency ACTH is:",
+      "options": [
+        "High",
+        "Low",
+        "Absent",
+        "Normal always"
+      ],
+      "answer": 0,
+      "explanation": "Loss feedback."
+    },
+    {
+      "question": "PSA limitation is:",
+      "options": [
+        "Never raised in cancer",
+        "Raised in BPH/prostatitis, not cancer-specific",
+        "Only in females",
+        "Measures liver function"
+      ],
+      "answer": 1,
+      "explanation": "Screening controversy."
+    },
+    {
+      "question": "Phenytoin toxicity risk rises nonlinearly due to:",
+      "options": [
+        "Renal excretion only",
+        "Protein binding absent",
+        "Saturable metabolism",
+        "First-pass only"
+      ],
+      "answer": 2,
+      "explanation": "Zero-order kinetics."
+    },
+    {
+      "question": "N-acetylcysteine treats acetaminophen by:",
+      "options": [
+        "Blocking absorption only",
+        "Alkalinizing urine",
+        "Chelating lead",
+        "Replenishing glutathione"
+      ],
+      "answer": 3,
+      "explanation": "Detoxifies NAPQI."
+    },
+    {
+      "question": "Fomepizole inhibits:",
+      "options": [
+        "Alcohol dehydrogenase",
+        "Aldehyde dehydrogenase",
+        "Xanthine oxidase",
+        "Acetylcholinesterase"
+      ],
+      "answer": 0,
+      "explanation": "Toxic alcohol antidote."
+    },
+    {
+      "question": "Basophilic stippling and abdominal colic:",
+      "options": [
+        "Iron deficiency",
+        "Lead poisoning",
+        "Porphyria",
+        "Gout"
+      ],
+      "answer": 1,
+      "explanation": "ALA dehydratase inhibition."
+    },
+    {
+      "question": "Photosensitive blistering, high uroporphyrin:",
+      "options": [
+        "Acute intermittent porphyria",
+        "Lead poisoning",
+        "Porphyria cutanea tarda",
+        "PKU"
+      ],
+      "answer": 2,
+      "explanation": "UROD deficiency."
+    },
+    {
+      "question": "Allopurinol inhibits:",
+      "options": [
+        "HGPRT",
+        "Uricase",
+        "Adenosine deaminase",
+        "Xanthine oxidase"
+      ],
+      "answer": 3,
+      "explanation": "Lowers uric acid."
+    },
+    {
+      "question": "SIADH urine osmolality is:",
+      "options": [
+        "Inappropriately concentrated",
+        "Maximally dilute",
+        "Zero",
+        "Equal to water"
+      ],
+      "answer": 0,
+      "explanation": "ADH excess."
+    },
+    {
+      "question": "ApoB48 is found on:",
+      "options": [
+        "LDL only",
+        "Chylomicrons",
+        "HDL",
+        "VLDL only"
+      ],
+      "answer": 1,
+      "explanation": "Intestinal particles."
+    },
+    {
+      "question": "Hyperammonemia with high orotic acid:",
+      "options": [
+        "PKU",
+        "MSUD",
+        "OTC deficiency",
+        "Galactosemia"
+      ],
+      "answer": 2,
+      "explanation": "Urea cycle."
+    },
+    {
+      "question": "Downward lens dislocation and thrombosis:",
+      "options": [
+        "Marfan",
+        "Wilson",
+        "Gaucher",
+        "Homocystinuria"
+      ],
+      "answer": 3,
+      "explanation": "Cystathionine beta-synthase."
+    }
+  ]
+}

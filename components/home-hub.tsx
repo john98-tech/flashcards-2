@@ -103,8 +103,8 @@ export function HomeHub({ groups, hasPaid }: Props) {
       </div>
 
       <div className="flex flex-wrap justify-center gap-3" dir="rtl">
-        <Link href="/bank/flashcards" className="rounded-full bg-primary px-5 py-2 text-sm font-semibold text-primary-foreground transition-opacity hover:opacity-85">1000 فلاش كارد</Link>
-        <Link href="/quiz" className="rounded-full border bg-card px-5 py-2 text-sm font-semibold transition-colors hover:border-primary/40">1000 سؤال MCQ</Link>
+        <Link href="/bank/flashcards" className="rounded-full bg-primary px-5 py-2 text-sm font-semibold text-primary-foreground transition-opacity hover:opacity-85">2000 فلاش كارد</Link>
+        <Link href="/quiz" className="rounded-full border bg-card px-5 py-2 text-sm font-semibold transition-colors hover:border-primary/40">2000 سؤال MCQ</Link>
       </div>
 
       {/* Live stats */}
@@ -164,7 +164,7 @@ export function HomeHub({ groups, hasPaid }: Props) {
               <Trophy className="size-5" aria-hidden />
             </span>
             <span className="font-bold">أسئلة MCQ</span>
-            <span className="text-sm leading-relaxed text-muted-foreground">1000 سؤال اختيار من متعدد بنفس طريقة الفلاش كاردس.</span>
+            <span className="text-sm leading-relaxed text-muted-foreground">2000 سؤال اختيار من متعدد بنفس طريقة الفلاش كاردس.</span>
           </Link>
           <Link
             href="/active-recall"
@@ -242,7 +242,7 @@ function HubQuizCard() {
       <span className="hub-card-glow" aria-hidden />
       <span className="hub-icon"><Trophy className="size-8" aria-hidden /></span>
       <span className="hub-card-title" dir="rtl">أسئلة MCQ</span>
-      <span className="hub-card-desc" dir="rtl">1000 سؤال MCQ بنفس ستايل الكروت وزرايرها.</span>
+      <span className="hub-card-desc" dir="rtl">2000 سؤال MCQ بنفس ستايل الكروت وزرايرها.</span>
       <span className="hub-cta" dir="rtl">
         ابدأ الأسئلة
         <ArrowRight className="size-4 rotate-180" aria-hidden />

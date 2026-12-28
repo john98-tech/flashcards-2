@@ -1,0 +1,1508 @@
+{
+  "subject": "Anatomy",
+  "topic": "Thorax, abdomen and pelvis anatomy",
+  "flashcards": [
+    {
+      "front": "What are the three parts of the sternum from superior to inferior?",
+      "back": "Manubrium, body, and xiphoid process."
+    },
+    {
+      "front": "At what vertebral level is the sternal angle, and what cartilage attaches there?",
+      "back": "The T4/T5 intervertebral disc; the 2nd costal cartilage attaches at the sternal angle."
+    },
+    {
+      "front": "Which ribs are true, false, and floating?",
+      "back": "True ribs 1-7 attach directly to sternum; false ribs 8-10 join the cartilage above; floating ribs 11-12 have no anterior attachment."
+    },
+    {
+      "front": "What are the parts of a typical rib?",
+      "back": "Head, neck, tubercle, angle, and shaft with a costal groove on its inferior internal surface."
+    },
+    {
+      "front": "What is the order of structures in the costal groove from superior to inferior?",
+      "back": "Intercostal vein, artery, and nerve (VAN), with the nerve most inferior and least protected."
+    },
+    {
+      "front": "What is the fiber direction and action of external intercostal muscles?",
+      "back": "Fibers run inferomedially (down and forward); they elevate the ribs during inspiration."
+    },
+    {
+      "front": "What is the fiber direction and main action of the interosseous internal intercostals?",
+      "back": "Fibers run inferolaterally (down and back); they depress the ribs during forced expiration."
+    },
+    {
+      "front": "Which neurovascular plane separates internal intercostal from innermost intercostal muscle?",
+      "back": "The intercostal neurovascular bundle runs between the internal and innermost intercostal layers."
+    },
+    {
+      "front": "What does transversus thoracis do?",
+      "back": "It depresses the costal cartilages, assisting forced expiration."
+    },
+    {
+      "front": "At what levels are the three major diaphragmatic openings?",
+      "back": "Caval opening T8, esophageal opening T10, and aortic opening T12."
+    },
+    {
+      "front": "What passes through the caval opening of the diaphragm?",
+      "back": "The inferior vena cava and branches of the right phrenic nerve."
+    },
+    {
+      "front": "What passes through the esophageal opening of the diaphragm?",
+      "back": "The esophagus, vagal trunks, and esophageal branches of the left gastric vessels."
+    },
+    {
+      "front": "What passes through the aortic hiatus?",
+      "back": "The aorta, thoracic duct, and often the azygos vein; it lies posterior to the diaphragm at T12."
+    },
+    {
+      "front": "Which spinal segments supply the phrenic nerve?",
+      "back": "C3, C4, and C5, mainly C4; C3, 4, 5 keep the diaphragm alive."
+    },
+    {
+      "front": "How far inferiorly do the diaphragmatic crura extend?",
+      "back": "Right crus attaches to L1-L3, left crus to L1-L2 vertebral bodies."
+    },
+    {
+      "front": "What structure fuses with the central tendon of the diaphragm?",
+      "back": "The fibrous pericardium fuses with the central tendon."
+    },
+    {
+      "front": "What are the four parts of parietal pleura?",
+      "back": "Costal, mediastinal, diaphragmatic, and cervical (cupula) pleura."
+    },
+    {
+      "front": "Where is the costodiaphragmatic recess lowest in midaxillary line?",
+      "back": "Pleura reaches about the 10th rib in midaxillary line, while lung reaches about the 8th rib; recess is below lung edge."
+    },
+    {
+      "front": "What lobes and fissures does the right lung have?",
+      "back": "Three lobes: upper, middle, and lower, separated by horizontal and oblique fissures."
+    },
+    {
+      "front": "What is distinctive about the left lung anterior border?",
+      "back": "It has a cardiac notch, below which the lingula of the upper lobe projects."
+    },
+    {
+      "front": "What is a bronchopulmonary segment?",
+      "back": "A subdivision of lung supplied by its own segmental bronchus and artery, separated by connective tissue; typically 10 per lung."
+    },
+    {
+      "front": "Why do aspirated objects more often enter the right main bronchus?",
+      "back": "It is wider, shorter, and more vertical than the left main bronchus."
+    },
+    {
+      "front": "At what level does the trachea bifurcate at the carina?",
+      "back": "At the T4/T5 disc, at the sternal angle plane, in a supine anatomical position."
+    },
+    {
+      "front": "Describe the tracheal wall posteriorly.",
+      "back": "C-shaped hyaline cartilage rings are incomplete posteriorly, where the trachealis muscle bridges the gap."
+    },
+    {
+      "front": "Where do phrenic and vagus nerves lie relative to the lung hilum?",
+      "back": "Phrenic nerve passes anterior to the hilum; vagus nerve passes posterior to it."
+    },
+    {
+      "front": "How do bronchus and pulmonary artery relate at each hilum?",
+      "back": "Right: eparterial bronchus above pulmonary artery. Left: pulmonary artery arches above the main bronchus."
+    },
+    {
+      "front": "Where do pulmonary veins drain and what blood do they carry?",
+      "back": "They drain oxygenated blood into the left atrium."
+    },
+    {
+      "front": "What supplies lung tissue itself, as opposed to gas exchange?",
+      "back": "Bronchial arteries, usually from thoracic aorta on the left and an intercostal artery on the right."
+    },
+    {
+      "front": "Where is the cardiac apex normally palpated and which chamber forms it?",
+      "back": "Left 5th intercostal space, just medial to midclavicular line; formed by left ventricle."
+    },
+    {
+      "front": "Which chambers form the right, inferior, and left heart borders?",
+      "back": "Right: right atrium. Inferior: mainly right ventricle plus left ventricular apex. Left: left ventricle and left auricle superiorly."
+    },
+    {
+      "front": "Where are the four heart valves best auscultated?",
+      "back": "Mitral at apex, tricuspid at lower left sternal edge, aortic at right 2nd intercostal space, pulmonary at left 2nd intercostal space."
+    },
+    {
+      "front": "Where is the sinoatrial node located?",
+      "back": "In the right atrial wall near the superior vena cava opening, at the upper end of crista terminalis."
+    },
+    {
+      "front": "Where is the atrioventricular node located?",
+      "back": "In the interatrial septum near the coronary sinus opening, within the triangle of Koch."
+    },
+    {
+      "front": "What are the main branches of LAD, circumflex, and right coronary arteries?",
+      "back": "LAD: septal and diagonal branches. Circumflex: obtuse marginal. RCA: nodal branches, right marginal, and posterior descending in right dominance."
+    },
+    {
+      "front": "Where does the coronary sinus lie and where does it drain?",
+      "back": "In the posterior atrioventricular groove; it drains into the right atrium."
+    },
+    {
+      "front": "What are the layers of pericardium?",
+      "back": "Outer fibrous pericardium and inner serous pericardium with parietal and visceral (epicardium) layers."
+    },
+    {
+      "front": "What are the transverse and oblique pericardial sinuses?",
+      "back": "Transverse sinus lies posterior to aorta and pulmonary trunk, anterior to SVC. Oblique sinus lies posterior to left atrium."
+    },
+    {
+      "front": "What are the three branches of the aortic arch in order?",
+      "back": "Brachiocephalic trunk, left common carotid artery, and left subclavian artery."
+    },
+    {
+      "front": "How is the superior vena cava formed?",
+      "back": "By union of right and left brachiocephalic veins behind the right 1st costal cartilage."
+    },
+    {
+      "front": "How does the azygos vein terminate?",
+      "back": "It arches over the right main bronchus to join the superior vena cava."
+    },
+    {
+      "front": "Trace the thoracic duct from origin to termination.",
+      "back": "From cisterna chyli at L1/L2, ascends on right, crosses to left at about T5, and empties at the left venous angle."
+    },
+    {
+      "front": "Where do right and left recurrent laryngeal nerves loop?",
+      "back": "Right loops under the right subclavian artery; left loops under the aortic arch at ligamentum arteriosum."
+    },
+    {
+      "front": "How is the mediastinum divided?",
+      "back": "Superior mediastinum above sternal angle plane; inferior divided into anterior, middle (heart/pericardium), and posterior."
+    },
+    {
+      "front": "What are the three esophageal constrictions?",
+      "back": "Cricopharyngeus at C6, aortic arch/left main bronchus at T4/T5, and diaphragmatic opening at T10."
+    },
+    {
+      "front": "What are the terminal branches of the internal thoracic artery?",
+      "back": "Musculophrenic and superior epigastric arteries at about the 6th intercostal space."
+    },
+    {
+      "front": "Which splanchnic nerves supply celiac and renal plexuses?",
+      "back": "Greater splanchnic T5-T9 to celiac ganglion, lesser T10-T11, and least T12 toward renal plexus."
+    },
+    {
+      "front": "What are intercostal and subcostal nerves?",
+      "back": "Ventral rami T1-T11 are intercostal nerves; T12 is the subcostal nerve."
+    },
+    {
+      "front": "Which dermatomes mark nipple, xiphoid, and umbilicus?",
+      "back": "Nipple about T4, xiphoid about T7, and umbilicus T10."
+    },
+    {
+      "front": "List the layers of the anterolateral abdominal wall from superficial to deep.",
+      "back": "Skin, superficial fascia, external oblique, internal oblique, transversus abdominis, transversalis fascia, extraperitoneal fat, parietal peritoneum."
+    },
+    {
+      "front": "What is the fiber direction of external oblique and what ligament does its aponeurosis form?",
+      "back": "Fibers run inferomedially; its inferior aponeurotic edge forms the inguinal ligament."
+    },
+    {
+      "front": "What forms the linea alba and what interrupts rectus abdominis?",
+      "back": "Fusion of abdominal aponeuroses forms linea alba; tendinous intersections interrupt rectus abdominis."
+    },
+    {
+      "front": "What changes below the arcuate line in the rectus sheath?",
+      "back": "Posterior rectus sheath is absent; rectus lies on transversalis fascia, while all aponeuroses pass anteriorly."
+    },
+    {
+      "front": "Which fascia forms the deep inguinal ring and which aponeurosis forms the superficial ring?",
+      "back": "Deep ring is an opening in transversalis fascia; superficial ring is in external oblique aponeurosis."
+    },
+    {
+      "front": "How do direct and indirect inguinal hernias relate to inferior epigastric vessels?",
+      "back": "Direct hernia protrudes medial to inferior epigastric vessels through Hesselbach triangle; indirect passes lateral to them through deep ring."
+    },
+    {
+      "front": "What are the boundaries of Hesselbach triangle?",
+      "back": "Rectus abdominis medially, inferior epigastric vessels laterally, and inguinal ligament inferiorly."
+    },
+    {
+      "front": "How does pain differ between parietal and visceral peritoneum?",
+      "back": "Parietal peritoneum gives localized somatic pain; visceral peritoneum gives poorly localized autonomic pain."
+    },
+    {
+      "front": "From where does greater omentum hang and what is its protective role?",
+      "back": "From greater curvature of stomach; it migrates to inflamed areas, acting as policeman of the abdomen."
+    },
+    {
+      "front": "What runs in the free edge of lesser omentum?",
+      "back": "The portal triad: hepatic artery proper, common bile duct, and portal vein in hepatoduodenal ligament."
+    },
+    {
+      "front": "What are the boundaries of the epiploic foramen of Winslow?",
+      "back": "Anterior: hepatoduodenal ligament. Posterior: IVC. Superior: caudate lobe. Inferior: first part of duodenum."
+    },
+    {
+      "front": "What arteries supply the stomach?",
+      "back": "Left and right gastric, left and right gastroepiploic, and short gastric arteries, all ultimately from celiac trunk."
+    },
+    {
+      "front": "Where does the bile and pancreatic duct open into duodenum?",
+      "back": "At the major duodenal papilla in the second part, via hepatopancreatic ampulla of Vater."
+    },
+    {
+      "front": "How do jejunum and ileum differ grossly?",
+      "back": "Jejunum has prominent plicae circulares, fewer arcades, longer vasa recta. Ileum has Peyer's patches, more arcades, shorter vasa recta, more mesenteric fat."
+    },
+    {
+      "front": "Where is the base of appendix and what artery supplies it?",
+      "back": "Base lies at McBurney point, one-third from ASIS to umbilicus; appendicular artery from ileocolic artery in mesoappendix."
+    },
+    {
+      "front": "What gross features distinguish colon from small intestine?",
+      "back": "Teniae coli, haustra, and epiploic appendices; transverse and sigmoid colon have mesenteries."
+    },
+    {
+      "front": "How many Couinaud segments does liver have and what is in porta hepatis?",
+      "back": "Eight functional segments. Porta hepatis contains portal vein, hepatic artery proper, and common hepatic duct."
+    },
+    {
+      "front": "What forms the triangle of Calot and what artery lies in it?",
+      "back": "Cystic duct, common hepatic duct, and liver edge; cystic artery usually lies within it."
+    },
+    {
+      "front": "How is the common bile duct formed and where does it end?",
+      "back": "Union of common hepatic and cystic ducts; joins main pancreatic duct at ampulla, guarded by sphincter of Oddi."
+    },
+    {
+      "front": "What vessels lie posterior to the neck of pancreas?",
+      "back": "Superior mesenteric vein and splenic vein unite posterior to pancreatic neck to form portal vein."
+    },
+    {
+      "front": "How is portal vein formed and name portosystemic anastomosis sites.",
+      "back": "Splenic vein plus superior mesenteric vein. Anastomoses: esophageal, rectal, paraumbilical, and retroperitoneal sites."
+    },
+    {
+      "front": "What structures relate to the spleen hilum and ligaments?",
+      "back": "Splenic vessels and tail of pancreas at hilum; gastrosplenic and splenorenal ligaments attach it."
+    },
+    {
+      "front": "At what levels lie kidneys and what is order at renal hilum anterior to posterior?",
+      "back": "T12-L3, right slightly lower. Hilum anterior to posterior: renal vein, artery, ureter (VAU)."
+    },
+    {
+      "front": "What encloses kidney and adrenal gland?",
+      "back": "Renal fascia of Gerota encloses perirenal fat, kidney, and adrenal, with a septum separating adrenal from kidney."
+    },
+    {
+      "front": "Describe adrenal shape and venous drainage on each side.",
+      "back": "Right adrenal is pyramidal, vein drains directly to IVC. Left is semilunar, vein drains to left renal vein."
+    },
+    {
+      "front": "What are the three ureteric constrictions?",
+      "back": "Pelviureteric junction, crossing of pelvic brim over iliac vessels, and vesicoureteric junction in bladder wall."
+    },
+    {
+      "front": "Where do abdominal aorta bifurcate and IVC form?",
+      "back": "Aorta bifurcates at L4 slightly left of midline; IVC forms at L5 by union of common iliac veins right of midline."
+    },
+    {
+      "front": "What are the three branches of celiac trunk at T12?",
+      "back": "Left gastric, splenic, and common hepatic arteries."
+    },
+    {
+      "front": "Which gut regions do SMA and IMA supply and what collateral links them?",
+      "back": "SMA supplies midgut, IMA hindgut; marginal artery of Drummond links colic branches along colon."
+    },
+    {
+      "front": "Where does lumbar plexus form and where do femoral and obturator nerves emerge?",
+      "back": "L1-L4 within psoas major; femoral emerges laterally, obturator medially."
+    },
+    {
+      "front": "What are attachments and action of psoas major?",
+      "back": "From T12-L5 vertebrae to lesser trochanter; flexes hip and laterally flexes trunk."
+    },
+    {
+      "front": "What are attachments of quadratus lumborum?",
+      "back": "Iliac crest and iliolumbar ligament below to 12th rib and L1-L4 transverse processes; lateral trunk flexion and fixes 12th rib."
+    },
+    {
+      "front": "What forms the pelvic brim?",
+      "back": "Sacral promontory, arcuate line of ilium, pecten pubis, and pubic crest; separates false from true pelvis."
+    },
+    {
+      "front": "What forms the pelvic outlet?",
+      "back": "Pubic arch anteriorly, ischial tuberosities laterally, sacrotuberous ligaments, and coccyx posteriorly."
+    },
+    {
+      "front": "What do sacrotuberous and sacrospinous ligaments create?",
+      "back": "They convert greater and lesser sciatic notches into greater and lesser sciatic foramina."
+    },
+    {
+      "front": "What muscles form pelvic diaphragm?",
+      "back": "Levator ani (pubococcygeus, puborectalis, iliococcygeus) and coccygeus posteriorly."
+    },
+    {
+      "front": "What is the perineal body and where does it lie?",
+      "back": "Central fibromuscular node between urogenital and anal triangles, where perineal muscles converge."
+    },
+    {
+      "front": "What runs in pudendal canal in lateral wall of ischioanal fossa?",
+      "back": "Internal pudendal vessels and pudendal nerve within fascia over obturator internus."
+    },
+    {
+      "front": "Trace the pudendal nerve course and root values.",
+      "back": "S2-S4; exits greater sciatic foramen, hooks around ischial spine, re-enters via lesser sciatic foramen to perineum."
+    },
+    {
+      "front": "What is the trigone of bladder and what ligament attaches at apex?",
+      "back": "Smooth triangular area between two ureteric orifices and internal urethral orifice; apex connects via urachus/median umbilical ligament."
+    },
+    {
+      "front": "What are the three parts of male urethra?",
+      "back": "Prostatic, membranous (through pelvic floor), and spongy/penile parts."
+    },
+    {
+      "front": "Which prostate zones are linked to carcinoma and benign hyperplasia?",
+      "back": "Peripheral zone posteriorly is common site of carcinoma; transition zone enlarges in benign prostatic hyperplasia."
+    },
+    {
+      "front": "Where do seminal vesicles and vas deferens form ejaculatory ducts?",
+      "back": "Posterior to bladder; ampulla of vas deferens joins seminal vesicle duct to form ejaculatory duct opening in prostatic urethra."
+    },
+    {
+      "front": "What is normal uterine position and where does round ligament end?",
+      "back": "Anteverted and anteflexed over bladder; round ligament traverses inguinal canal to labium majus."
+    },
+    {
+      "front": "How does uterine artery relate to ureter and where does ovarian artery arise?",
+      "back": "Uterine artery crosses over ureter (water under the bridge); ovarian artery arises from abdominal aorta at L2."
+    },
+    {
+      "front": "What ligaments support ovary and carry its vessels?",
+      "back": "Suspensory ligament carries ovarian vessels and nerves; ovarian ligament connects ovary to uterus."
+    },
+    {
+      "front": "In which part of uterine tube does fertilization usually occur?",
+      "back": "The ampulla, the widest and longest part, lateral to isthmus."
+    },
+    {
+      "front": "Which vaginal fornix is deepest and what lies above it?",
+      "back": "Posterior fornix is deepest, adjacent to rectouterine pouch (pouch of Douglas)."
+    },
+    {
+      "front": "How does rectum differ from colon grossly?",
+      "back": "Rectum lacks teniae, haustra, and epiploic appendices; it has transverse rectal folds and a dilated ampulla."
+    },
+    {
+      "front": "Contrast anal canal above and below pectinate line.",
+      "back": "Above: columnar, visceral innervation, internal iliac lymph, internal hemorrhoids painless. Below: squamous, somatic pudendal, superficial inguinal lymph, painful external hemorrhoids."
+    },
+    {
+      "front": "How does internal iliac artery divide and what is largest posterior branch?",
+      "back": "Anterior division mainly visceral, posterior mainly parietal; superior gluteal is largest posterior branch."
+    },
+    {
+      "front": "Where does sacral plexus lie and how does sciatic nerve exit pelvis?",
+      "back": "L4-S4 plexus lies on piriformis; sciatic nerve exits via greater sciatic foramen below piriformis."
+    }
+  ],
+  "mcqs": [
+    {
+      "question": "A needle inserted just above a rib in an intercostal space avoids which structure most at risk below the rib above?",
+      "options": [
+        "Intercostal nerve in costal groove",
+        "Internal thoracic artery",
+        "Phrenic nerve trunk",
+        "Thoracic duct"
+      ],
+      "answer": 0,
+      "explanation": "The neurovascular bundle runs in costal groove under the rib above, nerve lowest; entering just above lower rib is safer."
+    },
+    {
+      "question": "Loss of sensation over the nipple most likely involves which dermatome?",
+      "options": [
+        "T2",
+        "T4",
+        "T6",
+        "T10"
+      ],
+      "answer": 1,
+      "explanation": "Nipple line is approximately T4 dermatome."
+    },
+    {
+      "question": "Which rib has a scalene tubercle and grooves for subclavian vessels?",
+      "options": [
+        "2nd rib",
+        "7th rib",
+        "1st rib",
+        "12th rib"
+      ],
+      "answer": 2,
+      "explanation": "First rib is flat, has scalene tubercle separating subclavian vein and artery grooves."
+    },
+    {
+      "question": "During inspiration, external intercostals primarily do what?",
+      "options": [
+        "Depress ribs",
+        "Compress abdomen",
+        "Elevate diaphragm",
+        "Elevate ribs"
+      ],
+      "answer": 3,
+      "explanation": "External intercostals elevate ribs, increasing thoracic volume."
+    },
+    {
+      "question": "A stab wound at left 9th intercostal space midaxillary line below lung edge may enter what first?",
+      "options": [
+        "Costodiaphragmatic pleural recess",
+        "Left ventricle",
+        "Pericardial cavity",
+        "Right pleural cavity"
+      ],
+      "answer": 0,
+      "explanation": "Pleura extends lower than lung, creating costodiaphragmatic recess."
+    },
+    {
+      "question": "Which fissure separates right middle lobe from lower lobe?",
+      "options": [
+        "Horizontal fissure",
+        "Oblique fissure",
+        "Median fissure",
+        "Lingular fissure"
+      ],
+      "answer": 1,
+      "explanation": "Oblique fissure separates lower lobe from upper and middle lobes on right."
+    },
+    {
+      "question": "The lingula is part of which lobe?",
+      "options": [
+        "Left lower lobe",
+        "Right middle lobe",
+        "Left upper lobe",
+        "Right upper lobe"
+      ],
+      "answer": 2,
+      "explanation": "Lingula is tongue-like inferior part of left upper lobe, analogous to right middle lobe."
+    },
+    {
+      "question": "Aspiration in a supine patient most often affects which segments?",
+      "options": [
+        "Anterior basal segments only",
+        "Lingular segment only",
+        "Medial segment of middle lobe only",
+        "Posterior segment of upper lobe and superior segment of lower lobe"
+      ],
+      "answer": 3,
+      "explanation": "In supine position dependent segments are posterior upper and superior lower lobe segments."
+    },
+    {
+      "question": "Which structure is most posterior at the left lung hilum?",
+      "options": [
+        "Main bronchus",
+        "Pulmonary vein",
+        "Pulmonary artery",
+        "Phrenic nerve"
+      ],
+      "answer": 0,
+      "explanation": "Bronchus lies posteriorly at hilum; veins are anteroinferior."
+    },
+    {
+      "question": "Bronchopulmonary segments are surgically useful because each has its own what?",
+      "options": [
+        "Pleural cavity",
+        "Segmental bronchus and artery",
+        "Pulmonary vein only",
+        "Lobar fissure"
+      ],
+      "answer": 1,
+      "explanation": "Each segment has independent bronchus and arterial supply, allowing segmentectomy."
+    },
+    {
+      "question": "Oxygenated blood returns from lungs via which vessels?",
+      "options": [
+        "Pulmonary arteries to left atrium",
+        "Bronchial veins to right atrium",
+        "Pulmonary veins to left atrium",
+        "Pulmonary veins to right atrium"
+      ],
+      "answer": 2,
+      "explanation": "Pulmonary veins carry oxygenated blood to left atrium."
+    },
+    {
+      "question": "The cardiac apex beat is normally felt where?",
+      "options": [
+        "Right 4th intercostal space",
+        "Left 2nd intercostal space",
+        "Epigastrium below xiphoid",
+        "Left 5th intercostal space medial to midclavicular line"
+      ],
+      "answer": 3,
+      "explanation": "Apex formed by left ventricle lies in left 5th space near midclavicular line."
+    },
+    {
+      "question": "A murmur best heard at right 2nd intercostal space likely arises from which valve?",
+      "options": [
+        "Aortic valve",
+        "Mitral valve",
+        "Tricuspid valve",
+        "Pulmonary valve"
+      ],
+      "answer": 0,
+      "explanation": "Aortic valve auscultation area is right 2nd intercostal space."
+    },
+    {
+      "question": "Which chamber lies most anteriorly and is vulnerable in sternal trauma?",
+      "options": [
+        "Left atrium",
+        "Right ventricle",
+        "Right atrium",
+        "Left ventricle"
+      ],
+      "answer": 1,
+      "explanation": "Right ventricle forms most of anterior/sternocostal surface."
+    },
+    {
+      "question": "The fossa ovalis is a remnant of what in which septum?",
+      "options": [
+        "Ductus arteriosus in aorta",
+        "Foramen primum in interventricular septum",
+        "Foramen ovale in interatrial septum",
+        "Sinus venosus in atrial wall"
+      ],
+      "answer": 2,
+      "explanation": "Fossa ovalis marks closed foramen ovale between atria."
+    },
+    {
+      "question": "Which coronary artery usually supplies the SA node in most people?",
+      "options": [
+        "Left anterior descending",
+        "Circumflex in all cases",
+        "Posterior descending always",
+        "Right coronary artery"
+      ],
+      "answer": 3,
+      "explanation": "SA nodal artery arises from RCA in about 60 percent."
+    },
+    {
+      "question": "Occlusion of LAD most directly threatens which territory?",
+      "options": [
+        "Anterior left ventricle and anterior septum",
+        "Inferior right ventricle only",
+        "Left atrium only",
+        "Posterior septum only"
+      ],
+      "answer": 0,
+      "explanation": "LAD supplies anterior wall and anterior two-thirds of septum via septal branches."
+    },
+    {
+      "question": "The great cardiac vein runs with which artery?",
+      "options": [
+        "Right coronary artery",
+        "Left anterior descending artery",
+        "Circumflex artery",
+        "Posterior descending artery"
+      ],
+      "answer": 1,
+      "explanation": "Great cardiac vein accompanies LAD in anterior interventricular groove."
+    },
+    {
+      "question": "Pericardial fluid collecting rapidly causes tamponade because fibrous pericardium is what?",
+      "options": [
+        "Highly elastic",
+        "Absent inferiorly",
+        "Relatively inextensible",
+        "Freely open to pleura"
+      ],
+      "answer": 2,
+      "explanation": "Fibrous pericardium limits acute expansion, compressing chambers."
+    },
+    {
+      "question": "A finger passed through transverse pericardial sinus lies posterior to what?",
+      "options": [
+        "Superior vena cava and right atrium",
+        "Left atrium and esophagus",
+        "Inferior vena cava and diaphragm",
+        "Ascending aorta and pulmonary trunk"
+      ],
+      "answer": 3,
+      "explanation": "Transverse sinus is behind aorta/pulmonary trunk, in front of SVC."
+    },
+    {
+      "question": "Ligamentum arteriosum connects which structures and relates to which nerve?",
+      "options": [
+        "Pulmonary trunk to aortic arch; left recurrent laryngeal nerve",
+        "SVC to aorta; phrenic nerve",
+        "Left atrium to aorta; vagus trunk",
+        "Pulmonary vein to SVC; sympathetic trunk"
+      ],
+      "answer": 0,
+      "explanation": "Ductus arteriosus remnant links pulmonary trunk and arch near left recurrent laryngeal nerve."
+    },
+    {
+      "question": "Which vessel arches over right main bronchus?",
+      "options": [
+        "Thoracic duct",
+        "Azygos vein",
+        "Left brachiocephalic vein",
+        "Internal thoracic artery"
+      ],
+      "answer": 1,
+      "explanation": "Azygos arch passes over right main bronchus to SVC."
+    },
+    {
+      "question": "Thoracic duct injury in lower thorax would leak chyle into which pleural side most likely?",
+      "options": [
+        "Left pleural cavity",
+        "Pericardial cavity",
+        "Right pleural cavity",
+        "Peritoneal cavity only"
+      ],
+      "answer": 2,
+      "explanation": "Lower thoracic duct lies on right side before crossing at T5."
+    },
+    {
+      "question": "Left vocal cord palsy from mediastinal mass suggests involvement of what?",
+      "options": [
+        "Right phrenic nerve",
+        "Left superior laryngeal external branch only",
+        "Ansa cervicalis",
+        "Left recurrent laryngeal nerve under aortic arch"
+      ],
+      "answer": 3,
+      "explanation": "Long intrathoracic course of left recurrent laryngeal makes it vulnerable."
+    },
+    {
+      "question": "Phrenic nerve injury causes what diaphragmatic finding?",
+      "options": [
+        "Paralysis and elevation of ipsilateral hemidiaphragm",
+        "Depression of both domes",
+        "Paralysis of intercostals only",
+        "Loss of abdominal reflex only"
+      ],
+      "answer": 0,
+      "explanation": "Phrenic is sole motor supply to diaphragm."
+    },
+    {
+      "question": "Which structure lies in posterior mediastinum?",
+      "options": [
+        "Thymus",
+        "Esophagus",
+        "Heart",
+        "Arch of aorta"
+      ],
+      "answer": 1,
+      "explanation": "Posterior mediastinum contains esophagus, descending aorta, azygos, thoracic duct, sympathetic trunks."
+    },
+    {
+      "question": "Thymus is located mainly in which mediastinal compartment in a child?",
+      "options": [
+        "Middle mediastinum",
+        "Posterior mediastinum",
+        "Anterior and superior mediastinum",
+        "Inferior anterior only in adults"
+      ],
+      "answer": 2,
+      "explanation": "Thymus lies anteriorly behind sternum, extending into superior mediastinum."
+    },
+    {
+      "question": "Esophageal varices in portal hypertension involve anastomosis with which systemic vein?",
+      "options": [
+        "Internal thoracic vein",
+        "Inferior epigastric vein",
+        "External iliac vein",
+        "Azygos vein"
+      ],
+      "answer": 3,
+      "explanation": "Left gastric (portal) anastomoses with esophageal tributaries of azygos (systemic)."
+    },
+    {
+      "question": "Internal thoracic artery is a branch of which artery?",
+      "options": [
+        "Subclavian artery",
+        "Axillary artery",
+        "Brachiocephalic trunk",
+        "Common carotid artery"
+      ],
+      "answer": 0,
+      "explanation": "It arises from first part of subclavian and descends behind costal cartilages."
+    },
+    {
+      "question": "Greater splanchnic nerve synapses mainly in which ganglion?",
+      "options": [
+        "Superior cervical ganglion",
+        "Celiac ganglion",
+        "Inferior mesenteric ganglion only",
+        "Otic ganglion"
+      ],
+      "answer": 1,
+      "explanation": "Greater splanchnic T5-T9 carries preganglionic sympathetics to celiac ganglion."
+    },
+    {
+      "question": "Which muscle is pierced by structures at esophageal opening and forms a sphincter-like sling?",
+      "options": [
+        "Left crus only",
+        "Transversus thoracis",
+        "Right crus of diaphragm",
+        "Psoas major"
+      ],
+      "answer": 2,
+      "explanation": "Fibers of right crus surround esophageal opening."
+    },
+    {
+      "question": "The central tendon of diaphragm is at approximately what level and fused to what?",
+      "options": [
+        "T10, fused to pleura",
+        "T12, fused to aorta",
+        "L1, fused to peritoneum only",
+        "T8, fused to fibrous pericardium"
+      ],
+      "answer": 3,
+      "explanation": "Central tendon lies high, fused with pericardium above."
+    },
+    {
+      "question": "Cupula of pleura extends into neck above which rib?",
+      "options": [
+        "1st rib, behind sternocleidomastoid",
+        "3rd rib",
+        "Clavicle only to its lower border",
+        "7th cervical vertebra posteriorly only"
+      ],
+      "answer": 0,
+      "explanation": "Cervical pleura rises about 2.5 cm above medial clavicle into neck."
+    },
+    {
+      "question": "Which nerve supplies costal parietal pleura pain sensation?",
+      "options": [
+        "Phrenic nerve only",
+        "Intercostal nerves",
+        "Vagus nerve",
+        "Sympathetic trunk only"
+      ],
+      "answer": 1,
+      "explanation": "Costal pleura is supplied by intercostal nerves; mediastinal/diaphragmatic central pleura by phrenic."
+    },
+    {
+      "question": "Referred shoulder tip pain in diaphragmatic irritation is via which nerve and segments?",
+      "options": [
+        "Intercostal T7-T9",
+        "Vagus nerve",
+        "Phrenic nerve C3-C5",
+        "Accessory nerve C1-C2"
+      ],
+      "answer": 2,
+      "explanation": "Phrenic afferents enter C3-C5, sharing dermatomes with shoulder."
+    },
+    {
+      "question": "A direct inguinal hernia protrudes through which weak area?",
+      "options": [
+        "Deep inguinal ring lateral to vessels",
+        "Femoral canal below ligament",
+        "Obturator canal",
+        "Hesselbach triangle medial to inferior epigastric vessels"
+      ],
+      "answer": 3,
+      "explanation": "Direct hernias push through posterior wall medial to inferior epigastric vessels."
+    },
+    {
+      "question": "Femoral hernia passes through femoral canal in which relation to femoral vein?",
+      "options": [
+        "Medial to femoral vein",
+        "Lateral to femoral artery",
+        "Anterior to femoral nerve",
+        "Posterior to pubic bone medial to artery"
+      ],
+      "answer": 0,
+      "explanation": "NAVY lateral to medial: nerve, artery, vein, canal/lymphatics."
+    },
+    {
+      "question": "Which abdominal muscle fibers form cremaster muscle?",
+      "options": [
+        "External oblique only",
+        "Internal oblique (and transversus) lower fibers",
+        "Rectus abdominis",
+        "Pyramidalis"
+      ],
+      "answer": 1,
+      "explanation": "Cremaster derives mainly from internal oblique fibers around spermatic cord."
+    },
+    {
+      "question": "Superficial inguinal ring is an opening in which layer?",
+      "options": [
+        "Transversalis fascia",
+        "Internal oblique muscle",
+        "External oblique aponeurosis",
+        "Peritoneum"
+      ],
+      "answer": 2,
+      "explanation": "Superficial ring lies in external oblique aponeurosis above pubic tubercle."
+    },
+    {
+      "question": "Which structure passes through inguinal canal in females?",
+      "options": [
+        "Ovarian ligament",
+        "Uterine artery",
+        "Broad ligament",
+        "Round ligament of uterus"
+      ],
+      "answer": 3,
+      "explanation": "Round ligament traverses canal to labium majus; ilioinguinal nerve also passes."
+    },
+    {
+      "question": "Pain localized precisely over inflamed appendix after parietal peritoneum involvement is due to what?",
+      "options": [
+        "Somatic innervation of parietal peritoneum",
+        "Visceral autonomic fibers only",
+        "Phrenic nerve",
+        "Pudendal nerve"
+      ],
+      "answer": 0,
+      "explanation": "Parietal peritoneum has somatic supply, giving localized pain."
+    },
+    {
+      "question": "Lesser sac is accessed surgically through which opening?",
+      "options": [
+        "Inguinal canal",
+        "Epiploic foramen",
+        "Foramen of Morgagni",
+        "Sacral hiatus"
+      ],
+      "answer": 1,
+      "explanation": "Omental bursa communicates with greater sac via epiploic foramen."
+    },
+    {
+      "question": "Which artery runs along greater curvature of stomach on right side?",
+      "options": [
+        "Left gastric artery",
+        "Short gastric artery",
+        "Right gastroepiploic artery",
+        "Proper hepatic artery"
+      ],
+      "answer": 2,
+      "explanation": "Right gastroepiploic from gastroduodenal runs along greater curvature."
+    },
+    {
+      "question": "Gastroduodenal artery is a branch of which vessel?",
+      "options": [
+        "Splenic artery",
+        "Left gastric artery",
+        "Superior mesenteric artery",
+        "Common hepatic artery"
+      ],
+      "answer": 3,
+      "explanation": "Common hepatic gives gastroduodenal before becoming proper hepatic."
+    },
+    {
+      "question": "Posterior duodenal ulcer eroding gastroduodenal artery causes bleeding because artery lies where?",
+      "options": [
+        "Posterior to first part of duodenum",
+        "Anterior to pylorus",
+        "Within lesser omentum free edge",
+        "Posterior to pancreas tail"
+      ],
+      "answer": 0,
+      "explanation": "Gastroduodenal artery descends behind duodenal bulb."
+    },
+    {
+      "question": "Which part of duodenum is crossed anteriorly by superior mesenteric vessels?",
+      "options": [
+        "First part",
+        "Third part",
+        "Second part",
+        "Fourth part at duodenojejunal flexure only"
+      ],
+      "answer": 1,
+      "explanation": "SMA and SMV cross anterior to third part, aorta/IVC posteriorly, risking compression."
+    },
+    {
+      "question": "Peyer's patches are characteristic of which bowel segment?",
+      "options": [
+        "Jejunum",
+        "Duodenum",
+        "Ileum",
+        "Transverse colon"
+      ],
+      "answer": 2,
+      "explanation": "Aggregated lymphoid follicles are prominent in distal ileum."
+    },
+    {
+      "question": "Meckel diverticulum is a remnant of what and lies on which border of ileum?",
+      "options": [
+        "Urachus; mesenteric border",
+        "Allantois; antimesenteric border",
+        "Vitelline duct; mesenteric border",
+        "Vitelline duct; antimesenteric border"
+      ],
+      "answer": 3,
+      "explanation": "Persistent vitelline duct forms Meckel diverticulum on antimesenteric ileum."
+    },
+    {
+      "question": "Appendicular artery is a branch of which artery?",
+      "options": [
+        "Ileocolic artery",
+        "Right colic artery",
+        "Middle colic artery",
+        "Inferior mesenteric artery"
+      ],
+      "answer": 0,
+      "explanation": "Ileocolic gives appendicular branch in mesoappendix."
+    },
+    {
+      "question": "Which colon segment is most likely to volvulate due to long mesentery?",
+      "options": [
+        "Ascending colon",
+        "Sigmoid colon",
+        "Descending colon",
+        "Hepatic flexure"
+      ],
+      "answer": 1,
+      "explanation": "Sigmoid has a long mesocolon predisposing to volvulus."
+    },
+    {
+      "question": "Bare area of liver lies against what and lacks peritoneum?",
+      "options": [
+        "Stomach",
+        "Right kidney only",
+        "Diaphragm",
+        "Gallbladder fossa"
+      ],
+      "answer": 2,
+      "explanation": "Bare area contacts diaphragm between coronary ligament reflections."
+    },
+    {
+      "question": "Calot triangle contains which artery most importantly for cholecystectomy?",
+      "options": [
+        "Right hepatic artery always",
+        "Gastroduodenal artery",
+        "Common hepatic artery",
+        "Cystic artery"
+      ],
+      "answer": 3,
+      "explanation": "Cystic artery usually lies in hepatobiliary triangle and must be identified."
+    },
+    {
+      "question": "Gallbladder fundus typically projects at which surface landmark?",
+      "options": [
+        "Tip of right 9th costal cartilage at lateral rectus edge",
+        "Umbilicus",
+        "Right costal margin at midaxillary line",
+        "Xiphoid process"
+      ],
+      "answer": 0,
+      "explanation": "Fundus lies at right 9th costal cartilage, lateral border rectus."
+    },
+    {
+      "question": "Pancreatic tail reaches hilum of which organ within which ligament?",
+      "options": [
+        "Liver, in falciform ligament",
+        "Spleen, in splenorenal ligament",
+        "Stomach, in gastrosplenic ligament",
+        "Left kidney, in phrenicocolic ligament"
+      ],
+      "answer": 1,
+      "explanation": "Tail passes in splenorenal ligament to splenic hilum."
+    },
+    {
+      "question": "Splenic vein runs posterior to which organ before joining SMV?",
+      "options": [
+        "Stomach fundus",
+        "Transverse colon",
+        "Body of pancreas",
+        "Left kidney"
+      ],
+      "answer": 2,
+      "explanation": "Splenic vein grooves posterior pancreas."
+    },
+    {
+      "question": "Portal hypertension causing caput medusae involves which anastomosis?",
+      "options": [
+        "Esophageal with azygos",
+        "Rectal with internal iliac",
+        "Retroperitoneal with lumbar veins",
+        "Paraumbilical veins with superficial abdominal veins"
+      ],
+      "answer": 3,
+      "explanation": "Recanalized paraumbilical veins radiate from umbilicus."
+    },
+    {
+      "question": "Spleen lies deep to which ribs on left?",
+      "options": [
+        "9th to 11th ribs",
+        "5th to 7th ribs",
+        "7th to 9th ribs",
+        "11th to 12th ribs only"
+      ],
+      "answer": 0,
+      "explanation": "Spleen lies posterolaterally under ribs 9-11, long axis along 10th."
+    },
+    {
+      "question": "Which structure is anterior-most at renal hilum?",
+      "options": [
+        "Renal artery",
+        "Renal vein",
+        "Ureter",
+        "Renal pelvis posterior to vessels"
+      ],
+      "answer": 1,
+      "explanation": "Order anterior to posterior is vein, artery, ureter."
+    },
+    {
+      "question": "Left renal vein passes between which two arteries?",
+      "options": [
+        "Celiac and SMA",
+        "IMA and aorta",
+        "Abdominal aorta posteriorly and SMA anteriorly",
+        "Left renal artery and splenic artery"
+      ],
+      "answer": 2,
+      "explanation": "Left renal vein crosses in aortomesenteric angle, susceptible to nutcracker compression."
+    },
+    {
+      "question": "Right adrenal vein drains directly into what?",
+      "options": [
+        "Right renal vein",
+        "Portal vein",
+        "Hepatic vein",
+        "Inferior vena cava"
+      ],
+      "answer": 3,
+      "explanation": "Right suprarenal vein is short and enters IVC; left enters left renal vein."
+    },
+    {
+      "question": "Ureter crosses pelvic brim anterior to which vascular bifurcation?",
+      "options": [
+        "Common iliac artery bifurcation",
+        "External iliac vein origin only",
+        "Internal iliac artery posterior division",
+        "Aortic bifurcation"
+      ],
+      "answer": 0,
+      "explanation": "Ureter crosses in front of common iliac bifurcation at pelvic brim."
+    },
+    {
+      "question": "Abdominal aorta gives paired visceral branches except which unpaired branches?",
+      "options": [
+        "Renal and gonadal are unpaired",
+        "Celiac, SMA, and IMA are unpaired",
+        "Lumbar arteries are unpaired",
+        "Inferior phrenic are unpaired"
+      ],
+      "answer": 1,
+      "explanation": "Anterior midline branches are unpaired visceral arteries to gut."
+    },
+    {
+      "question": "Superior mesenteric artery arises at what level and supplies what?",
+      "options": [
+        "T12, foregut",
+        "L3, hindgut",
+        "L1, midgut from distal duodenum to proximal transverse colon",
+        "L2, kidneys and gonads"
+      ],
+      "answer": 2,
+      "explanation": "SMA is midgut artery arising at L1."
+    },
+    {
+      "question": "Inferior mesenteric artery territory ends at which level in rectum?",
+      "options": [
+        "Anal verge",
+        "Middle anal canal",
+        "Sigmoid only, no rectal branch",
+        "Upper rectum via superior rectal artery"
+      ],
+      "answer": 3,
+      "explanation": "IMA continues as superior rectal artery to upper rectum."
+    },
+    {
+      "question": "Femoral nerve arises from which roots and emerges where relative to psoas?",
+      "options": [
+        "L2-L4, lateral border of psoas",
+        "L1-L3, medial border",
+        "L4-S1, through obturator canal",
+        "L2-L4, medial border"
+      ],
+      "answer": 0,
+      "explanation": "Femoral nerve emerges laterally under inguinal ligament."
+    },
+    {
+      "question": "Obturator nerve passes through which opening to thigh?",
+      "options": [
+        "Greater sciatic foramen",
+        "Obturator canal",
+        "Inguinal canal",
+        "Femoral canal"
+      ],
+      "answer": 1,
+      "explanation": "Obturator nerve and vessels traverse obturator canal in obturator membrane."
+    },
+    {
+      "question": "Psoas abscess may track under inguinal ligament to present where?",
+      "options": [
+        "Perineum via ischioanal fossa",
+        "Scrotum via deep ring",
+        "Groin/thigh below inguinal ligament",
+        "Popliteal fossa directly"
+      ],
+      "answer": 2,
+      "explanation": "Psoas sheath continuity allows tracking to groin."
+    },
+    {
+      "question": "Which posterior abdominal wall muscle is pierced by subcostal and iliohypogastric nerves?",
+      "options": [
+        "Psoas major only",
+        "Diaphragm central tendon",
+        "Transversus abdominis aponeurosis only",
+        "Quadratus lumborum region nerves cross anterior to it"
+      ],
+      "answer": 3,
+      "explanation": "Subcostal, iliohypogastric, ilioinguinal nerves run anterior to quadratus lumborum."
+    },
+    {
+      "question": "Arcuate line marks transition in which structure?",
+      "options": [
+        "Posterior rectus sheath",
+        "Linea alba",
+        "Inguinal ligament",
+        "Transversalis fascia at deep ring"
+      ],
+      "answer": 0,
+      "explanation": "Below arcuate line posterior sheath ends."
+    },
+    {
+      "question": "Which ligament is formed by external oblique aponeurosis between ASIS and pubic tubercle?",
+      "options": [
+        "Lacunar ligament only",
+        "Inguinal ligament",
+        "Pectineal ligament",
+        "Round ligament"
+      ],
+      "answer": 1,
+      "explanation": "Inguinal ligament spans ASIS to pubic tubercle."
+    },
+    {
+      "question": "True pelvis is below which plane?",
+      "options": [
+        "Pelvic outlet",
+        "Ischial spines only",
+        "Pelvic brim / pelvic inlet",
+        "Sacral promontory to coccyx"
+      ],
+      "answer": 2,
+      "explanation": "Pelvic inlet separates false pelvis above from true pelvis below."
+    },
+    {
+      "question": "Ischial spines are landmarks for which pelvic diameter and nerve block?",
+      "options": [
+        "Anteroposterior inlet; femoral block",
+        "Intertuberous outlet; obturator block",
+        "Diagonal conjugate; sciatic block",
+        "Interspinous diameter; pudendal nerve block"
+      ],
+      "answer": 3,
+      "explanation": "Pudendal nerve hooks around ischial spine, target for block."
+    },
+    {
+      "question": "Greater sciatic foramen is divided by piriformis into what passages?",
+      "options": [
+        "Suprapiriform and infrapiriform foramina",
+        "Greater and lesser sciatic canals",
+        "Obturator and pudendal canals",
+        "Inguinal and femoral canals"
+      ],
+      "answer": 0,
+      "explanation": "Structures exit above or below piriformis."
+    },
+    {
+      "question": "Which muscle forms most of pelvic floor and supports viscera?",
+      "options": [
+        "Obturator internus",
+        "Levator ani",
+        "Piriformis",
+        "Coccygeus alone"
+      ],
+      "answer": 1,
+      "explanation": "Levator ani is main pelvic diaphragm muscle."
+    },
+    {
+      "question": "Puborectalis sling maintains which angle important for continence?",
+      "options": [
+        "Urethrovesical angle only",
+        "Sacral promontory angle",
+        "Anorectal angle",
+        "Pubic arch angle"
+      ],
+      "answer": 2,
+      "explanation": "Puborectalis pulls anorectal junction forward maintaining continence angle."
+    },
+    {
+      "question": "Perineal body injury during childbirth affects support of what?",
+      "options": [
+        "Inguinal canal only",
+        "Bladder trigone",
+        "Sacral plexus",
+        "Pelvic floor and perineal muscles converging there"
+      ],
+      "answer": 3,
+      "explanation": "Central tendon anchors perineal muscles and pelvic floor."
+    },
+    {
+      "question": "Internal pudendal vessels and pudendal nerve run in which canal?",
+      "options": [
+        "Pudendal (Alcock) canal",
+        "Obturator canal",
+        "Inguinal canal",
+        "Femoral canal"
+      ],
+      "answer": 0,
+      "explanation": "They run in fascia of obturator internus on lateral ischioanal fossa wall."
+    },
+    {
+      "question": "Pudendal nerve root values and main perineal function are what?",
+      "options": [
+        "L2-L4; thigh adduction",
+        "S2-S4; somatic sensation and sphincter motor supply to perineum",
+        "S1-S3; hip extension only",
+        "L4-S1; foot dorsiflexion"
+      ],
+      "answer": 1,
+      "explanation": "Pudendal nerve supplies perineum and external anal/urethral sphincters."
+    },
+    {
+      "question": "Bladder trigone is derived embryologically mainly from what and is sensitive to stretch?",
+      "options": [
+        "Urachus; apex",
+        "Cloacal membrane; neck only",
+        "Absorbed mesonephric ducts; smooth trigone between ureteric and urethral openings",
+        "Metanephric blastema; dome"
+      ],
+      "answer": 2,
+      "explanation": "Trigone forms from mesonephric duct incorporation."
+    },
+    {
+      "question": "Membranous urethra in males passes through what and is vulnerable in pelvic fracture?",
+      "options": [
+        "Prostate gland",
+        "Corpus spongiosum",
+        "Bulb of penis only",
+        "Pelvic floor / deep perineal pouch"
+      ],
+      "answer": 3,
+      "explanation": "Short membranous part traverses pelvic floor, surrounded by external sphincter."
+    },
+    {
+      "question": "Benign prostatic hyperplasia arises in which zone and obstructs what?",
+      "options": [
+        "Transition zone around urethra",
+        "Peripheral zone posteriorly",
+        "Central zone around ejaculatory ducts",
+        "Anterior fibromuscular stroma"
+      ],
+      "answer": 0,
+      "explanation": "Transition zone enlargement compresses prostatic urethra."
+    },
+    {
+      "question": "Prostate carcinoma most often palpable per rectum arises where?",
+      "options": [
+        "Transition zone anteriorly",
+        "Peripheral zone posteriorly",
+        "Central zone superiorly",
+        "Periurethral glands only"
+      ],
+      "answer": 1,
+      "explanation": "Peripheral zone lies posterior against rectum."
+    },
+    {
+      "question": "Ejaculatory ducts open into which part of urethra?",
+      "options": [
+        "Membranous urethra",
+        "Spongy urethra",
+        "Prostatic urethra at seminal colliculus",
+        "Bladder neck"
+      ],
+      "answer": 2,
+      "explanation": "They open on verumontanum in prostatic urethra."
+    },
+    {
+      "question": "Broad ligament of uterus is a fold of what containing which structures?",
+      "options": [
+        "Fascia containing bladder and rectum",
+        "Muscle containing levator ani",
+        "Peritoneum containing ureter only at base",
+        "Peritoneum containing uterine tube, ovarian ligament, round ligament, vessels"
+      ],
+      "answer": 3,
+      "explanation": "Broad ligament is double peritoneal fold from uterus to lateral pelvic wall."
+    },
+    {
+      "question": "Uterine artery crosses over ureter at what distance from cervix roughly?",
+      "options": [
+        "About 1-2 cm lateral to cervix, water under bridge",
+        "At pelvic brim far from cervix",
+        "Posterior to bladder trigone",
+        "Within broad ligament above tube"
+      ],
+      "answer": 0,
+      "explanation": "Crossing near cervix is surgical danger point in hysterectomy."
+    },
+    {
+      "question": "Ovarian vessels reach ovary via which ligament?",
+      "options": [
+        "Ovarian ligament",
+        "Suspensory ligament of ovary",
+        "Round ligament",
+        "Broad ligament mesovarium only"
+      ],
+      "answer": 1,
+      "explanation": "Suspensory (infundibulopelvic) ligament carries ovarian artery, vein, nerves, lymphatics."
+    },
+    {
+      "question": "Fertilization usually occurs in which tubal segment?",
+      "options": [
+        "Isthmus",
+        "Intramural part",
+        "Ampulla",
+        "Infundibulum fimbriae only"
+      ],
+      "answer": 2,
+      "explanation": "Ampulla is wide lateral segment where fertilization occurs."
+    },
+    {
+      "question": "Posterior vaginal fornix culdocentesis samples fluid from where?",
+      "options": [
+        "Vesicouterine pouch",
+        "Ischioanal fossa",
+        "Retropubic space",
+        "Rectouterine pouch"
+      ],
+      "answer": 3,
+      "explanation": "Posterior fornix abuts pouch of Douglas, dependent peritoneal recess."
+    },
+    {
+      "question": "Rectouterine pouch is the most dependent peritoneal point in which position in females?",
+      "options": [
+        "Upright / supine pelvis, between rectum and uterus",
+        "Anterior to bladder",
+        "Above liver",
+        "In inguinal canal"
+      ],
+      "answer": 0,
+      "explanation": "Fluid collects in pouch of Douglas."
+    },
+    {
+      "question": "Anal columns and valves are above which landmark?",
+      "options": [
+        "White line of Hilton",
+        "Pectinate line",
+        "Anorectal ring",
+        "Perineal body"
+      ],
+      "answer": 1,
+      "explanation": "Columns of Morgagni end at pectinate line."
+    },
+    {
+      "question": "Internal hemorrhoids are painless because above pectinate line innervation is what?",
+      "options": [
+        "Somatic pudendal",
+        "Femoral nerve",
+        "Visceral autonomic",
+        "Obturator nerve"
+      ],
+      "answer": 2,
+      "explanation": "Visceral innervation gives stretch but not sharp pain."
+    },
+    {
+      "question": "Lymph from anal canal below pectinate line drains first to which nodes?",
+      "options": [
+        "Internal iliac nodes",
+        "Para-aortic nodes",
+        "External iliac nodes only",
+        "Superficial inguinal nodes"
+      ],
+      "answer": 3,
+      "explanation": "Below pectinate line follows perineal skin to superficial inguinal nodes."
+    },
+    {
+      "question": "Superior gluteal artery exits pelvis through which foramen relative to piriformis?",
+      "options": [
+        "Greater sciatic foramen above piriformis",
+        "Below piriformis",
+        "Lesser sciatic foramen",
+        "Obturator canal"
+      ],
+      "answer": 0,
+      "explanation": "Superior gluteal vessels/nerve pass suprapiriform."
+    },
+    {
+      "question": "Sciatic nerve typically exits pelvis in which relation to piriformis?",
+      "options": [
+        "Above piriformis",
+        "Below piriformis through greater sciatic foramen",
+        "Through obturator canal",
+        "Through lesser sciatic foramen"
+      ],
+      "answer": 1,
+      "explanation": "Sciatic nerve is infrapiriform."
+    },
+    {
+      "question": "Internal iliac anterior division gives which visceral branch to bladder?",
+      "options": [
+        "Superior gluteal artery",
+        "Iliolumbar artery",
+        "Superior vesical artery",
+        "Lateral sacral artery"
+      ],
+      "answer": 2,
+      "explanation": "Superior vesical arises often from umbilical artery remnant of anterior division."
+    },
+    {
+      "question": "Ureter in female pelvis passes under which artery near cervix?",
+      "options": [
+        "Ovarian artery",
+        "Internal pudendal artery",
+        "Superior vesical artery",
+        "Uterine artery"
+      ],
+      "answer": 3,
+      "explanation": "Water (ureter) under bridge (uterine artery)."
+    },
+    {
+      "question": "Which pelvic structure lies immediately anterior to sacrum in males?",
+      "options": [
+        "Rectum",
+        "Bladder",
+        "Prostate",
+        "Seminal vesicles only"
+      ],
+      "answer": 0,
+      "explanation": "Rectum follows sacral curve posteriorly in pelvis."
+    },
+    {
+      "question": "Levator ani nerve supply is mainly from which segments via direct branches and pudendal contribution?",
+      "options": [
+        "L2-L4 femoral",
+        "S3-S4 (S2-S4 contributions)",
+        "T12-L1",
+        "S1 only sciatic"
+      ],
+      "answer": 1,
+      "explanation": "Levator ani supplied by sacral plexus branches S3-S4 and pudendal inferior rectal branch."
+    },
+    {
+      "question": "Which vessel is the main arterial supply to the hindgut derivatives in the pelvis?",
+      "options": [
+        "Internal pudendal artery",
+        "Median sacral artery alone",
+        "Inferior mesenteric artery via superior rectal artery",
+        "External iliac artery"
+      ],
+      "answer": 2,
+      "explanation": "IMA continues as superior rectal artery supplying upper rectum."
+    },
+    {
+      "question": "The vas deferens crosses over which vessel in the pelvis before reaching the bladder base?",
+      "options": [
+        "Uterine artery",
+        "External iliac vein",
+        "Obturator nerve",
+        "Ureter"
+      ],
+      "answer": 3,
+      "explanation": "Vas deferens crosses superior to ureter near bladder, water under bridge in males."
+    }
+  ]
+}

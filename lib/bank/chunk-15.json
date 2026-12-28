@@ -1,0 +1,1508 @@
+{
+  "subject": "Pathology",
+  "topic": "Inflammation, healing and neoplasia",
+  "flashcards": [
+    {
+      "front": "What are the five cardinal signs of acute inflammation?",
+      "back": "Rubor (redness), calor (heat), tumor (swelling), dolor (pain), and functio laesa (loss of function)."
+    },
+    {
+      "front": "What causes rubor and calor in acute inflammation?",
+      "back": "Vasodilation and increased blood flow to the injured tissue, mainly mediated by histamine, prostaglandins, and nitric oxide."
+    },
+    {
+      "front": "What causes swelling (tumor) in acute inflammation?",
+      "back": "Increased vascular permeability allows protein-rich exudate to leak into the interstitium, producing edema."
+    },
+    {
+      "front": "Which mediators mainly produce pain in inflammation?",
+      "back": "Bradykinin and prostaglandin E2 sensitize and stimulate nociceptors; swelling also contributes by pressure."
+    },
+    {
+      "front": "What is functio laesa?",
+      "back": "Loss of function of the inflamed part, from pain, swelling, and tissue damage; it limits use and aids protection."
+    },
+    {
+      "front": "What is the immediate transient vascular permeability response?",
+      "back": "Histamine, bradykinin, and leukotrienes cause endothelial contraction in postcapillary venules within minutes, lasting about 15-30 minutes."
+    },
+    {
+      "front": "What is the delayed prolonged permeability response?",
+      "back": "Permeability rising hours after injury and lasting hours to days, from endothelial injury or cytokine-mediated endothelial retraction in venules and capillaries."
+    },
+    {
+      "front": "Which molecules mediate leukocyte rolling?",
+      "back": "Selectins: P-selectin and E-selectin on endothelium bind sialyl-Lewis X on leukocytes, producing loose rolling adhesion."
+    },
+    {
+      "front": "Which molecules mediate firm leukocyte adhesion?",
+      "back": "Beta2 integrins (LFA-1, Mac-1) on leukocytes bind ICAM-1, and VLA-4 binds VCAM-1 on activated endothelium."
+    },
+    {
+      "front": "What mediates leukocyte transmigration (diapedesis)?",
+      "back": "PECAM-1 (CD31) at endothelial junctions, with leukocytes squeezing between endothelial cells toward a chemotactic gradient."
+    },
+    {
+      "front": "Name four major chemotactic agents for neutrophils.",
+      "back": "C5a, leukotriene B4, IL-8 (CXCL8), and bacterial products such as N-formyl peptides."
+    },
+    {
+      "front": "What are the main opsonins in phagocytosis?",
+      "back": "IgG (Fc portion), complement C3b, and collectins such as mannose-binding lectin; they coat microbes for phagocyte receptors."
+    },
+    {
+      "front": "How do phagocytes kill ingested microbes in the phagolysosome?",
+      "back": "Reactive oxygen species from NADPH oxidase, myeloperoxidase-halide system, nitric oxide, and lysosomal enzymes such as lysozyme and defensins."
+    },
+    {
+      "front": "What defect causes chronic granulomatous disease and what infections result?",
+      "back": "Defective NADPH oxidase prevents the respiratory burst; recurrent infections with catalase-positive organisms (Staphylococcus, Aspergillus, Serratia) and granuloma formation occur."
+    },
+    {
+      "front": "What is the clinical effect of myeloperoxidase deficiency?",
+      "back": "Usually mild or asymptomatic; impaired hypochlorous acid production may predispose to Candida infection, especially with diabetes."
+    },
+    {
+      "front": "What are the sources and main effects of histamine in inflammation?",
+      "back": "Mast cells, basophils, and platelets; arteriolar vasodilation, increased venular permeability, and endothelial activation via H1 receptors."
+    },
+    {
+      "front": "Where does serotonin act as an inflammatory mediator?",
+      "back": "Released from platelets; it causes vasodilation and increased vascular permeability, similar to histamine, especially in rodents and in carcinoid syndrome."
+    },
+    {
+      "front": "What products come from the cyclooxygenase pathway of arachidonic acid?",
+      "back": "Prostaglandins (PGE2 fever/pain, PGI2 vasodilation and platelet inhibition), thromboxane A2 (vasoconstriction, platelet aggregation)."
+    },
+    {
+      "front": "What products come from the lipoxygenase pathway?",
+      "back": "Leukotriene B4 (neutrophil chemotaxis) and cysteinyl leukotrienes LTC4, LTD4, LTE4 (bronchoconstriction, vasoconstriction, increased permeability)."
+    },
+    {
+      "front": "What is platelet-activating factor (PAF)?",
+      "back": "A phospholipid mediator causing platelet aggregation, vasodilation, increased permeability, leukocyte adhesion, chemotaxis, and bronchoconstriction."
+    },
+    {
+      "front": "What systemic effects do TNF and IL-1 produce?",
+      "back": "Fever, acute-phase protein synthesis, leukocyte activation and recruitment, hypotension and shock at high levels; TNF also causes cachexia."
+    },
+    {
+      "front": "What is the key role of IL-6 in inflammation?",
+      "back": "It drives hepatic acute-phase proteins (CRP, fibrinogen, hepcidin), fever, and B-cell differentiation; it is a major mediator of systemic inflammation."
+    },
+    {
+      "front": "How do CXC and CC chemokines differ?",
+      "back": "CXC chemokines (e.g. IL-8) mainly attract neutrophils; CC chemokines (e.g. MCP-1/CCL2, eotaxin) attract monocytes, eosinophils, and lymphocytes."
+    },
+    {
+      "front": "What are the inflammatory functions of complement fragments?",
+      "back": "C3a and C5a are anaphylatoxins increasing permeability and mast-cell degranulation; C5a is a potent chemotaxin; C3b opsonizes; C5b-9 (MAC) lyses cells."
+    },
+    {
+      "front": "What does bradykinin do and how is it degraded?",
+      "back": "It increases vascular permeability, dilates vessels, contracts smooth muscle, and causes pain; ACE (kininase II) degrades it, so ACE inhibitors can cause cough and angioedema."
+    },
+    {
+      "front": "What are the roles of nitric oxide in inflammation?",
+      "back": "Endothelial NO causes vasodilation and inhibits platelet aggregation and leukocyte adhesion; macrophage iNOS-derived NO is microbicidal and cytotoxic."
+    },
+    {
+      "front": "How do reactive oxygen species help and harm in inflammation?",
+      "back": "They kill microbes in phagolysosomes but, released extracellularly, damage endothelium, matrix, and parenchymal cells, amplifying injury."
+    },
+    {
+      "front": "Which lysosomal enzymes from neutrophils damage tissue?",
+      "back": "Elastase, collagenase, cathepsin G, and acid hydrolases; normally restrained by antiproteases such as alpha-1 antitrypsin."
+    },
+    {
+      "front": "What are the four possible outcomes of acute inflammation?",
+      "back": "Complete resolution, healing by fibrosis (scarring), abscess formation, or progression to chronic inflammation."
+    },
+    {
+      "front": "What is an abscess?",
+      "back": "A localized collection of pus (neutrophils, necrotic debris, microbes) within tissue, caused by pyogenic bacteria, often walled off by granulation tissue."
+    },
+    {
+      "front": "How do sinus, fistula, and ulcer differ?",
+      "back": "A sinus is a blind tract to a surface; a fistula connects two epithelial surfaces; an ulcer is loss of surface epithelium with excavation of underlying tissue."
+    },
+    {
+      "front": "Which cells dominate chronic inflammation and why does it persist?",
+      "back": "Macrophages, lymphocytes, and plasma cells; it persists with ongoing injury, persistent infection, autoimmune disease, or prolonged exposure to toxic agents."
+    },
+    {
+      "front": "What is classical (M1) macrophage activation?",
+      "back": "IFN-gamma and microbial products activate macrophages to produce ROS, NO, and cytokines for microbicidal activity and inflammation."
+    },
+    {
+      "front": "What is alternative (M2) macrophage activation?",
+      "back": "IL-4 and IL-13 induce macrophages that promote tissue repair, angiogenesis, and fibrosis via growth factors such as TGF-beta and PDGF."
+    },
+    {
+      "front": "What is a granuloma?",
+      "back": "An organized aggregate of activated epithelioid macrophages, often with multinucleated giant cells and a rim of lymphocytes, formed against persistent poorly degradable agents."
+    },
+    {
+      "front": "What type of granuloma and necrosis occur in tuberculosis?",
+      "back": "Caseating granulomas with central cheese-like caseous necrosis, epithelioid macrophages, Langhans giant cells, and lymphocytes."
+    },
+    {
+      "front": "What granulomas are seen in sarcoidosis?",
+      "back": "Well-formed noncaseating granulomas, often with asteroid and Schaumann bodies, affecting lungs and hilar lymph nodes."
+    },
+    {
+      "front": "How do Langhans and foreign-body giant cells differ?",
+      "back": "Langhans cells have nuclei arranged in a horseshoe at the periphery (immune granulomas); foreign-body giant cells have nuclei scattered randomly throughout the cytoplasm."
+    },
+    {
+      "front": "How is fever produced in inflammation?",
+      "back": "Pyrogens (IL-1, TNF, LPS) raise prostaglandin E2 in the hypothalamus, resetting the temperature set point upward."
+    },
+    {
+      "front": "Name positive and negative acute-phase proteins.",
+      "back": "Positive: CRP, fibrinogen, serum amyloid A, hepcidin, ferritin. Negative: albumin and transferrin, whose synthesis falls during inflammation."
+    },
+    {
+      "front": "What white-cell patterns suggest bacterial versus viral infection?",
+      "back": "Bacterial infection usually causes neutrophilic leukocytosis with left shift; viral infection often causes lymphocytosis or leukopenia; parasites and allergy cause eosinophilia."
+    },
+    {
+      "front": "What are labile tissues? Give examples.",
+      "back": "Continuously dividing tissues with stem cells, e.g. surface epithelia of skin, gut, and hematopoietic marrow; they regenerate readily."
+    },
+    {
+      "front": "What are stable tissues? Give examples.",
+      "back": "Quiescent tissues that can re-enter the cell cycle after injury, e.g. hepatocytes, renal tubular epithelium, fibroblasts, and endothelium."
+    },
+    {
+      "front": "What are permanent tissues? Give examples.",
+      "back": "Terminally differentiated non-dividing tissues, e.g. neurons and cardiac myocytes; injury heals by scar rather than regeneration."
+    },
+    {
+      "front": "Where are type I, II, III, and IV collagen mainly found?",
+      "back": "I: bone, skin, tendon. II: cartilage, vitreous. III: blood vessels, uterus, early wound/granulation tissue. IV: basement membranes."
+    },
+    {
+      "front": "What is the role of elastin and fibrillin?",
+      "back": "Elastin provides recoil in arteries, lung, and skin; fibrillin scaffolds elastin, and fibrillin-1 mutation causes Marfan syndrome."
+    },
+    {
+      "front": "What does epidermal growth factor (EGF) do in healing?",
+      "back": "Stimulates keratinocyte and fibroblast proliferation and migration, promoting re-epithelialization of wounds."
+    },
+    {
+      "front": "What does platelet-derived growth factor (PDGF) do?",
+      "back": "Released from platelet alpha granules; chemotactic and mitogenic for fibroblasts, smooth muscle cells, and monocytes in wound repair."
+    },
+    {
+      "front": "What does vascular endothelial growth factor (VEGF) do?",
+      "back": "Stimulates endothelial proliferation and migration for angiogenesis and increases vascular permeability; also drives tumor angiogenesis."
+    },
+    {
+      "front": "What does TGF-beta do in repair?",
+      "back": "Promotes fibroblast collagen synthesis and fibrosis, inhibits epithelial proliferation, and is anti-inflammatory; excess causes scarring and keloids."
+    },
+    {
+      "front": "What does fibroblast growth factor (FGF) do?",
+      "back": "Promotes angiogenesis, fibroblast proliferation, and wound repair; FGF-2 is a potent angiogenic factor in granulation tissue."
+    },
+    {
+      "front": "What are the steps of angiogenesis?",
+      "back": "Vasodilation and increased permeability, basement-membrane degradation by MMPs, endothelial migration and proliferation, tube formation, then pericyte recruitment and maturation."
+    },
+    {
+      "front": "What is granulation tissue composed of?",
+      "back": "Proliferating capillaries, fibroblasts/myofibroblasts, loose extracellular matrix, and inflammatory cells; it appears pink, soft, and granular."
+    },
+    {
+      "front": "What is healing by primary intention?",
+      "back": "Healing of a clean, closely apposed surgical incision with minimal tissue loss, little granulation tissue, and a thin scar."
+    },
+    {
+      "front": "What is healing by secondary intention?",
+      "back": "Healing of a large open wound with extensive granulation tissue, wound contraction by myofibroblasts, and a larger scar."
+    },
+    {
+      "front": "What are the phases and timing of wound healing?",
+      "back": "Inflammatory phase (days 0-3), proliferative phase with granulation and re-epithelialization (days 3 to ~2 weeks), then remodeling for months."
+    },
+    {
+      "front": "What is the maximum tensile strength of a healed wound?",
+      "back": "About 70-80% of normal skin strength, reached by about 3 months; a scar never regains full strength."
+    },
+    {
+      "front": "How does collagen change during scar remodeling?",
+      "back": "Type III collagen of early granulation tissue is replaced by stronger type I collagen, cross-linked and aligned by MMPs balanced by TIMPs."
+    },
+    {
+      "front": "Name major factors that impair wound healing.",
+      "back": "Infection, diabetes, poor perfusion, malnutrition, vitamin C or zinc deficiency, corticosteroids, foreign body, tension, and smoking."
+    },
+    {
+      "front": "Why does vitamin C deficiency impair healing?",
+      "back": "Vitamin C is a cofactor for prolyl and lysyl hydroxylases needed for collagen triple-helix stability; scurvy causes poor wound healing and bleeding."
+    },
+    {
+      "front": "How do keloids differ from hypertrophic scars?",
+      "back": "Keloids grow beyond the original wound margins, rarely regress, and recur after excision; hypertrophic scars stay within wound boundaries and often regress."
+    },
+    {
+      "front": "What is wound dehiscence and its risk factors?",
+      "back": "Rupture of a healing wound, often abdominal; risks include infection, obesity, coughing/vomiting raising intra-abdominal pressure, and poor nutrition."
+    },
+    {
+      "front": "What is a wound contracture?",
+      "back": "Excessive myofibroblast-mediated contraction causing deformity and restricted movement, classically after burns across joints."
+    },
+    {
+      "front": "What are the stages of fracture healing?",
+      "back": "Hematoma and inflammation, soft (cartilaginous) callus, hard callus of woven bone, then remodeling to lamellar bone along stress lines."
+    },
+    {
+      "front": "How does the liver regenerate after partial hepatectomy?",
+      "back": "TNF and IL-6 prime hepatocytes, HGF and EGF drive proliferation of remaining hepatocytes, and TGF-beta terminates growth once mass is restored."
+    },
+    {
+      "front": "How do benign and malignant tumors generally differ?",
+      "back": "Benign: slow, encapsulated, well differentiated, no invasion or metastasis. Malignant: faster, invasive, anaplastic, capable of metastasis."
+    },
+    {
+      "front": "What do carcinoma and sarcoma mean?",
+      "back": "Carcinoma is a malignant tumor of epithelial origin; sarcoma is a malignant tumor of mesenchymal (connective tissue) origin."
+    },
+    {
+      "front": "Which malignant tumors end in -oma, breaking the benign rule?",
+      "back": "Lymphoma, melanoma, seminoma, hepatoma (hepatocellular carcinoma), mesothelioma, and multiple myeloma are malignant despite the -oma suffix."
+    },
+    {
+      "front": "What features define anaplasia?",
+      "back": "Loss of differentiation with pleomorphism, hyperchromatic nuclei, high nuclear-to-cytoplasmic ratio, prominent nucleoli, abnormal mitoses, and loss of polarity."
+    },
+    {
+      "front": "What is carcinoma in situ?",
+      "back": "Full-thickness epithelial dysplasia with malignant cytology but an intact basement membrane and no invasion, so it cannot yet metastasize."
+    },
+    {
+      "front": "What is dysplasia?",
+      "back": "Disordered epithelial growth and maturation with cytologic atypia; a premalignant change that may regress or progress to carcinoma in situ and invasion."
+    },
+    {
+      "front": "How does invasion occur at the basement membrane?",
+      "back": "Tumor cells detach (loss of E-cadherin), degrade basement membrane with matrix metalloproteinases, and migrate into stroma."
+    },
+    {
+      "front": "What are the main routes of metastasis?",
+      "back": "Lymphatic spread (carcinomas), hematogenous spread (sarcomas, to lung/liver), and transcoelomic seeding of body cavities (e.g. ovarian cancer to peritoneum)."
+    },
+    {
+      "front": "What is a sentinel lymph node?",
+      "back": "The first lymph node draining a tumor; its biopsy in melanoma and breast cancer predicts spread to the rest of the nodal basin."
+    },
+    {
+      "front": "Name the classic hallmarks of cancer.",
+      "back": "Sustained proliferative signaling, evasion of growth suppressors, resistance to cell death, replicative immortality, angiogenesis, invasion/metastasis, metabolic reprogramming, and immune evasion."
+    },
+    {
+      "front": "How does mutant RAS drive cancer?",
+      "back": "RAS is a GTPase; mutation impairs GTP hydrolysis, locking RAS in its active GTP-bound form and continuously signaling growth via RAF-MEK-ERK."
+    },
+    {
+      "front": "What translocation activates MYC in Burkitt lymphoma?",
+      "back": "t(8;14) places MYC under the immunoglobulin heavy-chain enhancer, causing overexpression and uncontrolled proliferation; starry-sky histology results."
+    },
+    {
+      "front": "What is HER2 amplification and its treatment implication?",
+      "back": "ERBB2/HER2 amplification in breast and gastric cancers drives growth signaling and predicts response to trastuzumab."
+    },
+    {
+      "front": "What is BCR-ABL and why does it matter in CML?",
+      "back": "t(9;22) creates the Philadelphia chromosome encoding a constitutively active tyrosine kinase, targetable by imatinib in chronic myeloid leukemia."
+    },
+    {
+      "front": "How does RB act as a tumor suppressor?",
+      "back": "Hypophosphorylated RB binds E2F and blocks G1-to-S transition; loss of both RB alleles (two-hit) causes retinoblastoma and other cancers."
+    },
+    {
+      "front": "Why is p53 called guardian of the genome?",
+      "back": "DNA damage activates p53 to arrest the cell cycle for repair or trigger apoptosis/senescence; germline mutation causes Li-Fraumeni syndrome."
+    },
+    {
+      "front": "What does APC mutation cause?",
+      "back": "Loss of APC lets beta-catenin accumulate and activate Wnt transcription, initiating colorectal adenomas in familial adenomatous polyposis."
+    },
+    {
+      "front": "What do BRCA1 and BRCA2 do?",
+      "back": "They mediate homologous-recombination repair of DNA double-strand breaks; germline loss greatly raises breast and ovarian cancer risk."
+    },
+    {
+      "front": "What is the function of NF1 (neurofibromin)?",
+      "back": "It is a RAS GTPase-activating protein that switches RAS off; loss causes neurofibromatosis type 1 with neurofibromas and optic gliomas."
+    },
+    {
+      "front": "How does VHL loss cause clear cell renal carcinoma?",
+      "back": "VHL normally degrades HIF; loss stabilizes HIF, increasing VEGF and angiogenesis, causing clear cell RCC and hemangioblastomas."
+    },
+    {
+      "front": "What tumors are associated with WT1 mutation?",
+      "back": "Wilms tumor (nephroblastoma) of childhood kidney, a triphasic tumor of blastema, stroma, and epithelium."
+    },
+    {
+      "front": "What defect causes Lynch syndrome?",
+      "back": "Germline mismatch-repair gene mutation (MLH1, MSH2, etc.) causing microsatellite instability and colorectal and endometrial cancers."
+    },
+    {
+      "front": "What defect causes xeroderma pigmentosum?",
+      "back": "Defective nucleotide excision repair of UV-induced pyrimidine dimers, causing extreme sun sensitivity and early skin cancers."
+    },
+    {
+      "front": "Match carcinogens: PAHs, aromatic amines, aflatoxin, vinyl chloride, asbestos.",
+      "back": "PAHs: lung/skin cancer. Aromatic amines: bladder cancer. Aflatoxin B1: hepatocellular carcinoma. Vinyl chloride: hepatic angiosarcoma. Asbestos: mesothelioma and lung cancer."
+    },
+    {
+      "front": "How does HPV cause cervical cancer?",
+      "back": "High-risk HPV E6 degrades p53 and E7 inactivates RB, disabling cell-cycle checkpoints and apoptosis in cervical epithelium."
+    },
+    {
+      "front": "Which cancers are linked to Epstein-Barr virus?",
+      "back": "Burkitt lymphoma, nasopharyngeal carcinoma, some Hodgkin lymphoma, and post-transplant lymphoproliferative disease."
+    },
+    {
+      "front": "Which infections cause HCC, adult T-cell leukemia, and gastric MALT lymphoma?",
+      "back": "HBV/HCV cause hepatocellular carcinoma; HTLV-1 causes adult T-cell leukemia/lymphoma; Helicobacter pylori causes gastric adenocarcinoma and MALT lymphoma."
+    },
+    {
+      "front": "How do tumor grade and stage differ?",
+      "back": "Grade describes histologic differentiation and mitotic activity; stage describes anatomic extent (size, nodes, metastasis) and is the strongest prognostic factor."
+    },
+    {
+      "front": "What does TNM staging stand for?",
+      "back": "T = primary tumor size/extent, N = regional lymph node involvement, M = distant metastasis."
+    },
+    {
+      "front": "What causes hypercalcemia as a paraneoplastic syndrome?",
+      "back": "PTH-related protein (PTHrP) secreted by squamous cell carcinoma (e.g. lung) mimics PTH, causing bone resorption and hypercalcemia without bone metastases."
+    },
+    {
+      "front": "Which paraneoplastic syndromes occur with small cell lung cancer?",
+      "back": "SIADH from ectopic ADH (hyponatremia) and Cushing syndrome from ectopic ACTH; also Lambert-Eaton syndrome."
+    },
+    {
+      "front": "Name classic tumor markers and their tumors.",
+      "back": "AFP: hepatocellular carcinoma/yolk sac tumor. CEA: colorectal. PSA: prostate. CA-125: ovarian. CA 19-9: pancreatic. hCG: choriocarcinoma. Calcitonin: medullary thyroid carcinoma."
+    },
+    {
+      "front": "What causes cancer cachexia?",
+      "back": "Tumor and host cytokines (TNF, IL-6, proteolysis-inducing factor) cause muscle proteolysis, lipolysis, anorexia, and weight loss despite intake."
+    },
+    {
+      "front": "What are the steps of the metastatic cascade?",
+      "back": "Local invasion and EMT, intravasation into vessels, survival in circulation, arrest and extravasation at a distant site, then colonization and angiogenesis."
+    },
+    {
+      "front": "How do tumors evade immune surveillance?",
+      "back": "Downregulating MHC class I antigen presentation, expressing PD-L1 to inhibit T cells, secreting TGF-beta/IL-10, and recruiting regulatory T cells and myeloid suppressor cells."
+    }
+  ],
+  "mcqs": [
+    {
+      "question": "A bee sting causes rapid redness, warmth, and swelling of the skin. Which mediator chiefly causes the vasodilation and increased permeability?",
+      "options": [
+        "Histamine",
+        "Bradykinin",
+        "Leukotriene B4",
+        "Interleukin-6"
+      ],
+      "answer": 0,
+      "explanation": "Histamine from mast cells dilates arterioles and increases venular permeability in immediate hypersensitivity and acute inflammation."
+    },
+    {
+      "question": "Leukocytes loosely tumble along activated endothelium before firm adhesion. This rolling is mediated mainly by:",
+      "options": [
+        "Beta2 integrins binding ICAM-1",
+        "Selectins binding sialyl-Lewis X",
+        "PECAM-1 at endothelial junctions",
+        "Complement C3b opsonization"
+      ],
+      "answer": 1,
+      "explanation": "Selectin-carbohydrate interactions are low affinity, producing rolling; integrins then mediate firm arrest."
+    },
+    {
+      "question": "An infant has delayed umbilical cord separation, recurrent bacterial infections without pus, and marked leukocytosis. The likely defect is in:",
+      "options": [
+        "NADPH oxidase",
+        "Myeloperoxidase",
+        "CD18 beta2 integrins",
+        "Terminal complement components"
+      ],
+      "answer": 2,
+      "explanation": "Leukocyte adhesion deficiency type 1 from CD18 mutation prevents firm adhesion and extravasation, so pus does not form."
+    },
+    {
+      "question": "A boy has recurrent Staphylococcus and Aspergillus abscesses with granulomas. Nitroblue tetrazolium test is negative. The defect is in:",
+      "options": [
+        "Lysosomal trafficking (LYST)",
+        "Beta2 integrins",
+        "C5-C9 complement",
+        "NADPH oxidase"
+      ],
+      "answer": 3,
+      "explanation": "Chronic granulomatous disease impairs the respiratory burst, predisposing to catalase-positive organisms."
+    },
+    {
+      "question": "Which complement fragment is both an anaphylatoxin and the most potent chemotaxin for neutrophils?",
+      "options": [
+        "C5a",
+        "C3b",
+        "C3a",
+        "C5b-9 membrane attack complex"
+      ],
+      "answer": 0,
+      "explanation": "C5a recruits and activates neutrophils and triggers mast-cell degranulation; C3b mainly opsonizes."
+    },
+    {
+      "question": "Which arachidonic acid metabolite is chiefly responsible for neutrophil chemotaxis and adhesion?",
+      "options": [
+        "Prostaglandin E2",
+        "Leukotriene B4",
+        "Thromboxane A2",
+        "Prostacyclin (PGI2)"
+      ],
+      "answer": 1,
+      "explanation": "LTB4 from the lipoxygenase pathway is a powerful neutrophil chemoattractant."
+    },
+    {
+      "question": "In asthma, cysteinyl leukotrienes LTC4, LTD4, and LTE4 mainly cause:",
+      "options": [
+        "Neutrophil chemotaxis only",
+        "Platelet aggregation",
+        "Bronchoconstriction and increased vascular permeability",
+        "Fever via the hypothalamus"
+      ],
+      "answer": 2,
+      "explanation": "Cysteinyl leukotrienes (slow-reacting substance of anaphylaxis) constrict bronchi and increase permeability."
+    },
+    {
+      "question": "Aspirin reduces pain and fever in inflammation mainly by inhibiting:",
+      "options": [
+        "Lipoxygenase, reducing leukotrienes",
+        "Phospholipase A2 directly",
+        "Histamine H1 receptors",
+        "Cyclooxygenase, reducing prostaglandin synthesis"
+      ],
+      "answer": 3,
+      "explanation": "COX inhibition lowers PGE2 (pain/fever) and thromboxane A2, explaining anti-inflammatory and antiplatelet effects."
+    },
+    {
+      "question": "Corticosteroids broadly suppress inflammation in part by inhibiting:",
+      "options": [
+        "Phospholipase A2, reducing arachidonic acid release",
+        "Cyclooxygenase only",
+        "Complement C5 cleavage",
+        "Selectin expression only"
+      ],
+      "answer": 0,
+      "explanation": "Steroids induce annexin/lipocortin that blocks phospholipase A2, cutting both prostaglandin and leukotriene production."
+    },
+    {
+      "question": "In septic shock, which cytokine is most responsible for hypotension, fever, and cachexia?",
+      "options": [
+        "Interleukin-4",
+        "Tumor necrosis factor (TNF)",
+        "Interleukin-10",
+        "Transforming growth factor-beta"
+      ],
+      "answer": 1,
+      "explanation": "High TNF levels cause vasodilation, endothelial activation, fever, and muscle wasting."
+    },
+    {
+      "question": "Which cytokine is the classic endogenous pyrogen that also activates endothelium and leukocytes?",
+      "options": [
+        "Interleukin-5",
+        "Interferon-gamma",
+        "Interleukin-1",
+        "Eotaxin"
+      ],
+      "answer": 2,
+      "explanation": "IL-1 (with TNF) raises the hypothalamic set point via PGE2 and promotes leukocyte recruitment."
+    },
+    {
+      "question": "A patient on an ACE inhibitor develops dry cough and angioedema. This is due to accumulation of:",
+      "options": [
+        "Histamine",
+        "Serotonin",
+        "Leukotriene B4",
+        "Bradykinin"
+      ],
+      "answer": 3,
+      "explanation": "ACE degrades bradykinin; inhibiting ACE raises bradykinin, causing cough and angioedema."
+    },
+    {
+      "question": "Recurrent Neisseria meningitis in a young adult most suggests deficiency of:",
+      "options": [
+        "Terminal complement components C5-C9",
+        "C3b opsonin",
+        "NADPH oxidase",
+        "Beta2 integrins"
+      ],
+      "answer": 0,
+      "explanation": "The membrane attack complex is essential for killing Neisseria; its deficiency causes recurrent neisserial infection."
+    },
+    {
+      "question": "Which molecule coats bacteria to promote phagocytosis via complement receptors?",
+      "options": [
+        "C5a",
+        "C3b",
+        "C3a",
+        "C1q inhibitor"
+      ],
+      "answer": 1,
+      "explanation": "C3b (and IgG Fc) are the main opsonins recognized by phagocytes."
+    },
+    {
+      "question": "In acute inflammation, which cell predominates in the first 6-24 hours, and which follows at 24-48 hours?",
+      "options": [
+        "Monocytes, then neutrophils",
+        "Lymphocytes, then eosinophils",
+        "Neutrophils, then monocytes/macrophages",
+        "Eosinophils, then plasma cells"
+      ],
+      "answer": 2,
+      "explanation": "Neutrophils arrive first and are short-lived; monocytes follow and become macrophages."
+    },
+    {
+      "question": "Marked eosinophilia with tissue inflammation is most characteristic of:",
+      "options": [
+        "Acute bacterial abscess",
+        "Viral infection",
+        "Caseating tuberculosis",
+        "Helminth parasitic infection and allergic disease"
+      ],
+      "answer": 3,
+      "explanation": "Eosinophils, recruited by IL-5 and eotaxin, attack parasites and mediate allergic inflammation."
+    },
+    {
+      "question": "Mast cell degranulation in anaphylaxis is triggered mainly by cross-linking of:",
+      "options": [
+        "IgE bound to Fc-epsilon receptors",
+        "IgG bound to Fc-gamma receptors",
+        "Complement C3b receptors",
+        "Toll-like receptor 4"
+      ],
+      "answer": 0,
+      "explanation": "Allergen cross-links mast-cell IgE, releasing histamine, tryptase, prostaglandins, and leukotrienes."
+    },
+    {
+      "question": "Formation of epithelioid macrophages in a granuloma is driven chiefly by:",
+      "options": [
+        "Interleukin-4 from Th2 cells",
+        "Interferon-gamma from Th1 cells",
+        "Interleukin-6 from hepatocytes",
+        "TGF-beta from platelets"
+      ],
+      "answer": 1,
+      "explanation": "IFN-gamma classically activates macrophages, which become epithelioid and fuse into giant cells in granulomas."
+    },
+    {
+      "question": "A lung biopsy shows granulomas with central caseous necrosis and acid-fast bacilli. The diagnosis is:",
+      "options": [
+        "Sarcoidosis",
+        "Foreign-body reaction",
+        "Tuberculosis",
+        "Crohn disease"
+      ],
+      "answer": 2,
+      "explanation": "Caseating granulomas with AFB are classic for Mycobacterium tuberculosis infection."
+    },
+    {
+      "question": "Bilateral hilar lymphadenopathy with noncaseating granulomas and elevated ACE suggests:",
+      "options": [
+        "Tuberculosis",
+        "Histoplasmosis",
+        "Silicosis",
+        "Sarcoidosis"
+      ],
+      "answer": 3,
+      "explanation": "Sarcoidosis forms tight noncaseating granulomas, often in lungs and hilar nodes."
+    },
+    {
+      "question": "A granuloma around retained suture material with randomly scattered giant-cell nuclei is a:",
+      "options": [
+        "Foreign-body granuloma",
+        "Caseating granuloma",
+        "Suppurative granuloma",
+        "Fibrinous exudate"
+      ],
+      "answer": 0,
+      "explanation": "Inert foreign material elicits foreign-body giant cells without caseation."
+    },
+    {
+      "question": "Transmural bowel inflammation with skip lesions and noncaseating granulomas suggests:",
+      "options": [
+        "Ulcerative colitis",
+        "Crohn disease",
+        "Acute appendicitis",
+        "Ischemic colitis"
+      ],
+      "answer": 1,
+      "explanation": "Crohn disease is transmural, discontinuous, and may show noncaseating granulomas."
+    },
+    {
+      "question": "Which feature best distinguishes chronic from acute inflammation?",
+      "options": [
+        "Neutrophil predominance",
+        "Vasodilation and edema",
+        "Mononuclear infiltrate with angiogenesis and fibrosis",
+        "Fibrinous exudate"
+      ],
+      "answer": 2,
+      "explanation": "Chronic inflammation shows macrophages/lymphocytes, new vessels, and scarring from simultaneous destruction and repair."
+    },
+    {
+      "question": "An abscess cavity filled with pus results mainly from:",
+      "options": [
+        "Coagulative necrosis",
+        "Caseous necrosis",
+        "Fat necrosis",
+        "Liquefactive necrosis by neutrophil enzymes"
+      ],
+      "answer": 3,
+      "explanation": "Neutrophil lysosomal enzymes liquefy tissue, forming pus in pyogenic infection."
+    },
+    {
+      "question": "A shaggy fibrinous exudate on the pericardium described as bread-and-butter is seen in:",
+      "options": [
+        "Fibrinous pericarditis, e.g. uremia or post-MI",
+        "Serous pericarditis",
+        "Purulent meningitis",
+        "Caseating pericarditis"
+      ],
+      "answer": 0,
+      "explanation": "Fibrin strands between visceral and parietal pericardium give the bread-and-butter appearance."
+    },
+    {
+      "question": "CSF with many neutrophils, high protein, and low glucose most indicates:",
+      "options": [
+        "Viral meningitis",
+        "Acute bacterial meningitis",
+        "Tuberculous meningitis",
+        "Fungal meningitis"
+      ],
+      "answer": 1,
+      "explanation": "Pyogenic meningitis produces a purulent, neutrophil-rich exudate with hypoglycorrhachia."
+    },
+    {
+      "question": "Loss of surface epithelium with excavation of underlying tissue, as in a gastric lesion, is called an:",
+      "options": [
+        "Sinus",
+        "Fistula",
+        "Ulcer",
+        "Abscess"
+      ],
+      "answer": 2,
+      "explanation": "An ulcer is a local defect of an epithelial surface from sloughing of necrotic tissue."
+    },
+    {
+      "question": "Fever during infection is produced when prostaglandin E2 acts on the:",
+      "options": [
+        "Pituitary to release ACTH",
+        "Liver to release CRP",
+        "Bone marrow to release neutrophils",
+        "Hypothalamus to raise the temperature set point"
+      ],
+      "answer": 3,
+      "explanation": "Pyrogens increase hypothalamic PGE2, resetting thermoregulation upward."
+    },
+    {
+      "question": "C-reactive protein rises in inflammation because IL-6 stimulates its synthesis in the:",
+      "options": [
+        "Liver, where it acts as an opsonin",
+        "Bone marrow, where it kills bacteria",
+        "Endothelium, where it causes vasodilation",
+        "Kidney, where it filters immune complexes"
+      ],
+      "answer": 0,
+      "explanation": "CRP is a hepatic acute-phase protein that opsonizes microbes and activates complement."
+    },
+    {
+      "question": "Anemia of chronic disease is largely due to IL-6-induced hepcidin causing:",
+      "options": [
+        "Increased erythropoietin production",
+        "Iron sequestration in macrophages and reduced gut iron absorption",
+        "Hemolysis of red cells",
+        "Vitamin B12 malabsorption"
+      ],
+      "answer": 1,
+      "explanation": "Hepcidin degrades ferroportin, trapping iron and limiting it for erythropoiesis."
+    },
+    {
+      "question": "Which tissue regenerates most readily after injury because it is labile?",
+      "options": [
+        "Cardiac muscle",
+        "Neurons",
+        "Intestinal surface epithelium",
+        "Skeletal muscle fibers"
+      ],
+      "answer": 2,
+      "explanation": "Gut epithelium continuously renews from stem cells, unlike permanent tissues."
+    },
+    {
+      "question": "After myocardial infarction, dead cardiac myocytes are replaced mainly by:",
+      "options": [
+        "Regenerated cardiac myocytes",
+        "Granulation tissue permanently",
+        "Cartilage",
+        "Fibrous scar tissue"
+      ],
+      "answer": 3,
+      "explanation": "Cardiac muscle is a permanent tissue, so healing is by scar, risking aneurysm and failure."
+    },
+    {
+      "question": "Which stable tissue can regenerate mass after partial surgical removal?",
+      "options": [
+        "Liver hepatocytes",
+        "Neurons",
+        "Cardiac myocytes",
+        "Retinal ganglion cells"
+      ],
+      "answer": 0,
+      "explanation": "Hepatocytes re-enter the cell cycle under HGF/EGF after partial hepatectomy."
+    },
+    {
+      "question": "The tensile strength of a mature scar depends mainly on which collagen?",
+      "options": [
+        "Type II collagen",
+        "Type I collagen",
+        "Type IV collagen",
+        "Elastin alone"
+      ],
+      "answer": 1,
+      "explanation": "Type I collagen provides strength in skin, bone, tendon, and mature scar."
+    },
+    {
+      "question": "Arterial rupture and bowel perforation in vascular Ehlers-Danlos syndrome result from defective:",
+      "options": [
+        "Type I collagen",
+        "Type II collagen",
+        "Type III collagen",
+        "Fibrillin-1"
+      ],
+      "answer": 2,
+      "explanation": "COL3A1 mutation weakens vessel and hollow-organ walls rich in type III collagen."
+    },
+    {
+      "question": "Scurvy impairs wound healing because vitamin C is required for:",
+      "options": [
+        "Cross-linking by lysyl oxidase",
+        "Elastin synthesis",
+        "Prostaglandin synthesis",
+        "Hydroxylation of proline and lysine in collagen"
+      ],
+      "answer": 3,
+      "explanation": "Without hydroxylation, collagen triple helix is unstable and wounds heal poorly."
+    },
+    {
+      "question": "Copper deficiency impairs healing because copper is a cofactor for:",
+      "options": [
+        "Lysyl oxidase, which cross-links collagen and elastin",
+        "Prolyl hydroxylase",
+        "Matrix metalloproteinases",
+        "NADPH oxidase"
+      ],
+      "answer": 0,
+      "explanation": "Lysyl oxidase cross-linking gives collagen its tensile strength."
+    },
+    {
+      "question": "New blood vessel formation in granulation tissue and tumors is driven chiefly by:",
+      "options": [
+        "Platelet-derived growth factor",
+        "Vascular endothelial growth factor (VEGF)",
+        "Epidermal growth factor",
+        "TGF-beta alone"
+      ],
+      "answer": 1,
+      "explanation": "VEGF stimulates endothelial proliferation, migration, and permeability in angiogenesis."
+    },
+    {
+      "question": "Excess TGF-beta activity in a wound most directly promotes:",
+      "options": [
+        "Re-epithelialization only",
+        "Neutrophil chemotaxis",
+        "Fibrosis and scar formation",
+        "Angiogenesis without matrix"
+      ],
+      "answer": 2,
+      "explanation": "TGF-beta stimulates fibroblast collagen production and inhibits matrix degradation."
+    },
+    {
+      "question": "Which growth factor from platelet alpha granules recruits fibroblasts and smooth muscle cells to a wound?",
+      "options": [
+        "Erythropoietin",
+        "Insulin-like growth factor-1",
+        "Nerve growth factor",
+        "Platelet-derived growth factor (PDGF)"
+      ],
+      "answer": 3,
+      "explanation": "PDGF is chemotactic and mitogenic for fibroblasts, smooth muscle, and monocytes."
+    },
+    {
+      "question": "Pink, soft, granular tissue filling a healing wound, rich in capillaries and fibroblasts, is:",
+      "options": [
+        "Granulation tissue",
+        "Keloid",
+        "Caseous necrosis",
+        "Fibrinous exudate"
+      ],
+      "answer": 0,
+      "explanation": "Granulation tissue is the hallmark of the proliferative phase of repair."
+    },
+    {
+      "question": "A clean surgical incision with apposed edges healing with a thin scar is healing by:",
+      "options": [
+        "Secondary intention",
+        "Primary intention",
+        "Organization of a hematoma",
+        "Regeneration of permanent tissue"
+      ],
+      "answer": 1,
+      "explanation": "Minimal tissue loss and apposition define primary intention."
+    },
+    {
+      "question": "Wound contraction in a large open wound is mediated mainly by:",
+      "options": [
+        "Keratinocytes at the edge",
+        "Endothelial cells",
+        "Myofibroblasts in granulation tissue",
+        "Neutrophils"
+      ],
+      "answer": 2,
+      "explanation": "Myofibroblasts expressing alpha-smooth muscle actin contract secondary-intention wounds."
+    },
+    {
+      "question": "The maximum tensile strength a healed skin wound attains is about:",
+      "options": [
+        "100% of normal skin",
+        "30% of normal skin",
+        "50% of normal skin",
+        "70-80% of normal skin"
+      ],
+      "answer": 3,
+      "explanation": "Even mature scars remain weaker than unwounded skin."
+    },
+    {
+      "question": "Diabetes impairs wound healing mainly through:",
+      "options": [
+        "Microvascular disease, neuropathy, infection risk, and leukocyte dysfunction",
+        "Excess collagen cross-linking",
+        "Increased angiogenesis",
+        "Vitamin C excess"
+      ],
+      "answer": 0,
+      "explanation": "Hyperglycemia impairs perfusion, sensation, immunity, and fibroblast function."
+    },
+    {
+      "question": "Corticosteroids delay wound healing chiefly by:",
+      "options": [
+        "Increasing fibroblast proliferation",
+        "Suppressing inflammation and collagen synthesis",
+        "Enhancing angiogenesis",
+        "Blocking matrix metalloproteinases"
+      ],
+      "answer": 1,
+      "explanation": "Steroids blunt the inflammatory phase and fibroblast collagen production."
+    },
+    {
+      "question": "A raised scar that extends beyond the original wound margins and recurs after excision is a:",
+      "options": [
+        "Hypertrophic scar",
+        "Contracture",
+        "Keloid",
+        "Granulation tissue"
+      ],
+      "answer": 2,
+      "explanation": "Keloids overgrow wound boundaries, often on earlobes and sternum, with a genetic predisposition."
+    },
+    {
+      "question": "A raised scar confined within the wound boundaries that tends to regress is a:",
+      "options": [
+        "Keloid",
+        "Dehiscence",
+        "Sinus tract",
+        "Hypertrophic scar"
+      ],
+      "answer": 3,
+      "explanation": "Hypertrophic scars stay within the injury margins, unlike keloids."
+    },
+    {
+      "question": "Sudden rupture of an abdominal surgical wound with protrusion of bowel is:",
+      "options": [
+        "Wound dehiscence",
+        "Contracture",
+        "Keloid formation",
+        "Secondary intention"
+      ],
+      "answer": 0,
+      "explanation": "Dehiscence is promoted by infection, obesity, and raised intra-abdominal pressure."
+    },
+    {
+      "question": "A burn scar across the elbow that progressively limits extension is a:",
+      "options": [
+        "Keloid",
+        "Contracture",
+        "Hypertrophic scar",
+        "Fistula"
+      ],
+      "answer": 1,
+      "explanation": "Excessive contraction of scar, especially after burns, deforms joints."
+    },
+    {
+      "question": "The correct sequence of fracture healing is:",
+      "options": [
+        "Hard callus, hematoma, soft callus, remodeling",
+        "Remodeling, soft callus, hematoma, hard callus",
+        "Hematoma, soft callus, hard callus, remodeling",
+        "Soft callus, remodeling, hematoma, hard callus"
+      ],
+      "answer": 2,
+      "explanation": "Cartilaginous soft callus is replaced by woven bone hard callus, then remodeled to lamellar bone."
+    },
+    {
+      "question": "Endothelial tip cells sprouting into a wound under VEGF signaling is the basis of:",
+      "options": [
+        "Vasculogenesis from marrow only",
+        "Lymphangiogenesis only",
+        "Arteriolar hyalinosis",
+        "Angiogenesis"
+      ],
+      "answer": 3,
+      "explanation": "Sprouting angiogenesis from existing vessels supplies granulation tissue and tumors."
+    },
+    {
+      "question": "Scar remodeling and collagen turnover are carried out mainly by:",
+      "options": [
+        "Matrix metalloproteinases balanced by TIMPs",
+        "Lysyl oxidase alone",
+        "Myeloperoxidase",
+        "Complement membrane attack complex"
+      ],
+      "answer": 0,
+      "explanation": "MMPs degrade matrix during remodeling; TIMPs restrain them."
+    },
+    {
+      "question": "Re-epithelialization of a skin wound is stimulated most directly by:",
+      "options": [
+        "PDGF acting on smooth muscle",
+        "Epidermal growth factor acting on keratinocytes",
+        "VEGF acting on endothelium",
+        "TNF acting on hepatocytes"
+      ],
+      "answer": 1,
+      "explanation": "EGF drives keratinocyte migration and proliferation across the wound surface."
+    },
+    {
+      "question": "The single most important local cause of delayed wound healing is:",
+      "options": [
+        "Mild edema",
+        "Suture material choice",
+        "Infection",
+        "Patient age alone"
+      ],
+      "answer": 2,
+      "explanation": "Infection prolongs inflammation and increases tissue destruction and scarring."
+    },
+    {
+      "question": "Protein malnutrition delays healing mainly by impairing:",
+      "options": [
+        "Selectin-mediated rolling",
+        "Complement activation",
+        "Prostaglandin production",
+        "Collagen synthesis and immune function"
+      ],
+      "answer": 3,
+      "explanation": "Amino acid deficiency limits fibroblast collagen production and host defense."
+    },
+    {
+      "question": "Which feature most reliably indicates a benign tumor?",
+      "options": [
+        "Encapsulation with no invasion or metastasis",
+        "Large size",
+        "Rapid growth",
+        "Necrosis within the mass"
+      ],
+      "answer": 0,
+      "explanation": "Benign tumors are localized, often encapsulated, and never metastasize."
+    },
+    {
+      "question": "Which feature most reliably indicates malignancy?",
+      "options": [
+        "Encapsulation",
+        "Invasion of surrounding tissue or metastasis",
+        "Slow growth",
+        "Well-differentiated cells"
+      ],
+      "answer": 1,
+      "explanation": "Invasive growth and metastasis define malignant behavior."
+    },
+    {
+      "question": "A malignant tumor arising from glandular epithelium is a:",
+      "options": [
+        "Sarcoma",
+        "Lymphoma",
+        "Adenocarcinoma",
+        "Melanoma"
+      ],
+      "answer": 2,
+      "explanation": "Carcinomas arise from epithelium; gland-forming ones are adenocarcinomas."
+    },
+    {
+      "question": "A malignant tumor of smooth muscle is a:",
+      "options": [
+        "Leiomyoma",
+        "Rhabdomyoma",
+        "Adenocarcinoma",
+        "Leiomyosarcoma"
+      ],
+      "answer": 3,
+      "explanation": "Sarcomas are malignant mesenchymal tumors; leiomyoma is the benign counterpart."
+    },
+    {
+      "question": "Despite ending in -oma, which tumor is malignant?",
+      "options": [
+        "Melanoma",
+        "Lipoma",
+        "Fibroma",
+        "Adenoma"
+      ],
+      "answer": 0,
+      "explanation": "Melanoma, lymphoma, seminoma, and hepatoma are malignant exceptions to the -oma rule."
+    },
+    {
+      "question": "A disorganized mass of mature tissues native to the site, such as a pulmonary hamartoma, is a:",
+      "options": [
+        "Choristoma",
+        "Hamartoma",
+        "Teratoma",
+        "Carcinoma in situ"
+      ],
+      "answer": 1,
+      "explanation": "Hamartomas are developmental malformations of tissues normally present at that site."
+    },
+    {
+      "question": "Normal pancreatic tissue found in the gastric wall is an example of:",
+      "options": [
+        "Hamartoma",
+        "Metaplasia",
+        "Choristoma (heterotopia)",
+        "Dysplasia"
+      ],
+      "answer": 2,
+      "explanation": "A choristoma is ectopic normal tissue in an abnormal location."
+    },
+    {
+      "question": "Pleomorphism, hyperchromatic nuclei, high nuclear-to-cytoplasmic ratio, and abnormal mitoses indicate:",
+      "options": [
+        "Metaplasia",
+        "Hyperplasia",
+        "Atrophy",
+        "Anaplasia"
+      ],
+      "answer": 3,
+      "explanation": "Anaplasia is loss of differentiation, a hallmark of malignancy."
+    },
+    {
+      "question": "Full-thickness epithelial atypia with an intact basement membrane is:",
+      "options": [
+        "Carcinoma in situ",
+        "Invasive carcinoma",
+        "Metaplasia",
+        "Hyperplasia"
+      ],
+      "answer": 0,
+      "explanation": "CIS has malignant cytology without invasion, so it cannot metastasize yet."
+    },
+    {
+      "question": "Disordered epithelial maturation with cytologic atypia that may progress to cancer is:",
+      "options": [
+        "Metaplasia",
+        "Dysplasia",
+        "Hypertrophy",
+        "Anaplasia"
+      ],
+      "answer": 1,
+      "explanation": "Dysplasia is a premalignant change, graded by severity and extent."
+    },
+    {
+      "question": "Carcinomas most commonly spread first via:",
+      "options": [
+        "Bloodstream to lung",
+        "Transcoelomic seeding",
+        "Lymphatics to regional lymph nodes",
+        "Perineural invasion only"
+      ],
+      "answer": 2,
+      "explanation": "Epithelial cancers typically use lymphatic spread first, hence sentinel node biopsy."
+    },
+    {
+      "question": "Sarcomas most commonly metastasize via:",
+      "options": [
+        "Lymphatics to nodes",
+        "Transcoelomic seeding",
+        "Direct implantation",
+        "Hematogenous spread, often to lung"
+      ],
+      "answer": 3,
+      "explanation": "Mesenchymal tumors favor blood-borne spread to lungs and liver."
+    },
+    {
+      "question": "Ovarian carcinoma spreading over peritoneal surfaces illustrates:",
+      "options": [
+        "Transcoelomic seeding",
+        "Lymphatic spread",
+        "Hematogenous spread",
+        "Perineural spread"
+      ],
+      "answer": 0,
+      "explanation": "Tumor cells seed the peritoneal cavity, causing ascites and implants."
+    },
+    {
+      "question": "Cancer cells achieve replicative immortality mainly by reactivating:",
+      "options": [
+        "RB to block E2F",
+        "Telomerase to maintain telomeres",
+        "p53 to induce apoptosis",
+        "Mismatch repair"
+      ],
+      "answer": 1,
+      "explanation": "Telomerase prevents telomere shortening and senescence in most cancers."
+    },
+    {
+      "question": "Mutant RAS remains active in colon and pancreatic cancers because it cannot efficiently:",
+      "options": [
+        "Bind GTP",
+        "Activate RAF",
+        "Hydrolyze GTP to GDP",
+        "Localize to the membrane"
+      ],
+      "answer": 2,
+      "explanation": "Impaired GTPase activity locks RAS in the active GTP-bound state."
+    },
+    {
+      "question": "The t(9;22) BCR-ABL fusion in chronic myeloid leukemia creates a constitutively active:",
+      "options": [
+        "Serine protease",
+        "Transcription factor MYC",
+        "DNA repair enzyme",
+        "Tyrosine kinase inhibited by imatinib"
+      ],
+      "answer": 3,
+      "explanation": "BCR-ABL kinase signaling drives CML and is a model targeted-therapy success."
+    },
+    {
+      "question": "HER2-amplified breast cancer is treated with trastuzumab because HER2 is a:",
+      "options": [
+        "Growth factor receptor tyrosine kinase",
+        "Tumor suppressor",
+        "DNA mismatch repair protein",
+        "Cyclin-dependent kinase"
+      ],
+      "answer": 0,
+      "explanation": "HER2/ERBB2 amplification drives proliferation and predicts trastuzumab response."
+    },
+    {
+      "question": "A jaw tumor in a child with t(8;14) and starry-sky histology is Burkitt lymphoma driven by:",
+      "options": [
+        "BCL2 overexpression",
+        "MYC overexpression",
+        "RB loss",
+        "APC loss"
+      ],
+      "answer": 1,
+      "explanation": "MYC translocated to the immunoglobulin heavy-chain locus drives Burkitt lymphoma."
+    },
+    {
+      "question": "Loss of RB promotes cancer by releasing which transcription factor to drive S phase?",
+      "options": [
+        "MYC",
+        "Beta-catenin",
+        "E2F",
+        "HIF-1alpha"
+      ],
+      "answer": 2,
+      "explanation": "RB normally sequesters E2F; its loss frees E2F to activate DNA synthesis genes."
+    },
+    {
+      "question": "Germline p53 mutation causing early breast cancer, sarcomas, and brain tumors is:",
+      "options": [
+        "Lynch syndrome",
+        "Familial adenomatous polyposis",
+        "Von Hippel-Lindau disease",
+        "Li-Fraumeni syndrome"
+      ],
+      "answer": 3,
+      "explanation": "Li-Fraumeni reflects loss of p53 checkpoint and apoptosis functions."
+    },
+    {
+      "question": "Hundreds of colonic adenomas in a teenager due to APC mutation result from excess:",
+      "options": [
+        "Beta-catenin/Wnt signaling",
+        "RAS signaling",
+        "HIF signaling",
+        "Estrogen signaling"
+      ],
+      "answer": 0,
+      "explanation": "APC loss stabilizes beta-catenin, initiating colorectal adenomas."
+    },
+    {
+      "question": "BRCA1/2 mutations predispose to breast and ovarian cancer by impairing:",
+      "options": [
+        "Mismatch repair",
+        "Homologous recombination repair of double-strand breaks",
+        "Nucleotide excision repair",
+        "Base excision repair"
+      ],
+      "answer": 1,
+      "explanation": "Defective homologous recombination causes genomic instability in breast/ovarian tissue."
+    },
+    {
+      "question": "Cafe-au-lait spots and neurofibromas in NF1 result from loss of neurofibromin, a:",
+      "options": [
+        "DNA repair enzyme",
+        "Growth factor receptor",
+        "RAS GTPase-activating protein",
+        "Cyclin"
+      ],
+      "answer": 2,
+      "explanation": "Without its GAP activity, RAS signaling stays on in Schwann cells and other tissues."
+    },
+    {
+      "question": "Clear cell renal carcinoma with hemangioblastomas in VHL disease results from stabilization of:",
+      "options": [
+        "E2F",
+        "Beta-catenin",
+        "p53",
+        "Hypoxia-inducible factor (HIF)"
+      ],
+      "answer": 3,
+      "explanation": "VHL loss prevents HIF degradation, raising VEGF and angiogenesis."
+    },
+    {
+      "question": "Colorectal and endometrial cancers with microsatellite instability in Lynch syndrome result from defective:",
+      "options": [
+        "DNA mismatch repair",
+        "Homologous recombination",
+        "Nucleotide excision repair",
+        "Telomere maintenance"
+      ],
+      "answer": 0,
+      "explanation": "MLH1/MSH2-type mutations let replication errors persist as microsatellite instability."
+    },
+    {
+      "question": "High-risk HPV E6 protein promotes cervical cancer by degrading:",
+      "options": [
+        "RB",
+        "p53",
+        "APC",
+        "BRCA1"
+      ],
+      "answer": 1,
+      "explanation": "E6 targets p53 for degradation, disabling apoptosis and checkpoints."
+    },
+    {
+      "question": "High-risk HPV E7 protein promotes cervical cancer by inactivating:",
+      "options": [
+        "p53, blocking apoptosis",
+        "NF1, activating RAS",
+        "RB, releasing E2F",
+        "VHL, stabilizing HIF"
+      ],
+      "answer": 2,
+      "explanation": "E7 binds RB and frees E2F, forcing S-phase entry."
+    },
+    {
+      "question": "Nasopharyngeal carcinoma is strongly associated with:",
+      "options": [
+        "HPV-16",
+        "HTLV-1",
+        "Hepatitis B virus",
+        "Epstein-Barr virus"
+      ],
+      "answer": 3,
+      "explanation": "EBV is linked to nasopharyngeal carcinoma, Burkitt lymphoma, and some Hodgkin lymphoma."
+    },
+    {
+      "question": "Adult T-cell leukemia/lymphoma with flower cells is caused by:",
+      "options": [
+        "HTLV-1",
+        "EBV",
+        "HPV",
+        "HIV alone"
+      ],
+      "answer": 0,
+      "explanation": "HTLV-1 Tax protein drives T-cell proliferation in endemic regions."
+    },
+    {
+      "question": "Gastric MALT lymphoma may regress after antibiotic eradication of:",
+      "options": [
+        "EBV",
+        "Helicobacter pylori",
+        "HTLV-1",
+        "Hepatitis C virus"
+      ],
+      "answer": 1,
+      "explanation": "Chronic H. pylori antigen stimulation drives MALT lymphoma; eradication can cure early cases."
+    },
+    {
+      "question": "Aflatoxin B1 from Aspergillus-contaminated food is a potent cause of:",
+      "options": [
+        "Bladder carcinoma",
+        "Mesothelioma",
+        "Hepatocellular carcinoma",
+        "Nasopharyngeal carcinoma"
+      ],
+      "answer": 2,
+      "explanation": "Aflatoxin causes a characteristic p53 codon 249 mutation in HCC."
+    },
+    {
+      "question": "Hepatic angiosarcoma in a vinyl chloride factory worker illustrates chemical carcinogenesis by:",
+      "options": [
+        "Aflatoxin",
+        "Asbestos",
+        "Aromatic amines",
+        "Vinyl chloride"
+      ],
+      "answer": 3,
+      "explanation": "Vinyl chloride is classically linked to hepatic angiosarcoma."
+    },
+    {
+      "question": "Bladder urothelial carcinoma in dye-industry workers is linked to exposure to:",
+      "options": [
+        "Aromatic amines (aniline dyes)",
+        "Vinyl chloride",
+        "Asbestos fibers",
+        "Aflatoxin"
+      ],
+      "answer": 0,
+      "explanation": "Aromatic amines are concentrated in urine and carcinogenic to urothelium."
+    },
+    {
+      "question": "Pleural mesothelioma in a shipyard insulator is most strongly linked to:",
+      "options": [
+        "Silica dust",
+        "Asbestos exposure",
+        "Coal dust",
+        "Beryllium"
+      ],
+      "answer": 1,
+      "explanation": "Asbestos causes pleural plaques, mesothelioma, and lung carcinoma."
+    },
+    {
+      "question": "Ultraviolet radiation causes skin cancer mainly by forming:",
+      "options": [
+        "Double-strand breaks only",
+        "Aflatoxin adducts",
+        "Pyrimidine dimers in DNA",
+        "Microsatellite instability"
+      ],
+      "answer": 2,
+      "explanation": "UV-induced pyrimidine dimers, if unrepaired, mutate genes such as p53 in skin."
+    },
+    {
+      "question": "Follicular lymphoma with t(14;18) overexpresses BCL2, which promotes cancer by:",
+      "options": [
+        "Activating RAS",
+        "Degrading RB",
+        "Increasing angiogenesis",
+        "Inhibiting apoptosis"
+      ],
+      "answer": 3,
+      "explanation": "BCL2 blocks mitochondrial apoptosis, letting B cells accumulate."
+    },
+    {
+      "question": "Mantle cell lymphoma with t(11;14) overexpresses cyclin D1, which drives:",
+      "options": [
+        "G1-to-S cell-cycle progression via CDK4/6",
+        "Apoptosis",
+        "DNA repair",
+        "Telomere shortening"
+      ],
+      "answer": 0,
+      "explanation": "Cyclin D1-CDK4/6 phosphorylates RB, releasing E2F."
+    },
+    {
+      "question": "Cancer cells fermenting glucose to lactate even with oxygen present is the:",
+      "options": [
+        "Pasteur effect",
+        "Warburg effect",
+        "Crabtree effect only",
+        "Reverse Warburg in neurons"
+      ],
+      "answer": 1,
+      "explanation": "Aerobic glycolysis supplies biosynthetic intermediates for rapid growth."
+    },
+    {
+      "question": "Tumors evade T-cell killing by expressing PD-L1, which:",
+      "options": [
+        "Activates complement",
+        "Blocks angiogenesis",
+        "Inhibits PD-1-positive cytotoxic T cells",
+        "Restores p53"
+      ],
+      "answer": 2,
+      "explanation": "PD-L1/PD-1 checkpoint signaling is targeted by immunotherapy antibodies."
+    },
+    {
+      "question": "The strongest predictor of cancer prognosis in most solid tumors is:",
+      "options": [
+        "Grade alone",
+        "Patient age alone",
+        "Tumor marker level alone",
+        "Stage (TNM extent)"
+      ],
+      "answer": 3,
+      "explanation": "Anatomic extent, especially metastasis, outweighs grade for prognosis."
+    },
+    {
+      "question": "Tumor grade is determined histologically by:",
+      "options": [
+        "Degree of differentiation and mitotic activity",
+        "Tumor size and nodal spread",
+        "Presence of distant metastasis",
+        "Serum marker elevation"
+      ],
+      "answer": 0,
+      "explanation": "Grade reflects how closely tumor cells resemble their tissue of origin."
+    },
+    {
+      "question": "Markedly elevated alpha-fetoprotein in an adult with a liver mass most suggests:",
+      "options": [
+        "Colorectal metastasis",
+        "Hepatocellular carcinoma",
+        "Cholangiocarcinoma",
+        "Hepatic adenoma"
+      ],
+      "answer": 1,
+      "explanation": "AFP is a marker for HCC and yolk sac tumors, though not perfectly specific."
+    },
+    {
+      "question": "Hypercalcemia with low PTH in squamous cell lung carcinoma is due to secretion of:",
+      "options": [
+        "Parathyroid hormone",
+        "Calcitonin",
+        "PTH-related protein (PTHrP)",
+        "Vitamin D by tumor"
+      ],
+      "answer": 2,
+      "explanation": "PTHrP mimics PTH on bone and kidney, a classic paraneoplastic syndrome."
+    },
+    {
+      "question": "Hyponatremia from SIADH in a patient with a lung mass most suggests:",
+      "options": [
+        "Squamous cell carcinoma",
+        "Adenocarcinoma",
+        "Mesothelioma",
+        "Small cell lung carcinoma"
+      ],
+      "answer": 3,
+      "explanation": "Small cell carcinoma ectopically secretes ADH (and ACTH)."
+    }
+  ]
+}

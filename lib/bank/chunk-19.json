@@ -1,0 +1,1508 @@
+{
+  "subject": "Histology",
+  "topic": "Histology and embryology",
+  "flashcards": [
+    {
+      "front": "What organelle is the main site of ATP production by oxidative phosphorylation?",
+      "back": "Mitochondrion, using its inner membrane electron transport chain."
+    },
+    {
+      "front": "What does abundant rough endoplasmic reticulum indicate about a cell?",
+      "back": "High synthesis of proteins for secretion or membrane insertion."
+    },
+    {
+      "front": "How does the Golgi apparatus modify proteins received from the rough ER?",
+      "back": "Modifies, sorts and packages proteins and lipids into vesicles."
+    },
+    {
+      "front": "Which cytoskeletal element forms microvilli cores?",
+      "back": "Actin microfilaments."
+    },
+    {
+      "front": "Which junction prevents paracellular leakage between epithelial cells?",
+      "back": "Tight junction (zonula occludens), made of claudins and occludin."
+    },
+    {
+      "front": "Which junction anchors epithelial cells to the basement membrane?",
+      "back": "Hemidesmosome, linking integrins to laminin."
+    },
+    {
+      "front": "What type of epithelium lines alveoli?",
+      "back": "Simple squamous epithelium (type I pneumocytes) for gas exchange."
+    },
+    {
+      "front": "What type of epithelium lines the urinary bladder?",
+      "back": "Transitional epithelium (urothelium), which stretches and protects."
+    },
+    {
+      "front": "Where is pseudostratified ciliated columnar epithelium with goblet cells found?",
+      "back": "Respiratory tract, e.g. trachea and bronchi."
+    },
+    {
+      "front": "What distinguishes endocrine from exocrine glands?",
+      "back": "Endocrine glands are ductless and secrete into blood; exocrine glands secrete via ducts."
+    },
+    {
+      "front": "Which collagen type predominates in skin, tendon and bone?",
+      "back": "Type I collagen."
+    },
+    {
+      "front": "Which collagen type forms reticular fibers in lymphoid organs?",
+      "back": "Type III collagen."
+    },
+    {
+      "front": "Which collagen type is characteristic of hyaline cartilage?",
+      "back": "Type II collagen."
+    },
+    {
+      "front": "Which collagen type is in basement membranes?",
+      "back": "Type IV collagen, forming a sheet-like network."
+    },
+    {
+      "front": "What cell produces most extracellular matrix in connective tissue proper?",
+      "back": "Fibroblast."
+    },
+    {
+      "front": "What is the main function of mast cell heparin and histamine?",
+      "back": "Heparin is anticoagulant; histamine increases vascular permeability and vasodilation."
+    },
+    {
+      "front": "Which cartilage type contains abundant elastic fibers and is found in the epiglottis?",
+      "back": "Elastic cartilage."
+    },
+    {
+      "front": "Which cartilage type withstands compression in intervertebral discs?",
+      "back": "Fibrocartilage."
+    },
+    {
+      "front": "What cell resorbs bone?",
+      "back": "Osteoclast, a multinucleated macrophage-derived cell."
+    },
+    {
+      "front": "What structure connects osteocytes in bone?",
+      "back": "Canaliculi containing cytoplasmic processes and gap junctions."
+    },
+    {
+      "front": "What is the functional contractile unit of skeletal muscle?",
+      "back": "Sarcomere, from one Z disc to the next."
+    },
+    {
+      "front": "Which band shortens during skeletal muscle contraction?",
+      "back": "I band and H zone shorten; A band length stays constant."
+    },
+    {
+      "front": "What protein binds calcium in skeletal muscle thin filaments?",
+      "back": "Troponin C."
+    },
+    {
+      "front": "How does cardiac muscle differ histologically from skeletal muscle?",
+      "back": "Cardiac muscle is branched, has central nuclei and intercalated discs."
+    },
+    {
+      "front": "What structure couples cardiac myocytes electrically?",
+      "back": "Gap junctions in intercalated discs."
+    },
+    {
+      "front": "What initiates smooth muscle contraction?",
+      "back": "Calcium-calmodulin activates myosin light-chain kinase."
+    },
+    {
+      "front": "What cell myelinates axons in the central nervous system?",
+      "back": "Oligodendrocyte."
+    },
+    {
+      "front": "What cell myelinates axons in the peripheral nervous system?",
+      "back": "Schwann cell."
+    },
+    {
+      "front": "What are Nissl bodies?",
+      "back": "Rough endoplasmic reticulum and free ribosomes in neuronal cell bodies."
+    },
+    {
+      "front": "Which leukocyte has a bilobed nucleus and red granules and fights helminths?",
+      "back": "Eosinophil."
+    },
+    {
+      "front": "Which leukocyte releases histamine and has dark blue granules obscuring its nucleus?",
+      "back": "Basophil."
+    },
+    {
+      "front": "What cell fragment is essential for clotting and derived from megakaryocytes?",
+      "back": "Platelet (thrombocyte)."
+    },
+    {
+      "front": "Where do T lymphocytes mature?",
+      "back": "Thymus, in the cortex then medulla."
+    },
+    {
+      "front": "What are Hassall corpuscles?",
+      "back": "Concentric epithelial reticular cells in the thymic medulla."
+    },
+    {
+      "front": "Where are B-cell follicles with germinal centers found in a lymph node?",
+      "back": "Outer cortex."
+    },
+    {
+      "front": "What splenic region filters blood and removes old red cells?",
+      "back": "Red pulp, with cords and sinusoids."
+    },
+    {
+      "front": "What splenic region is the periarteriolar lymphatic sheath?",
+      "back": "White pulp, rich in T cells around central arterioles."
+    },
+    {
+      "front": "Which epidermal layer contains stem cells?",
+      "back": "Stratum basale."
+    },
+    {
+      "front": "Which cells in epidermis present antigen to T cells?",
+      "back": "Langerhans cells."
+    },
+    {
+      "front": "Which cells produce melanin in skin?",
+      "back": "Melanocytes in the stratum basale."
+    },
+    {
+      "front": "What glands in the stomach body secrete HCl and intrinsic factor?",
+      "back": "Parietal (oxyntic) cells."
+    },
+    {
+      "front": "What gastric cells secrete pepsinogen?",
+      "back": "Chief (zymogenic) cells."
+    },
+    {
+      "front": "What intestinal cells secrete lysozyme and defensins at crypt bases?",
+      "back": "Paneth cells."
+    },
+    {
+      "front": "What are Brunner glands and where are they?",
+      "back": "Submucosal mucus glands of the duodenum that neutralize acid."
+    },
+    {
+      "front": "What structure increases small intestinal surface area at the cellular level?",
+      "back": "Microvilli forming the brush border."
+    },
+    {
+      "front": "What liver cell type lines sinusoids and phagocytoses debris?",
+      "back": "Kupffer cell, a resident macrophage."
+    },
+    {
+      "front": "What is the space of Disse?",
+      "back": "Perisinusoidal space between hepatocytes and sinusoidal endothelium."
+    },
+    {
+      "front": "What pancreatic islet cell secretes insulin?",
+      "back": "Beta cell."
+    },
+    {
+      "front": "What pancreatic islet cell secretes glucagon?",
+      "back": "Alpha cell."
+    },
+    {
+      "front": "Which alveolar cell secretes surfactant?",
+      "back": "Type II pneumocyte."
+    },
+    {
+      "front": "Which alveolar cell regenerates alveolar epithelium after injury?",
+      "back": "Type II pneumocyte, progenitor for type I cells."
+    },
+    {
+      "front": "What cells in bronchioles secrete surfactant-like material and detoxify?",
+      "back": "Club (Clara) cells."
+    },
+    {
+      "front": "What is the filtration barrier in the glomerulus?",
+      "back": "Fenestrated endothelium, glomerular basement membrane, and podocyte slit diaphragm."
+    },
+    {
+      "front": "Which nephron segment is impermeable to water and dilutes urine?",
+      "back": "Thick ascending limb of loop of Henle."
+    },
+    {
+      "front": "Where is ADH acting to insert aquaporin-2?",
+      "back": "Collecting duct principal cells."
+    },
+    {
+      "front": "What juxtaglomerular cells secrete renin?",
+      "back": "Modified smooth muscle cells of the afferent arteriole."
+    },
+    {
+      "front": "Which pituitary cells secrete growth hormone?",
+      "back": "Somatotrophs of the anterior pituitary (acidophils)."
+    },
+    {
+      "front": "Where are oxytocin and ADH synthesized?",
+      "back": "Hypothalamic supraoptic and paraventricular nuclei; released from posterior pituitary."
+    },
+    {
+      "front": "What thyroid cells secrete calcitonin?",
+      "back": "Parafollicular C cells."
+    },
+    {
+      "front": "Which adrenal cortex zone secretes aldosterone?",
+      "back": "Zona glomerulosa."
+    },
+    {
+      "front": "Which adrenal cortex zone secretes cortisol?",
+      "back": "Zona fasciculata."
+    },
+    {
+      "front": "Which adrenal medulla cells secrete catecholamines?",
+      "back": "Chromaffin cells, modified postganglionic sympathetic neurons."
+    },
+    {
+      "front": "What ovarian structure secretes progesterone after ovulation?",
+      "back": "Corpus luteum."
+    },
+    {
+      "front": "What testicular cells secrete testosterone?",
+      "back": "Leydig (interstitial) cells."
+    },
+    {
+      "front": "What testicular cells support spermatogenesis and form blood-testis barrier?",
+      "back": "Sertoli cells."
+    },
+    {
+      "front": "What endometrial phase follows ovulation under progesterone?",
+      "back": "Secretory phase, with coiled glands and glycogen secretion."
+    },
+    {
+      "front": "What are the three layers of a blood vessel wall?",
+      "back": "Tunica intima, tunica media, tunica adventitia."
+    },
+    {
+      "front": "Which vessel type has the thickest media relative to lumen and regulates resistance?",
+      "back": "Arteriole."
+    },
+    {
+      "front": "What cells line blood vessels and heart?",
+      "back": "Endothelium (simple squamous epithelium)."
+    },
+    {
+      "front": "What meningeal layer is directly adherent to brain surface?",
+      "back": "Pia mater."
+    },
+    {
+      "front": "What glial cell forms the blood-brain barrier with endfeet?",
+      "back": "Astrocyte."
+    },
+    {
+      "front": "What CNS cell is the resident macrophage?",
+      "back": "Microglia."
+    },
+    {
+      "front": "What cells produce cerebrospinal fluid in choroid plexus?",
+      "back": "Modified ependymal epithelial cells."
+    },
+    {
+      "front": "Which retinal cells detect color in bright light?",
+      "back": "Cone photoreceptors."
+    },
+    {
+      "front": "Which inner ear structure contains hair cells for hearing?",
+      "back": "Organ of Corti on the basilar membrane."
+    },
+    {
+      "front": "What germ layer gives rise to epidermis and nervous system?",
+      "back": "Ectoderm."
+    },
+    {
+      "front": "What germ layer gives rise to gut epithelium and liver?",
+      "back": "Endoderm."
+    },
+    {
+      "front": "What germ layer gives rise to muscle, bone and blood?",
+      "back": "Mesoderm."
+    },
+    {
+      "front": "When does implantation of the blastocyst normally begin?",
+      "back": "About day 6-7 after fertilization."
+    },
+    {
+      "front": "What structure secretes hCG to maintain the corpus luteum?",
+      "back": "Syncytiotrophoblast."
+    },
+    {
+      "front": "What is gastrulation?",
+      "back": "Formation of the three germ layers via the primitive streak in week 3."
+    },
+    {
+      "front": "What embryonic structure induces formation of the neural tube?",
+      "back": "Notochord."
+    },
+    {
+      "front": "Failure of neural tube closure caudally causes what defect?",
+      "back": "Spina bifida."
+    },
+    {
+      "front": "Failure of neural tube closure cranially causes what defect?",
+      "back": "Anencephaly."
+    },
+    {
+      "front": "What pharyngeal arch gives rise to muscles of mastication?",
+      "back": "First pharyngeal arch (mandibular, CN V3)."
+    },
+    {
+      "front": "What pharyngeal arch gives rise to muscles of facial expression?",
+      "back": "Second pharyngeal arch (hyoid, CN VII)."
+    },
+    {
+      "front": "What structure connects fetal pulmonary artery to aorta?",
+      "back": "Ductus arteriosus."
+    },
+    {
+      "front": "What fetal vessel carries oxygenated blood from placenta to fetus?",
+      "back": "Umbilical vein."
+    },
+    {
+      "front": "What is the foramen ovale shunt direction in fetal life?",
+      "back": "Right atrium to left atrium, bypassing lungs."
+    },
+    {
+      "front": "When does the heart begin beating in the embryo?",
+      "back": "Around day 22-23 (week 4)."
+    },
+    {
+      "front": "What duct gives rise to female internal genitalia?",
+      "back": "Paramesonephric (Mullerian) duct."
+    },
+    {
+      "front": "What duct gives rise to male internal genitalia?",
+      "back": "Mesonephric (Wolffian) duct."
+    },
+    {
+      "front": "What hormone from Sertoli cells causes Mullerian regression?",
+      "back": "Anti-Mullerian hormone (AMH)."
+    },
+    {
+      "front": "What embryonic kidney is definitive in humans?",
+      "back": "Metanephros."
+    },
+    {
+      "front": "Ureteric bud gives rise to what structures?",
+      "back": "Ureter, renal pelvis, calyces and collecting ducts."
+    },
+    {
+      "front": "Metanephric mesenchyme gives rise to what?",
+      "back": "Nephrons from glomerulus to distal tubule."
+    },
+    {
+      "front": "What causes Hirschsprung disease embryologically?",
+      "back": "Failure of neural crest cells to migrate to distal colon, absent ganglia."
+    },
+    {
+      "front": "What teratogen is classically linked to phocomelia?",
+      "back": "Thalidomide."
+    },
+    {
+      "front": "During which period is the embryo most susceptible to teratogens?",
+      "back": "Weeks 3-8, the period of organogenesis."
+    },
+    {
+      "front": "What placental layer is in direct contact with maternal blood?",
+      "back": "Syncytiotrophoblast."
+    }
+  ],
+  "mcqs": [
+    {
+      "question": "A cell secreting large amounts of antibody will have abundant:",
+      "options": [
+        "Rough endoplasmic reticulum",
+        "Smooth endoplasmic reticulum only",
+        "Lysosomes only",
+        "Peroxisomes only"
+      ],
+      "answer": 0,
+      "explanation": "Plasma cells need RER for immunoglobulin synthesis."
+    },
+    {
+      "question": "Steroid hormone-producing cells are rich in:",
+      "options": [
+        "Rough endoplasmic reticulum only",
+        "Smooth endoplasmic reticulum and mitochondria with tubular cristae",
+        "Golgi only",
+        "Centrioles"
+      ],
+      "answer": 1,
+      "explanation": "Steroid synthesis uses SER and mitochondria."
+    },
+    {
+      "question": "Cilia movement depends on:",
+      "options": [
+        "Actin-myosin in microvilli",
+        "Intermediate filaments",
+        "Dynein arms on 9+2 microtubules",
+        "Kinesin in axons only"
+      ],
+      "answer": 2,
+      "explanation": "Axonemal dynein drives ciliary beating."
+    },
+    {
+      "question": "Primary cilia differ from motile cilia by:",
+      "options": [
+        "9+2 pattern",
+        "Presence of dynein",
+        "Location on sperm only",
+        "9+0 pattern and sensory function"
+      ],
+      "answer": 3,
+      "explanation": "Primary cilia are non-motile sensory organelles."
+    },
+    {
+      "question": "Desmosomes link cells via:",
+      "options": [
+        "Cadherins to intermediate filaments",
+        "Integrins to laminin",
+        "Claudins",
+        "Connexins"
+      ],
+      "answer": 0,
+      "explanation": "Desmosomal cadherins anchor keratin filaments."
+    },
+    {
+      "question": "Gap junctions are composed of:",
+      "options": [
+        "Claudins",
+        "Connexins",
+        "Integrins",
+        "Selectins"
+      ],
+      "answer": 1,
+      "explanation": "Connexons allow ion and small molecule passage."
+    },
+    {
+      "question": "Simple columnar epithelium with microvilli lines:",
+      "options": [
+        "Alveoli",
+        "Bladder",
+        "Small intestine",
+        "Esophagus"
+      ],
+      "answer": 2,
+      "explanation": "Enterocytes absorb via brush border."
+    },
+    {
+      "question": "Stratified squamous non-keratinized epithelium lines:",
+      "options": [
+        "Trachea",
+        "Duodenum",
+        "Ureter",
+        "Esophagus"
+      ],
+      "answer": 3,
+      "explanation": "It resists abrasion in moist surfaces."
+    },
+    {
+      "question": "Keratinized stratified squamous epithelium is found in:",
+      "options": [
+        "Skin epidermis",
+        "Vagina",
+        "Cornea only",
+        "Bladder"
+      ],
+      "answer": 0,
+      "explanation": "Keratin provides waterproof protection."
+    },
+    {
+      "question": "Apocrine secretion involves:",
+      "options": [
+        "Cell rupture",
+        "Loss of apical cytoplasm with secretion",
+        "Exocytosis only",
+        "No membrane loss"
+      ],
+      "answer": 1,
+      "explanation": "Mammary and apocrine sweat glands use apocrine mode."
+    },
+    {
+      "question": "Holocrine secretion is characteristic of:",
+      "options": [
+        "Salivary glands",
+        "Pancreas",
+        "Sebaceous glands",
+        "Thyroid"
+      ],
+      "answer": 2,
+      "explanation": "Whole cell disintegrates into sebum."
+    },
+    {
+      "question": "Merocrine secretion occurs by:",
+      "options": [
+        "Cell rupture",
+        "Apical pinching",
+        "Apoptosis",
+        "Exocytosis without cell loss"
+      ],
+      "answer": 3,
+      "explanation": "Most glands are merocrine."
+    },
+    {
+      "question": "Dense regular connective tissue is found in:",
+      "options": [
+        "Tendons",
+        "Dermis reticular layer",
+        "Lymph node stroma",
+        "Adipose tissue"
+      ],
+      "answer": 0,
+      "explanation": "Parallel collagen resists unidirectional tension."
+    },
+    {
+      "question": "Elastic fibers contain:",
+      "options": [
+        "Type I collagen only",
+        "Elastin and fibrillin",
+        "Keratin",
+        "Laminin"
+      ],
+      "answer": 1,
+      "explanation": "Fibrillin microfibrils scaffold elastin."
+    },
+    {
+      "question": "Marfan syndrome involves defective:",
+      "options": [
+        "Type I collagen",
+        "Elastin only",
+        "Fibrillin-1",
+        "Laminin"
+      ],
+      "answer": 2,
+      "explanation": "Fibrillin defect weakens elastic tissues and aorta."
+    },
+    {
+      "question": "Osteogenesis imperfecta involves defective:",
+      "options": [
+        "Type II collagen",
+        "Fibrillin",
+        "Elastin",
+        "Type I collagen"
+      ],
+      "answer": 3,
+      "explanation": "Brittle bones from abnormal type I collagen."
+    },
+    {
+      "question": "Ehlers-Danlos syndrome commonly involves:",
+      "options": [
+        "Collagen synthesis defects",
+        "Keratin defects",
+        "Actin defects",
+        "Myelin defects"
+      ],
+      "answer": 0,
+      "explanation": "Hypermobile joints and stretchy skin."
+    },
+    {
+      "question": "Hyaline cartilage is found in:",
+      "options": [
+        "Ear pinna",
+        "Articular surfaces and tracheal rings",
+        "Intervertebral discs",
+        "Menisci only"
+      ],
+      "answer": 1,
+      "explanation": "It provides smooth low-friction surface."
+    },
+    {
+      "question": "Perichondrium is absent in:",
+      "options": [
+        "Tracheal cartilage",
+        "Elastic cartilage of ear",
+        "Articular cartilage",
+        "Costal cartilage"
+      ],
+      "answer": 2,
+      "explanation": "Articular cartilage relies on synovial fluid nutrition."
+    },
+    {
+      "question": "Intramembranous ossification forms:",
+      "options": [
+        "Long bones",
+        "Vertebrae only",
+        "Ribs",
+        "Flat bones of skull"
+      ],
+      "answer": 3,
+      "explanation": "Mesenchyme directly becomes bone."
+    },
+    {
+      "question": "Endochondral ossification begins with:",
+      "options": [
+        "Cartilage model",
+        "Mesenchymal sheet",
+        "Fibrous membrane",
+        "Bone collar only"
+      ],
+      "answer": 0,
+      "explanation": "Long bones replace cartilage with bone."
+    },
+    {
+      "question": "Epiphyseal plate zone of hypertrophy is followed by:",
+      "options": [
+        "Resting cartilage",
+        "Calcification and ossification",
+        "Proliferation",
+        "Reserve zone"
+      ],
+      "answer": 1,
+      "explanation": "Hypertrophic chondrocytes calcify then bone forms."
+    },
+    {
+      "question": "Parathyroid hormone increases bone resorption by:",
+      "options": [
+        "Directly activating osteoclast PTH receptors mainly",
+        "Inhibiting osteoclasts",
+        "Stimulating osteoblast RANKL expression",
+        "Increasing calcitonin"
+      ],
+      "answer": 2,
+      "explanation": "RANKL activates osteoclasts."
+    },
+    {
+      "question": "Sarcomere A band contains:",
+      "options": [
+        "Thin filaments only",
+        "Z discs",
+        "Titin only",
+        "Thick myosin filaments (with overlapping thin)"
+      ],
+      "answer": 3,
+      "explanation": "A band length is constant in contraction."
+    },
+    {
+      "question": "T-tubules in skeletal muscle are located at:",
+      "options": [
+        "A-I junction",
+        "Z disc",
+        "M line",
+        "Sarcoplasmic reticulum only"
+      ],
+      "answer": 0,
+      "explanation": "Triads form at A-I junction in skeletal muscle."
+    },
+    {
+      "question": "Cardiac muscle T-tubules are at:",
+      "options": [
+        "A-I junction",
+        "Z disc level, forming diads",
+        "M line",
+        "Intercalated disc"
+      ],
+      "answer": 1,
+      "explanation": "Cardiac diads are at Z discs."
+    },
+    {
+      "question": "Smooth muscle dense bodies anchor:",
+      "options": [
+        "Myosin only",
+        "Microtubules",
+        "Actin filaments",
+        "Intermediate filaments only"
+      ],
+      "answer": 2,
+      "explanation": "Dense bodies are smooth muscle Z-disc equivalents."
+    },
+    {
+      "question": "Satellite cells in skeletal muscle function in:",
+      "options": [
+        "Myelination",
+        "Contraction",
+        "Calcium storage",
+        "Regeneration after injury"
+      ],
+      "answer": 3,
+      "explanation": "They are muscle stem cells."
+    },
+    {
+      "question": "Myelin basic protein is a major component of:",
+      "options": [
+        "CNS myelin",
+        "Peripheral myelin only",
+        "Axolemma",
+        "Astrocyte processes"
+      ],
+      "answer": 0,
+      "explanation": "MBP compacts CNS myelin."
+    },
+    {
+      "question": "Saltatory conduction occurs at:",
+      "options": [
+        "Synapses",
+        "Nodes of Ranvier",
+        "Axon hillock",
+        "Dendrites"
+      ],
+      "answer": 1,
+      "explanation": "Action potentials jump between nodes."
+    },
+    {
+      "question": "Largest leukocyte in blood is:",
+      "options": [
+        "Neutrophil",
+        "Lymphocyte",
+        "Monocyte",
+        "Eosinophil"
+      ],
+      "answer": 2,
+      "explanation": "Monocytes become macrophages in tissues."
+    },
+    {
+      "question": "Neutrophil granules contain:",
+      "options": [
+        "Histamine",
+        "Heparin",
+        "Insulin",
+        "Myeloperoxidase and defensins"
+      ],
+      "answer": 3,
+      "explanation": "Azurophilic granules aid bacterial killing."
+    },
+    {
+      "question": "Plasma cells are derived from:",
+      "options": [
+        "B lymphocytes",
+        "T lymphocytes",
+        "Monocytes",
+        "NK cells"
+      ],
+      "answer": 0,
+      "explanation": "They secrete antibodies."
+    },
+    {
+      "question": "Thymic cortex is densely packed with:",
+      "options": [
+        "B follicles",
+        "Immature T cells (thymocytes)",
+        "Plasma cells",
+        "Red pulp"
+      ],
+      "answer": 1,
+      "explanation": "Positive selection occurs in cortex."
+    },
+    {
+      "question": "Lymph node paracortex is rich in:",
+      "options": [
+        "B follicles",
+        "Medullary cords",
+        "T cells and high endothelial venules",
+        "Sinusoids"
+      ],
+      "answer": 2,
+      "explanation": "T-cell zone with lymphocyte entry."
+    },
+    {
+      "question": "Peyer patches are found in:",
+      "options": [
+        "Duodenum",
+        "Colon only",
+        "Stomach",
+        "Ileum"
+      ],
+      "answer": 3,
+      "explanation": "Gut-associated lymphoid tissue in ileum."
+    },
+    {
+      "question": "M cells over Peyer patches function to:",
+      "options": [
+        "Transport antigens to immune cells",
+        "Secrete mucus",
+        "Absorb fat",
+        "Produce HCl"
+      ],
+      "answer": 0,
+      "explanation": "They sample luminal antigens."
+    },
+    {
+      "question": "Epidermal stratum lucidum is prominent in:",
+      "options": [
+        "Thin skin",
+        "Thick skin of palms and soles",
+        "Scalp",
+        "Eyelid"
+      ],
+      "answer": 1,
+      "explanation": "Clear layer in thick skin."
+    },
+    {
+      "question": "Meissner corpuscles detect:",
+      "options": [
+        "Deep pressure",
+        "Temperature",
+        "Light touch",
+        "Pain only"
+      ],
+      "answer": 2,
+      "explanation": "Located in dermal papillae."
+    },
+    {
+      "question": "Pacinian corpuscles detect:",
+      "options": [
+        "Light touch",
+        "Itch",
+        "Cold",
+        "Deep pressure and vibration"
+      ],
+      "answer": 3,
+      "explanation": "Onion-like lamellae in deep dermis."
+    },
+    {
+      "question": "Arrector pili muscle is:",
+      "options": [
+        "Smooth muscle attached to hair follicle",
+        "Skeletal muscle",
+        "Cardiac muscle",
+        "Myoepithelial cell"
+      ],
+      "answer": 0,
+      "explanation": "Causes goosebumps."
+    },
+    {
+      "question": "Gastric parietal cells secrete:",
+      "options": [
+        "Pepsinogen",
+        "HCl and intrinsic factor",
+        "Gastrin",
+        "Mucus only"
+      ],
+      "answer": 1,
+      "explanation": "Intrinsic factor needed for B12 absorption."
+    },
+    {
+      "question": "G cells secreting gastrin are in:",
+      "options": [
+        "Fundus",
+        "Duodenum only",
+        "Gastric antrum",
+        "Ileum"
+      ],
+      "answer": 2,
+      "explanation": "Antral G cells stimulate acid."
+    },
+    {
+      "question": "Villi are absent in:",
+      "options": [
+        "Jejunum",
+        "Ileum",
+        "Duodenum",
+        "Large intestine"
+      ],
+      "answer": 3,
+      "explanation": "Colon has crypts but no villi."
+    },
+    {
+      "question": "Goblet cells increase in number toward:",
+      "options": [
+        "Distal intestine and colon",
+        "Duodenum",
+        "Stomach",
+        "Esophagus"
+      ],
+      "answer": 0,
+      "explanation": "More mucus needed distally."
+    },
+    {
+      "question": "Hepatic portal triad contains:",
+      "options": [
+        "Central vein, sinusoid, bile duct",
+        "Portal vein, hepatic artery, bile duct",
+        "Hepatic vein, artery, duct",
+        "Portal vein only"
+      ],
+      "answer": 1,
+      "explanation": "Triad at lobule periphery."
+    },
+    {
+      "question": "Bile canaliculi are formed by:",
+      "options": [
+        "Sinusoidal endothelium",
+        "Kupffer cells",
+        "Adjacent hepatocyte membranes",
+        "Stellate cells"
+      ],
+      "answer": 2,
+      "explanation": "Bile flows opposite to blood."
+    },
+    {
+      "question": "Hepatic stellate (Ito) cells store:",
+      "options": [
+        "Glycogen only",
+        "Iron",
+        "Bile",
+        "Vitamin A"
+      ],
+      "answer": 3,
+      "explanation": "They also produce collagen in fibrosis."
+    },
+    {
+      "question": "Pancreatic acinar cells secrete:",
+      "options": [
+        "Digestive enzymes (zymogens)",
+        "Insulin",
+        "Glucagon",
+        "Bicarbonate mainly"
+      ],
+      "answer": 0,
+      "explanation": "Centroacinar/duct cells secrete bicarbonate."
+    },
+    {
+      "question": "Delta cells of islets secrete:",
+      "options": [
+        "Insulin",
+        "Somatostatin",
+        "Glucagon",
+        "Pancreatic polypeptide"
+      ],
+      "answer": 1,
+      "explanation": "Inhibits insulin and glucagon."
+    },
+    {
+      "question": "Type I pneumocytes cover most alveolar surface and function in:",
+      "options": [
+        "Surfactant production",
+        "Phagocytosis",
+        "Gas exchange",
+        "Mucus secretion"
+      ],
+      "answer": 2,
+      "explanation": "Thin cells for diffusion."
+    },
+    {
+      "question": "Alveolar macrophages are also called:",
+      "options": [
+        "Club cells",
+        "Kupffer cells",
+        "Microglia",
+        "Dust cells"
+      ],
+      "answer": 3,
+      "explanation": "They clear inhaled particles."
+    },
+    {
+      "question": "Respiratory bronchioles differ from terminal bronchioles by:",
+      "options": [
+        "Presence of alveoli in their walls",
+        "Cartilage plates",
+        "Goblet cells",
+        "Stratified epithelium"
+      ],
+      "answer": 0,
+      "explanation": "Gas exchange begins there."
+    },
+    {
+      "question": "Tracheal cartilage is:",
+      "options": [
+        "Complete rings of elastic cartilage",
+        "C-shaped hyaline cartilage",
+        "Fibrocartilage",
+        "Bone"
+      ],
+      "answer": 1,
+      "explanation": "Open posteriorly for esophagus expansion."
+    },
+    {
+      "question": "Podocytes are epithelial cells of:",
+      "options": [
+        "Parietal layer",
+        "Proximal tubule",
+        "Visceral layer of Bowman capsule",
+        "Collecting duct"
+      ],
+      "answer": 2,
+      "explanation": "Foot processes form slit diaphragm."
+    },
+    {
+      "question": "Proximal convoluted tubule has:",
+      "options": [
+        "No microvilli",
+        "Thin squamous cells",
+        "Intercalated cells",
+        "Brush border and abundant mitochondria"
+      ],
+      "answer": 3,
+      "explanation": "Reabsorbs most filtrate."
+    },
+    {
+      "question": "Macula densa cells sense:",
+      "options": [
+        "NaCl in distal tubule",
+        "Blood pressure",
+        "Oxygen",
+        "Glucose"
+      ],
+      "answer": 0,
+      "explanation": "Part of juxtaglomerular apparatus."
+    },
+    {
+      "question": "Aldosterone acts mainly on:",
+      "options": [
+        "Proximal tubule",
+        "Collecting duct principal cells to retain Na+",
+        "Loop of Henle thick limb",
+        "Glomerulus"
+      ],
+      "answer": 1,
+      "explanation": "Increases ENaC and Na/K ATPase."
+    },
+    {
+      "question": "Anterior pituitary derives embryologically from:",
+      "options": [
+        "Neuroectoderm",
+        "Endoderm",
+        "Rathke pouch (oral ectoderm)",
+        "Mesoderm"
+      ],
+      "answer": 2,
+      "explanation": "Posterior pituitary is neuroectoderm."
+    },
+    {
+      "question": "Thyroid follicular cells produce:",
+      "options": [
+        "Calcitonin",
+        "PTH",
+        "TSH",
+        "T3 and T4 from thyroglobulin"
+      ],
+      "answer": 3,
+      "explanation": "Colloid stores thyroglobulin."
+    },
+    {
+      "question": "Parathyroid chief cells secrete:",
+      "options": [
+        "Parathyroid hormone",
+        "Calcitonin",
+        "Thyroxine",
+        "Aldosterone"
+      ],
+      "answer": 0,
+      "explanation": "Raises serum calcium."
+    },
+    {
+      "question": "Zona reticularis secretes mainly:",
+      "options": [
+        "Aldosterone",
+        "Adrenal androgens (DHEA)",
+        "Cortisol",
+        "Epinephrine"
+      ],
+      "answer": 1,
+      "explanation": "Innermost cortex zone."
+    },
+    {
+      "question": "Graafian follicle contains:",
+      "options": [
+        "Primordial oocyte only",
+        "Corpus luteum",
+        "Secondary oocyte and antrum",
+        "Zona pellucida absent"
+      ],
+      "answer": 2,
+      "explanation": "Mature antral follicle before ovulation."
+    },
+    {
+      "question": "Zona pellucida is composed of:",
+      "options": [
+        "Collagen",
+        "Keratin",
+        "Elastin",
+        "Glycoproteins including ZP3 sperm receptor"
+      ],
+      "answer": 3,
+      "explanation": "Sperm binding triggers acrosome reaction."
+    },
+    {
+      "question": "Spermatogenesis occurs in:",
+      "options": [
+        "Seminiferous tubules",
+        "Epididymis",
+        "Seminal vesicles",
+        "Prostate"
+      ],
+      "answer": 0,
+      "explanation": "Sertoli cells support developing sperm."
+    },
+    {
+      "question": "Prostate glands are:",
+      "options": [
+        "Pure skeletal muscle",
+        "Tubuloalveolar glands in fibromuscular stroma",
+        "Simple tubular only",
+        "Endocrine follicles"
+      ],
+      "answer": 1,
+      "explanation": "Secretion contributes to semen."
+    },
+    {
+      "question": "Endometrial spiral arteries supply:",
+      "options": [
+        "Basal layer only",
+        "Myometrium",
+        "Functional layer of endometrium",
+        "Cervix"
+      ],
+      "answer": 2,
+      "explanation": "Shed during menstruation."
+    },
+    {
+      "question": "Cervical epithelium transformation zone is site of:",
+      "options": [
+        "Ovulation",
+        "Implantation",
+        "Fertilization",
+        "Most cervical cancers"
+      ],
+      "answer": 3,
+      "explanation": "Squamocolumnar junction."
+    },
+    {
+      "question": "Elastic arteries include:",
+      "options": [
+        "Aorta and pulmonary artery",
+        "Arterioles",
+        "Capillaries",
+        "Venules"
+      ],
+      "answer": 0,
+      "explanation": "Windkessel function."
+    },
+    {
+      "question": "Continuous capillaries are found in:",
+      "options": [
+        "Liver",
+        "Brain and muscle",
+        "Spleen",
+        "Bone marrow"
+      ],
+      "answer": 1,
+      "explanation": "Tight junctions form blood-brain barrier."
+    },
+    {
+      "question": "Sinusoidal capillaries are found in:",
+      "options": [
+        "Brain",
+        "Lung",
+        "Liver, spleen, bone marrow",
+        "Skin"
+      ],
+      "answer": 2,
+      "explanation": "Large fenestrations for cell passage."
+    },
+    {
+      "question": "Fenestrated capillaries are found in:",
+      "options": [
+        "Brain",
+        "Skeletal muscle",
+        "Thymus",
+        "Glomerulus and endocrine glands"
+      ],
+      "answer": 3,
+      "explanation": "Pores allow filtration/secretion."
+    },
+    {
+      "question": "Purkinje fibers are specialized for:",
+      "options": [
+        "Rapid conduction in ventricles",
+        "Pacemaking in SA node",
+        "Atrial contraction",
+        "Valve closure"
+      ],
+      "answer": 0,
+      "explanation": "Modified cardiac myocytes."
+    },
+    {
+      "question": "Astrocyte foot processes contribute to:",
+      "options": [
+        "Myelination",
+        "Blood-brain barrier",
+        "CSF production",
+        "Phagocytosis"
+      ],
+      "answer": 1,
+      "explanation": "Along with tight junctions of endothelium."
+    },
+    {
+      "question": "Ependymal cells line:",
+      "options": [
+        "Subarachnoid space",
+        "Dura",
+        "Ventricles and central canal",
+        "Peripheral nerves"
+      ],
+      "answer": 2,
+      "explanation": "Ciliated cells move CSF."
+    },
+    {
+      "question": "Choroid plexus capillaries are:",
+      "options": [
+        "Continuous with tight junctions",
+        "Sinusoidal",
+        "Absent",
+        "Fenestrated"
+      ],
+      "answer": 3,
+      "explanation": "Epithelium forms blood-CSF barrier."
+    },
+    {
+      "question": "Retinal pigment epithelium functions to:",
+      "options": [
+        "Phagocytose photoreceptor outer segments",
+        "Detect light",
+        "Produce aqueous humor",
+        "Focus lens"
+      ],
+      "answer": 0,
+      "explanation": "Supports photoreceptors."
+    },
+    {
+      "question": "Cochlear hair cells sit on:",
+      "options": [
+        "Tectorial membrane",
+        "Basilar membrane",
+        "Reissner membrane",
+        "Stria vascularis"
+      ],
+      "answer": 1,
+      "explanation": "Stereocilia contact tectorial membrane."
+    },
+    {
+      "question": "Fertilization normally occurs in:",
+      "options": [
+        "Uterus",
+        "Ovary",
+        "Ampulla of uterine tube",
+        "Cervix"
+      ],
+      "answer": 2,
+      "explanation": "Most common ectopic site also tube."
+    },
+    {
+      "question": "Morula stage occurs at about:",
+      "options": [
+        "Day 1",
+        "Day 7",
+        "Week 3",
+        "Day 3-4, 16 cells"
+      ],
+      "answer": 3,
+      "explanation": "Before blastocyst formation."
+    },
+    {
+      "question": "Blastocyst inner cell mass becomes:",
+      "options": [
+        "Embryo proper",
+        "Placenta",
+        "Amnion only",
+        "Yolk sac only"
+      ],
+      "answer": 0,
+      "explanation": "Trophoblast becomes placenta."
+    },
+    {
+      "question": "Primitive streak appears in:",
+      "options": [
+        "Week 1",
+        "Week 3",
+        "Week 5",
+        "Week 8"
+      ],
+      "answer": 1,
+      "explanation": "Marks start of gastrulation."
+    },
+    {
+      "question": "Neural crest cells give rise to:",
+      "options": [
+        "CNS neurons",
+        "Epidermis",
+        "Peripheral neurons, melanocytes, adrenal medulla",
+        "Gut epithelium"
+      ],
+      "answer": 2,
+      "explanation": "Migratory multipotent cells."
+    },
+    {
+      "question": "Somites give rise to:",
+      "options": [
+        "Gut",
+        "Heart",
+        "Kidney",
+        "Vertebrae, skeletal muscle, dermis"
+      ],
+      "answer": 3,
+      "explanation": "Paraxial mesoderm segments."
+    },
+    {
+      "question": "Intermediate mesoderm gives rise to:",
+      "options": [
+        "Kidneys and gonads",
+        "Heart",
+        "Limbs",
+        "Vertebrae"
+      ],
+      "answer": 0,
+      "explanation": "Urogenital system."
+    },
+    {
+      "question": "Lateral plate mesoderm gives rise to:",
+      "options": [
+        "Vertebrae",
+        "Heart, blood vessels, limb skeleton",
+        "Neural tube",
+        "Gut epithelium"
+      ],
+      "answer": 1,
+      "explanation": "Splanchnic and somatic layers."
+    },
+    {
+      "question": "First heart field forms:",
+      "options": [
+        "Right ventricle only",
+        "Atria only",
+        "Left ventricle mainly",
+        "Outflow tract"
+      ],
+      "answer": 2,
+      "explanation": "Second heart field adds RV and outflow."
+    },
+    {
+      "question": "Atrial septum primum defect results in:",
+      "options": [
+        "VSD",
+        "PDA",
+        "Tetralogy",
+        "Ostium primum ASD"
+      ],
+      "answer": 3,
+      "explanation": "Low atrial septal defect."
+    },
+    {
+      "question": "Membranous ventricular septum defect is:",
+      "options": [
+        "Most common VSD type",
+        "Muscular VSD",
+        "ASD",
+        "Coarctation"
+      ],
+      "answer": 0,
+      "explanation": "Near aortic valve."
+    },
+    {
+      "question": "Tetralogy of Fallot includes:",
+      "options": [
+        "ASD, PDA, coarctation, LVH",
+        "VSD, overriding aorta, pulmonary stenosis, RV hypertrophy",
+        "TGA only",
+        "Ebstein anomaly"
+      ],
+      "answer": 1,
+      "explanation": "Caused by conotruncal malalignment."
+    },
+    {
+      "question": "Ductus venosus shunts blood:",
+      "options": [
+        "Pulmonary artery to aorta",
+        "Right to left atrium",
+        "Umbilical vein to inferior vena cava",
+        "Portal vein to hepatic vein only"
+      ],
+      "answer": 2,
+      "explanation": "Bypasses liver sinusoids."
+    },
+    {
+      "question": "Pharyngeal pouch 3 gives rise to:",
+      "options": [
+        "Superior parathyroid",
+        "Palatine tonsil",
+        "Middle ear",
+        "Inferior parathyroid and thymus"
+      ],
+      "answer": 3,
+      "explanation": "Pouch 4 gives superior parathyroid."
+    },
+    {
+      "question": "Pharyngeal pouch 1 gives rise to:",
+      "options": [
+        "Middle ear cavity and auditory tube",
+        "Thymus",
+        "Tonsil",
+        "Parathyroid"
+      ],
+      "answer": 0,
+      "explanation": "First cleft gives external auditory meatus."
+    },
+    {
+      "question": "DiGeorge syndrome involves defective development of:",
+      "options": [
+        "1st arch only",
+        "3rd and 4th pharyngeal pouches",
+        "Neural tube",
+        "Kidney"
+      ],
+      "answer": 1,
+      "explanation": "Thymic and parathyroid hypoplasia, conotruncal defects."
+    },
+    {
+      "question": "Midgut herniation and rotation occurs in:",
+      "options": [
+        "Week 3",
+        "Week 20",
+        "Weeks 6-10",
+        "After birth"
+      ],
+      "answer": 2,
+      "explanation": "Physiologic umbilical herniation."
+    },
+    {
+      "question": "Failure of midgut rotation can cause:",
+      "options": [
+        "Hirschsprung",
+        "Omphalocele only",
+        "Pyloric stenosis",
+        "Volvulus and malrotation"
+      ],
+      "answer": 3,
+      "explanation": "Narrow mesenteric base predisposes."
+    },
+    {
+      "question": "Omphalocele differs from gastroschisis by:",
+      "options": [
+        "Herniation covered by membrane at umbilicus",
+        "No membrane, lateral defect",
+        "Always lethal",
+        "Only bowel, no liver"
+      ],
+      "answer": 0,
+      "explanation": "Gastroschisis is uncovered, right of umbilicus."
+    },
+    {
+      "question": "Lung development canalicular stage is when:",
+      "options": [
+        "Trachea forms",
+        "Respiratory bronchioles and capillaries form, viability begins",
+        "Alveoli multiply after birth",
+        "Pleura forms"
+      ],
+      "answer": 1,
+      "explanation": "Weeks 16-25 approx."
+    },
+    {
+      "question": "Surfactant production matures around:",
+      "options": [
+        "Week 12",
+        "Week 20",
+        "Week 34-36",
+        "Birth only"
+      ],
+      "answer": 2,
+      "explanation": "Deficiency causes RDS in preterm."
+    },
+    {
+      "question": "Testis determination gene is:",
+      "options": [
+        "AMH",
+        "Testosterone",
+        "SOX9 only downstream",
+        "SRY on Y chromosome"
+      ],
+      "answer": 3,
+      "explanation": "SRY triggers Sertoli differentiation."
+    }
+  ]
+}

@@ -1,0 +1,1508 @@
+{
+  "subject": "Pathology",
+  "topic": "Systemic pathology: heart, lung, liver and kidney",
+  "flashcards": [
+    {
+      "front": "What is the most common cause of myocardial infarction?",
+      "back": "Rupture or erosion of an atherosclerotic coronary plaque with superimposed thrombosis, causing abrupt loss of myocardial perfusion."
+    },
+    {
+      "front": "Which territory is supplied by the left anterior descending artery?",
+      "back": "The anterior left ventricular wall, anterior two-thirds of the interventricular septum, and the cardiac apex."
+    },
+    {
+      "front": "Which structures are usually supplied by the right coronary artery?",
+      "back": "The right atrium and ventricle, inferior left ventricular wall in a right-dominant circulation, and usually the sinoatrial and atrioventricular nodes."
+    },
+    {
+      "front": "How does stable angina differ pathologically from myocardial infarction?",
+      "back": "Stable angina is transient ischemia from a fixed severe stenosis without myocyte necrosis; infarction causes irreversible myocyte death, usually after plaque disruption and thrombosis."
+    },
+    {
+      "front": "What causes Prinzmetal (variant) angina?",
+      "back": "Episodic coronary artery vasospasm, often at rest and at night, producing transient transmural ischemia and ST elevation without necessarily having fixed obstructive plaque."
+    },
+    {
+      "front": "How do NSTEMI and STEMI differ on ECG and pathology?",
+      "back": "NSTEMI usually reflects subendocardial necrosis with ST depression or T-wave inversion and raised troponin; STEMI usually reflects transmural necrosis from complete occlusion with ST elevation."
+    },
+    {
+      "front": "What is the histologic sequence after myocardial infarction?",
+      "back": "Wavy fibers and coagulative necrosis appear early, neutrophils dominate at 1-3 days, macrophages clear debris at 3-7 days, granulation tissue forms at 1-2 weeks, and dense scar develops over weeks."
+    },
+    {
+      "front": "What is Dressler syndrome?",
+      "back": "A delayed post-myocardial-infarction autoimmune pericarditis, occurring weeks later with fever, pleuritic pain, pericardial friction rub, and sometimes effusion."
+    },
+    {
+      "front": "What are the classic consequences of left-sided heart failure?",
+      "back": "Pulmonary congestion and edema causing dyspnea, orthopnea, paroxysmal nocturnal dyspnea, crackles, and pink frothy sputum in acute decompensation."
+    },
+    {
+      "front": "What are the classic consequences of right-sided heart failure?",
+      "back": "Systemic venous congestion causing raised jugular venous pressure, peripheral edema, congestive hepatomegaly, ascites, and pleural effusions."
+    },
+    {
+      "front": "What characterizes dilated cardiomyopathy?",
+      "back": "Ventricular chamber dilatation with systolic dysfunction and eccentric hypertrophy; causes include alcohol, viral myocarditis, anthracyclines, peripartum state, and genetic mutations such as titin."
+    },
+    {
+      "front": "What characterizes hypertrophic cardiomyopathy?",
+      "back": "Autosomal dominant sarcomere mutations causing asymmetric septal hypertrophy, myofiber disarray, diastolic dysfunction, dynamic outflow obstruction, and risk of sudden death in young athletes."
+    },
+    {
+      "front": "What is a common infiltrative cause of restrictive cardiomyopathy and its stain?",
+      "back": "Cardiac amyloidosis; amyloid shows Congo red positivity with apple-green birefringence under polarized light and causes stiff ventricles with diastolic failure."
+    },
+    {
+      "front": "What are the main causes and classic triad of aortic stenosis?",
+      "back": "Calcific degeneration, bicuspid aortic valve, and rheumatic disease; exertional dyspnea, angina, and syncope occur with a crescendo-decrescendo systolic murmur radiating to the carotids."
+    },
+    {
+      "front": "What causes most mitral stenosis and what are its effects?",
+      "back": "Chronic rheumatic heart disease causes commissural fusion and a fish-mouth valve, leading to left atrial enlargement, atrial fibrillation, pulmonary hypertension, and hemoptysis."
+    },
+    {
+      "front": "What murmur and radiation typify mitral regurgitation?",
+      "back": "A holosystolic blowing murmur at the apex radiating to the axilla, from blood refluxing into the left atrium during systole."
+    },
+    {
+      "front": "What signs typify chronic aortic regurgitation?",
+      "back": "Wide pulse pressure, bounding water-hammer pulses, head bobbing, and an early diastolic decrescendo murmur; an Austin Flint murmur may occur from the regurgitant jet striking the mitral leaflet."
+    },
+    {
+      "front": "Compare typical infective endocarditis organisms and sites.",
+      "back": "Streptococcus viridans infects previously damaged valves subacutely; Staphylococcus aureus infects normal valves acutely and the tricuspid valve in people who inject drugs."
+    },
+    {
+      "front": "What peripheral signs can occur in infective endocarditis?",
+      "back": "Osler nodes (painful fingertip nodules), Janeway lesions (painless palm/sole macules), Roth spots on retina, splinter hemorrhages, fever, and a new murmur."
+    },
+    {
+      "front": "What is the pathogenesis and cardiac histology of rheumatic fever?",
+      "back": "Group A streptococcal pharyngitis triggers molecular mimicry; Aschoff bodies with Anitschkov caterpillar cells occur in myocardium, and verrucous vegetations form along valve closure lines."
+    },
+    {
+      "front": "What ECG and examination findings suggest acute pericarditis?",
+      "back": "Diffuse concave ST elevation with PR depression, pleuritic positional chest pain relieved by leaning forward, and a pericardial friction rub."
+    },
+    {
+      "front": "What is Beck triad and pulsus paradoxus in tamponade?",
+      "back": "Hypotension, distended neck veins, and muffled heart sounds; pulsus paradoxus is an inspiratory fall in systolic blood pressure greater than 10 mmHg from impaired ventricular filling."
+    },
+    {
+      "front": "What are the four defects in tetralogy of Fallot?",
+      "back": "Ventricular septal defect, overriding aorta, right ventricular outflow obstruction, and right ventricular hypertrophy, producing cyanosis and a boot-shaped heart."
+    },
+    {
+      "front": "What is Eisenmenger syndrome?",
+      "back": "Reversal of a long-standing left-to-right shunt (such as VSD, ASD, or PDA) to right-to-left after pulmonary vascular remodeling and pulmonary hypertension, causing late cyanosis."
+    },
+    {
+      "front": "What findings suggest coarctation of the aorta?",
+      "back": "Upper-extremity hypertension with weak delayed femoral pulses, leg claudication, rib notching from collateral intercostal arteries, and association with bicuspid aortic valve and Turner syndrome."
+    },
+    {
+      "front": "Compare centriacinar and panacinar emphysema.",
+      "back": "Centriacinar emphysema affects upper lobes and is linked to smoking; panacinar emphysema affects lower lobes uniformly and is linked to alpha-1 antitrypsin deficiency."
+    },
+    {
+      "front": "What defines chronic bronchitis pathologically and clinically?",
+      "back": "Mucous gland hyperplasia with increased Reid index; clinically a productive cough for at least 3 months in 2 consecutive years."
+    },
+    {
+      "front": "What microscopic findings support asthma?",
+      "back": "Eosinophilic airway inflammation, mucus plugging, Charcot-Leyden crystals from eosinophil proteins, Curschmann spirals of mucus, and basement membrane thickening with smooth muscle hypertrophy."
+    },
+    {
+      "front": "What is bronchiectasis and name important causes?",
+      "back": "Permanent abnormal dilatation of bronchi with chronic purulent sputum and recurrent infection; causes include cystic fibrosis, primary ciliary dyskinesia, immunodeficiency, and prior severe infection."
+    },
+    {
+      "front": "Describe lobar pneumonia stages and classic organism.",
+      "back": "Streptococcus pneumoniae causes rusty sputum and consolidation progressing through congestion, red hepatization, gray hepatization, and resolution."
+    },
+    {
+      "front": "What organism causes atypical pneumonia with cold agglutinins?",
+      "back": "Mycoplasma pneumoniae, causing insidious interstitial pneumonia, bullous myringitis in some patients, and cold autoimmune hemolytic anemia."
+    },
+    {
+      "front": "What are primary and secondary tuberculosis patterns?",
+      "back": "Primary TB forms a Ghon focus with hilar nodes, often lower/middle lobe; reactivation favors upper lobes with cavitation and caseating granulomas."
+    },
+    {
+      "front": "How does sarcoidosis present pathologically?",
+      "back": "Noncaseating granulomas with Schaumann and asteroid bodies, bilateral hilar lymphadenopathy, raised ACE, hypercalcemia from extrarenal vitamin D activation, and restrictive lung disease."
+    },
+    {
+      "front": "What is hypersensitivity pneumonitis?",
+      "back": "Immune-mediated interstitial inflammation after inhaled organic antigens such as moldy hay in farmer lung, causing dyspnea, cough, ground-glass opacities, and poorly formed granulomas."
+    },
+    {
+      "front": "Compare silicosis and asbestosis.",
+      "back": "Silicosis affects upper lobes with eggshell calcified nodes and increases TB risk; asbestosis affects lower lobes with ferruginous bodies and increases bronchogenic carcinoma and mesothelioma risk."
+    },
+    {
+      "front": "What pattern defines idiopathic pulmonary fibrosis?",
+      "back": "Usual interstitial pneumonia: basal subpleural fibrosis, honeycombing, fibroblastic foci, architectural distortion, progressive dyspnea, dry cough, and clubbing."
+    },
+    {
+      "front": "What is the pathology of ARDS?",
+      "back": "Diffuse alveolar damage with increased capillary permeability, protein-rich edema, hyaline membranes lining alveoli, and later type II pneumocyte hyperplasia and fibrosis."
+    },
+    {
+      "front": "What are classic imaging signs of pulmonary embolism?",
+      "back": "A peripheral wedge-shaped opacity (Hampton hump), focal oligemia (Westermark sign), enlarged pulmonary artery, and right heart strain; most emboli arise from deep leg veins."
+    },
+    {
+      "front": "What vascular changes occur in severe pulmonary hypertension?",
+      "back": "Medial hypertrophy, intimal fibrosis, and plexiform lesions of small pulmonary arteries, leading to right ventricular hypertrophy and cor pulmonale."
+    },
+    {
+      "front": "Compare squamous cell and adenocarcinoma of lung.",
+      "back": "Squamous cell carcinoma is often central, cavitary, keratinizing, linked to smoking, and may secrete PTHrP; adenocarcinoma is often peripheral, gland-forming, and most common in never-smokers."
+    },
+    {
+      "front": "What paraneoplastic syndromes are associated with small cell lung cancer?",
+      "back": "SIADH from ADH secretion and ectopic ACTH causing Cushing syndrome; tumors are neuroendocrine, central, rapidly growing, and strongly linked to smoking."
+    },
+    {
+      "front": "What cell markers support carcinoid tumor and mesothelioma?",
+      "back": "Carcinoid tumors express chromogranin and synaptophysin; malignant mesothelioma often expresses calretinin and WT1 and is strongly associated with asbestos exposure."
+    },
+    {
+      "front": "How are transudative and exudative pleural effusions distinguished?",
+      "back": "Transudates from hydrostatic/oncotic imbalance have low protein and LDH; exudates from inflammation or malignancy have high protein/LDH by Light criteria."
+    },
+    {
+      "front": "What happens in tension pneumothorax?",
+      "back": "Air enters the pleural space without escaping, collapsing lung, shifting mediastinum away from the lesion, impairing venous return, and causing hypotension and tracheal deviation."
+    },
+    {
+      "front": "What is the defect and major effects of cystic fibrosis?",
+      "back": "Defective CFTR chloride channel causes thick secretions, bronchiectasis, recurrent Pseudomonas infection, pancreatic insufficiency, salty sweat, and congenital absence of vas deferens."
+    },
+    {
+      "front": "Why does surfactant deficiency cause atelectasis in premature infants?",
+      "back": "Surfactant deficiency in premature infants causes alveolar collapse, atelectasis, hyaline membranes, ground-glass lungs, and hypoxemia."
+    },
+    {
+      "front": "Which lung segment is most affected by aspiration while supine?",
+      "back": "The superior segment of the right lower lobe (and posterior segment of right upper lobe), because the right main bronchus is wider and more vertical."
+    },
+    {
+      "front": "What syndrome combines diffuse alveolar hemorrhage with glomerulonephritis due to anti-GBM antibodies?",
+      "back": "Goodpasture syndrome, with linear IgG deposition along alveolar and glomerular basement membranes causing hemoptysis and rapidly progressive renal failure."
+    },
+    {
+      "front": "What is cor pulmonale?",
+      "back": "Right ventricular hypertrophy and failure secondary to pulmonary hypertension from lung disease or chronic hypoxia, not from left heart disease."
+    },
+    {
+      "front": "What organism and risk factors are linked to lung abscess?",
+      "back": "Anaerobic oral bacteria after aspiration in alcohol use disorder, seizures, or poor dentition, producing foul-smelling sputum and an air-fluid level cavity."
+    },
+    {
+      "front": "Which hepatitis viruses are fecal-oral and which are bloodborne?",
+      "back": "Hepatitis A and E are mainly fecal-oral; hepatitis B, C, and D are bloodborne/sexual, with D requiring HBV co-infection."
+    },
+    {
+      "front": "What histology is classic in chronic hepatitis B?",
+      "back": "Ground-glass hepatocytes filled with hepatitis B surface antigen, plus portal inflammation and interface hepatitis in active disease."
+    },
+    {
+      "front": "Describe alcoholic hepatitis histology.",
+      "back": "Hepatocyte ballooning, Mallory-Denk bodies, neutrophilic infiltrate, steatosis, and centrilobular (zone 3) injury with perivenular fibrosis."
+    },
+    {
+      "front": "What causes metabolic dysfunction-associated steatotic liver disease?",
+      "back": "Insulin resistance and obesity/diabetes cause hepatic triglyceride accumulation; steatohepatitis adds ballooning, lobular inflammation, and fibrosis that can progress to cirrhosis."
+    },
+    {
+      "front": "What are major complications of cirrhosis and portal hypertension?",
+      "back": "Esophageal varices, ascites, splenomegaly with hypersplenism, caput medusae, hemorrhoids, hepatic encephalopathy, and increased hepatocellular carcinoma risk."
+    },
+    {
+      "front": "What endocrine signs occur in chronic liver failure?",
+      "back": "Spider angiomas, palmar erythema, gynecomastia, testicular atrophy, and loss of body hair from impaired estrogen metabolism and altered sex hormone balance."
+    },
+    {
+      "front": "What risk factors and marker are associated with hepatocellular carcinoma?",
+      "back": "HBV, HCV, cirrhosis, alcohol, metabolic liver disease, and aflatoxin; alpha-fetoprotein may be elevated and tumor cells may produce bile."
+    },
+    {
+      "front": "Compare primary biliary cholangitis and primary sclerosing cholangitis.",
+      "back": "PBC affects middle-aged women, small intrahepatic ducts, antimitochondrial antibodies; PSC affects men with ulcerative colitis, intra- and extrahepatic ducts with beaded strictures and pANCA."
+    },
+    {
+      "front": "What is hereditary hemochromatosis?",
+      "back": "HFE-related excessive iron absorption causing cirrhosis, bronze skin, diabetes, cardiomyopathy, arthropathy, and hypogonadism; Prussian blue stains iron."
+    },
+    {
+      "front": "What is Wilson disease?",
+      "back": "ATP7B defect impairing copper excretion, causing liver disease, basal ganglia degeneration, Kayser-Fleischer corneal rings, low ceruloplasmin, and high urinary copper."
+    },
+    {
+      "front": "What liver and lung disease occur in alpha-1 antitrypsin deficiency?",
+      "back": "Misfolded protein accumulates as PAS-positive diastase-resistant globules in hepatocytes causing cirrhosis, while loss of antiprotease activity causes panacinar emphysema."
+    },
+    {
+      "front": "What is Budd-Chiari syndrome?",
+      "back": "Hepatic vein thrombosis causing painful hepatomegaly, ascites, centrilobular congestion and necrosis, and a nutmeg liver; associated with hypercoagulable states and polycythemia vera."
+    },
+    {
+      "front": "How does acetaminophen cause acute liver failure?",
+      "back": "Excess NAPQI depletes glutathione and causes centrilobular zone 3 necrosis; N-acetylcysteine replenishes glutathione and is the antidote."
+    },
+    {
+      "front": "What is Reye syndrome?",
+      "back": "Mitochondrial dysfunction after viral illness and aspirin in children, causing microvesicular hepatic steatosis, encephalopathy, hyperammonemia, and hypoglycemia without marked inflammation."
+    },
+    {
+      "front": "Compare cholesterol and pigment gallstones.",
+      "back": "Cholesterol stones relate to obesity, estrogen, and bile supersaturation and are often radiolucent; black pigment stones relate to hemolysis/cirrhosis and brown stones to biliary infection."
+    },
+    {
+      "front": "What is Charcot triad and Reynolds pentad?",
+      "back": "Cholangitis causes fever, right upper quadrant pain, and jaundice; Reynolds pentad adds hypotension and altered mental status in severe suppurative cholangitis."
+    },
+    {
+      "front": "What characterizes autoimmune hepatitis?",
+      "back": "Interface hepatitis with plasma cells, raised IgG, ANA and anti-smooth muscle antibodies, often in young women, responding to immunosuppression."
+    },
+    {
+      "front": "What parasites cause hydatid cyst and amebic liver abscess?",
+      "back": "Echinococcus granulosus causes hydatid cysts with eggshell calcification; Entamoeba histolytica causes right-lobe abscess with anchovy-paste material."
+    },
+    {
+      "front": "Which liver zone is most vulnerable to ischemia and acetaminophen?",
+      "back": "Zone 3 around the central vein, because it receives least oxygen and has high cytochrome P450 activity; zone 1 periportal hepatocytes are first exposed to incoming toxins."
+    },
+    {
+      "front": "Compare Gilbert, Crigler-Najjar, Dubin-Johnson, and Rotor syndromes.",
+      "back": "Gilbert and Crigler-Najjar impair bilirubin conjugation causing unconjugated hyperbilirubinemia; Dubin-Johnson and Rotor impair excretion causing conjugated hyperbilirubinemia, with black liver pigment in Dubin-Johnson."
+    },
+    {
+      "front": "What causes hepatic encephalopathy signs?",
+      "back": "Failure to detoxify ammonia and other toxins causes confusion, sleep reversal, asterixis, fetor hepaticus, and in severe cases cerebral edema and coma."
+    },
+    {
+      "front": "What is fibrolamellar hepatocellular carcinoma?",
+      "back": "A variant in young patients without cirrhosis or viral hepatitis, with large eosinophilic cells separated by lamellar fibrous bands and better prognosis than conventional HCC."
+    },
+    {
+      "front": "What is biliary atresia?",
+      "back": "Progressive obliteration of extrahepatic bile ducts in neonates causing conjugated hyperbilirubinemia, pale stools, dark urine, and cirrhosis if untreated; Kasai portoenterostomy may help."
+    },
+    {
+      "front": "What tumor marker and associations suggest cholangiocarcinoma?",
+      "back": "CA 19-9 may rise; risk factors include primary sclerosing cholangitis, liver flukes, choledochal cysts, and chronic biliary inflammation; Klatskin tumor is at the hepatic duct bifurcation."
+    },
+    {
+      "front": "What causes hepatorenal syndrome?",
+      "back": "Severe portal hypertension triggers splanchnic vasodilation and intense renal vasoconstriction, causing functional renal failure with low urine sodium despite structurally normal kidneys."
+    },
+    {
+      "front": "Compare nephritic and nephrotic syndromes.",
+      "back": "Nephritic: hematuria with dysmorphic RBCs/casts, hypertension, oliguria, modest proteinuria. Nephrotic: heavy proteinuria over 3.5 g/day, hypoalbuminemia, edema, hyperlipidemia, lipiduria."
+    },
+    {
+      "front": "What causes minimal change disease findings?",
+      "back": "Podocyte foot process effacement on electron microscopy with normal light microscopy, selective albuminuria, often in children and responsive to corticosteroids."
+    },
+    {
+      "front": "What is focal segmental glomerulosclerosis associated with?",
+      "back": "Segmental scarring of some glomeruli causing nephrotic syndrome; associated with HIV, heroin use, obesity, sickle cell disease, and APOL1 risk variants."
+    },
+    {
+      "front": "What characterizes membranous nephropathy?",
+      "back": "Subepithelial immune deposits with spike-and-dome basement membrane changes, granular IgG, PLA2R antibodies in primary disease, and associations with HBV, drugs, and malignancy."
+    },
+    {
+      "front": "What characterizes membranoproliferative glomerulonephritis?",
+      "back": "Mesangial hypercellularity and capillary wall double contours (tram-track) from subendothelial deposits, often linked to HCV cryoglobulinemia or complement dysregulation."
+    },
+    {
+      "front": "What is IgA nephropathy presentation?",
+      "back": "Episodic gross hematuria during or shortly after upper respiratory infection (synpharyngitic), mesangial IgA deposits, and variable progression to CKD."
+    },
+    {
+      "front": "What gene and features define Alport syndrome?",
+      "back": "Type IV collagen mutations (often COL4A5 X-linked) causing hematuria, progressive renal failure, sensorineural hearing loss, and ocular abnormalities such as anterior lenticonus."
+    },
+    {
+      "front": "How does anti-GBM disease appear on immunofluorescence?",
+      "back": "Smooth linear IgG deposition along glomerular basement membrane, with crescentic rapidly progressive glomerulonephritis and possible pulmonary hemorrhage."
+    },
+    {
+      "front": "Compare ANCA-associated vasculitides affecting kidney.",
+      "back": "Granulomatosis with polyangiitis: PR3-ANCA, sinus/lung granulomas. Microscopic polyangiitis: MPO-ANCA, no granulomas. Eosinophilic GPA: asthma, eosinophilia, MPO-ANCA in some."
+    },
+    {
+      "front": "What characterizes post-streptococcal glomerulonephritis?",
+      "back": "Nephritic syndrome 1-3 weeks after group A streptococcal infection, low C3, raised ASO, subepithelial humps on EM, and granular immune deposits."
+    },
+    {
+      "front": "What is lupus nephritis pathology?",
+      "back": "Immune complex deposition with full-house immunofluorescence (IgG, IgA, IgM, C3, C1q), wire-loop subendothelial deposits; diffuse proliferative class IV is most severe."
+    },
+    {
+      "front": "What renal lesion is classic in diabetes?",
+      "back": "Diffuse mesangial expansion and Kimmelstiel-Wilson nodules, basement membrane thickening, arteriolar hyalinosis, microalbuminuria progressing to proteinuria and CKD."
+    },
+    {
+      "front": "How is renal amyloidosis identified?",
+      "back": "Mesangial and vascular amyloid deposits causing nephrotic syndrome; Congo red staining shows apple-green birefringence under polarized light."
+    },
+    {
+      "front": "What causes acute tubular necrosis and its urine findings?",
+      "back": "Ischemia or nephrotoxins injure tubular epithelium, causing muddy brown granular casts, FENa over 2%, and phases of oliguria then polyuric recovery."
+    },
+    {
+      "front": "What characterizes acute interstitial nephritis?",
+      "back": "Drug hypersensitivity (beta-lactams, NSAIDs, PPIs) causing fever, rash, eosinophilia, sterile pyuria, white cell casts, and interstitial eosinophilic infiltrate."
+    },
+    {
+      "front": "What urine findings suggest pyelonephritis?",
+      "back": "Fever, flank pain, dysuria, pyuria, bacteriuria, and white blood cell casts indicating renal parenchymal inflammation."
+    },
+    {
+      "front": "What characterizes clear cell renal cell carcinoma?",
+      "back": "Proximal tubule origin, VHL loss on 3p, clear glycogen/lipid-rich cells, hematuria, flank mass, paraneoplastic polycythemia from EPO or hypercalcemia from PTHrP."
+    },
+    {
+      "front": "What is Wilms tumor?",
+      "back": "Childhood renal tumor from WT1-related metanephric blastema with triphasic blastemal, epithelial, and stromal elements; associated with WAGR and Beckwith-Wiedemann syndromes."
+    },
+    {
+      "front": "Compare bladder cancer types and risk factors.",
+      "back": "Urothelial carcinoma is linked to smoking and aromatic amines; squamous cell carcinoma is linked to chronic irritation from Schistosoma haematobium or long-term catheters."
+    },
+    {
+      "front": "Compare kidney stone types.",
+      "back": "Calcium oxalate: envelope crystals, hypercalciuria. Struvite: staghorn, urease organisms, alkaline urine. Uric acid: gout, radiolucent, acidic urine. Cystine: hexagonal crystals, inherited transport defect."
+    },
+    {
+      "front": "What metabolic complications occur in chronic kidney disease?",
+      "back": "Hyperkalemia, metabolic acidosis, anemia from low erythropoietin, secondary hyperparathyroidism with renal osteodystrophy, uremic pericarditis/encephalopathy, and hypertension."
+    },
+    {
+      "front": "How do prerenal AKI and ATN differ by indices?",
+      "back": "Prerenal: BUN/creatinine over 20, FENa under 1%, concentrated urine. ATN: BUN/creatinine under 15, FENa over 2%, muddy brown casts and inability to concentrate."
+    },
+    {
+      "front": "Compare ADPKD and ARPKD.",
+      "back": "Autosomal dominant PKD1/PKD2 causes adult bilateral cysts, berry aneurysms, liver cysts, hypertension; autosomal recessive disease presents in infancy with enlarged kidneys and hepatic fibrosis."
+    },
+    {
+      "front": "What causes renal artery stenosis in young women vs older adults?",
+      "back": "Fibromuscular dysplasia with string-of-beads appearance in young women; atherosclerosis at the ostium in older adults, both causing renin-mediated hypertension and ischemic atrophy."
+    },
+    {
+      "front": "What causes renal papillary necrosis?",
+      "back": "Ischemia of renal papillae in diabetes, sickle cell disease, chronic NSAID use, and severe pyelonephritis, causing hematuria, flank pain, and sloughed papillae in urine."
+    }
+  ],
+  "mcqs": [
+    {
+      "question": "A man has crushing chest pain, ST elevation in II, III and aVF, and bradycardia. Which artery is most likely occluded?",
+      "options": [
+        "Right coronary artery",
+        "Left anterior descending artery",
+        "Left circumflex artery",
+        "Left main coronary artery"
+      ],
+      "answer": 0,
+      "explanation": "Inferior MI with AV nodal ischemia most often reflects RCA occlusion in a right-dominant circulation."
+    },
+    {
+      "question": "A young athlete collapses during exertion. Autopsy shows asymmetric septal hypertrophy and myofiber disarray. Diagnosis?",
+      "options": [
+        "Dilated cardiomyopathy",
+        "Hypertrophic cardiomyopathy",
+        "Cardiac amyloidosis",
+        "Arrhythmogenic right ventricular cardiomyopathy"
+      ],
+      "answer": 1,
+      "explanation": "Sarcomere mutation disease causes septal hypertrophy, disarray, outflow obstruction, and sudden death."
+    },
+    {
+      "question": "A patient with chronic alcohol use has dilated ventricles and low ejection fraction. Most likely cardiomyopathy type?",
+      "options": [
+        "Hypertrophic cardiomyopathy",
+        "Restrictive cardiomyopathy",
+        "Dilated cardiomyopathy",
+        "Takotsubo cardiomyopathy"
+      ],
+      "answer": 2,
+      "explanation": "Alcohol is a classic cause of dilated cardiomyopathy with systolic failure."
+    },
+    {
+      "question": "Fever, new murmur, splinter hemorrhages, and painful fingertip nodules suggest which diagnosis?",
+      "options": [
+        "Rheumatic fever",
+        "Pericarditis",
+        "Libman-Sacks endocarditis",
+        "Infective endocarditis"
+      ],
+      "answer": 3,
+      "explanation": "Osler nodes and splinter hemorrhages reflect immune/embolic phenomena of infective endocarditis."
+    },
+    {
+      "question": "A person who injects drugs develops fever and a tricuspid murmur. Most likely organism?",
+      "options": [
+        "Staphylococcus aureus",
+        "Streptococcus viridans",
+        "Streptococcus gallolyticus",
+        "HACEK organisms"
+      ],
+      "answer": 0,
+      "explanation": "S. aureus commonly infects the tricuspid valve in injection drug use."
+    },
+    {
+      "question": "Migratory polyarthritis, carditis, and erythema marginatum after streptococcal pharyngitis indicate what?",
+      "options": [
+        "Infective endocarditis",
+        "Acute rheumatic fever",
+        "Systemic lupus erythematosus",
+        "Kawasaki disease"
+      ],
+      "answer": 1,
+      "explanation": "These are Jones criteria features from post-streptococcal molecular mimicry."
+    },
+    {
+      "question": "Diffuse ST elevation with PR depression and pain relieved by leaning forward indicates what?",
+      "options": [
+        "ST-elevation MI",
+        "Early repolarization only",
+        "Acute pericarditis",
+        "Pulmonary embolism"
+      ],
+      "answer": 2,
+      "explanation": "Pericarditis causes diffuse ECG changes and positional pleuritic pain."
+    },
+    {
+      "question": "Hypotension, muffled heart sounds, distended neck veins, and pulsus paradoxus indicate what?",
+      "options": [
+        "Tension pneumothorax",
+        "Massive pulmonary embolism",
+        "Constrictive pericarditis",
+        "Cardiac tamponade"
+      ],
+      "answer": 3,
+      "explanation": "Beck triad plus pulsus paradoxus reflects impaired diastolic filling from pericardial fluid."
+    },
+    {
+      "question": "A cyanotic infant has a boot-shaped heart and squats during spells. Diagnosis?",
+      "options": [
+        "Tetralogy of Fallot",
+        "Transposition of great arteries",
+        "Hypoplastic left heart",
+        "Tricuspid atresia"
+      ],
+      "answer": 0,
+      "explanation": "Squatting increases systemic resistance and reduces right-to-left shunting in tetralogy of Fallot."
+    },
+    {
+      "question": "Upper limb hypertension, weak femoral pulses, and rib notching suggest what?",
+      "options": [
+        "Patent ductus arteriosus",
+        "Coarctation of the aorta",
+        "Aortic stenosis",
+        "Takayasu arteritis"
+      ],
+      "answer": 1,
+      "explanation": "Collateral intercostal arteries cause rib notching in coarctation."
+    },
+    {
+      "question": "A pedunculated left atrial mass causing positional syncope and raised IL-6 is most likely what?",
+      "options": [
+        "Papillary fibroelastoma",
+        "Rhabdomyoma",
+        "Cardiac myxoma",
+        "Metastatic melanoma"
+      ],
+      "answer": 2,
+      "explanation": "Myxomas commonly arise in left atrium, prolapse through mitral valve, and secrete IL-6."
+    },
+    {
+      "question": "Which histologic finding is expected 2 days after MI?",
+      "options": [
+        "Dense collagen scar",
+        "Granulation tissue with many capillaries",
+        "Macrophage-rich clearance only",
+        "Neutrophilic infiltrate with coagulative necrosis"
+      ],
+      "answer": 3,
+      "explanation": "Neutrophils dominate the first 1-3 days after infarction."
+    },
+    {
+      "question": "Exertional syncope, angina, and a systolic murmur radiating to carotids suggest what?",
+      "options": [
+        "Aortic stenosis",
+        "Mitral stenosis",
+        "Aortic regurgitation",
+        "Hypertrophic cardiomyopathy only"
+      ],
+      "answer": 0,
+      "explanation": "Fixed outflow obstruction causes the classic triad and radiating murmur."
+    },
+    {
+      "question": "Left atrial enlargement, atrial fibrillation, and a diastolic rumble with opening snap suggest what?",
+      "options": [
+        "Mitral regurgitation",
+        "Mitral stenosis",
+        "Aortic stenosis",
+        "Tricuspid stenosis"
+      ],
+      "answer": 1,
+      "explanation": "Rheumatic mitral stenosis causes LA enlargement and an opening snap."
+    },
+    {
+      "question": "Wide pulse pressure and bounding pulses are most characteristic of what lesion?",
+      "options": [
+        "Mitral stenosis",
+        "Aortic stenosis",
+        "Aortic regurgitation",
+        "Pulmonary stenosis"
+      ],
+      "answer": 2,
+      "explanation": "Diastolic runoff back into LV widens pulse pressure."
+    },
+    {
+      "question": "A patient develops pericarditis 4 weeks after MI with fever and pleuritic pain. Diagnosis?",
+      "options": [
+        "Reinfarction",
+        "Ventricular aneurysm",
+        "Papillary muscle rupture",
+        "Dressler syndrome"
+      ],
+      "answer": 3,
+      "explanation": "Delayed autoimmune post-MI pericarditis is Dressler syndrome."
+    },
+    {
+      "question": "Sudden hypotension and a new holosystolic murmur 3 days after MI suggest what complication?",
+      "options": [
+        "Papillary muscle rupture",
+        "Free wall rupture",
+        "Dressler syndrome",
+        "Mural thrombus"
+      ],
+      "answer": 0,
+      "explanation": "Papillary muscle rupture causes acute severe mitral regurgitation and shock."
+    },
+    {
+      "question": "Which congenital lesion causes a continuous machine-like murmur?",
+      "options": [
+        "Ventricular septal defect",
+        "Patent ductus arteriosus",
+        "Atrial septal defect",
+        "Coarctation of aorta"
+      ],
+      "answer": 1,
+      "explanation": "PDA causes continuous left-to-right flow from aorta to pulmonary artery."
+    },
+    {
+      "question": "Fixed split second heart sound is classic for what lesion?",
+      "options": [
+        "Ventricular septal defect",
+        "Tetralogy of Fallot",
+        "Atrial septal defect",
+        "Patent ductus arteriosus"
+      ],
+      "answer": 2,
+      "explanation": "ASD causes fixed splitting from constant right-sided volume overload."
+    },
+    {
+      "question": "Which finding best supports left heart failure?",
+      "options": [
+        "Peripheral edema only",
+        "Hepatojugular reflux only",
+        "Ascites only",
+        "Orthopnea with pulmonary edema"
+      ],
+      "answer": 3,
+      "explanation": "Left failure raises pulmonary venous pressure causing orthopnea and edema."
+    },
+    {
+      "question": "Which biomarker is most specific for myocardial necrosis?",
+      "options": [
+        "Cardiac troponin I",
+        "CK-MB",
+        "Myoglobin",
+        "LDH"
+      ],
+      "answer": 0,
+      "explanation": "Troponin is the preferred sensitive and specific marker of myocyte injury."
+    },
+    {
+      "question": "Coronary vasospasm at rest with transient ST elevation is what condition?",
+      "options": [
+        "Stable angina",
+        "Prinzmetal angina",
+        "Unstable angina",
+        "Syndrome X"
+      ],
+      "answer": 1,
+      "explanation": "Variant angina results from episodic coronary spasm."
+    },
+    {
+      "question": "Which condition causes eccentric hypertrophy with chamber dilatation?",
+      "options": [
+        "Pressure overload such as aortic stenosis",
+        "Hypertrophic cardiomyopathy",
+        "Volume overload such as aortic regurgitation",
+        "Restrictive amyloidosis"
+      ],
+      "answer": 2,
+      "explanation": "Volume overload adds sarcomeres in series causing eccentric hypertrophy."
+    },
+    {
+      "question": "Which condition causes concentric hypertrophy?",
+      "options": [
+        "Mitral regurgitation",
+        "Dilated cardiomyopathy",
+        "Volume overload",
+        "Chronic hypertension"
+      ],
+      "answer": 3,
+      "explanation": "Pressure overload adds sarcomeres in parallel causing concentric wall thickening."
+    },
+    {
+      "question": "A patient with amyloidosis has stiff ventricles and low ECG voltage despite thick walls. Cardiomyopathy type?",
+      "options": [
+        "Restrictive cardiomyopathy",
+        "Dilated cardiomyopathy",
+        "Hypertrophic cardiomyopathy",
+        "Arrhythmogenic cardiomyopathy"
+      ],
+      "answer": 0,
+      "explanation": "Amyloid infiltration stiffens ventricles and reduces electrical voltage."
+    },
+    {
+      "question": "Upper lobe centriacinar emphysema in a smoker most directly results from what imbalance?",
+      "options": [
+        "Surfactant deficiency",
+        "Protease-antiprotease imbalance with alveolar wall destruction",
+        "Mucous gland hyperplasia only",
+        "Bronchial smooth muscle hypertrophy"
+      ],
+      "answer": 1,
+      "explanation": "Smoke-recruited neutrophils/macrophages release elastase destroying alveolar septa."
+    },
+    {
+      "question": "Lower lobe panacinar emphysema with early cirrhosis suggests deficiency of what?",
+      "options": [
+        "Surfactant protein B",
+        "CFTR",
+        "Alpha-1 antitrypsin",
+        "Alpha-1 antichymotrypsin only"
+      ],
+      "answer": 2,
+      "explanation": "Alpha-1 antitrypsin deficiency causes panacinar emphysema and hepatic globule accumulation."
+    },
+    {
+      "question": "Reversible wheezing, eosinophilia, and Charcot-Leyden crystals suggest what?",
+      "options": [
+        "Chronic bronchitis",
+        "Bronchiectasis",
+        "Emphysema",
+        "Asthma"
+      ],
+      "answer": 3,
+      "explanation": "Asthma is reversible obstructive disease with eosinophilic inflammation."
+    },
+    {
+      "question": "Tram-track opacities, chronic purulent sputum, and recurrent infections suggest what?",
+      "options": [
+        "Bronchiectasis",
+        "Asthma",
+        "Lobar pneumonia",
+        "Pulmonary edema"
+      ],
+      "answer": 0,
+      "explanation": "Dilated thick-walled bronchi produce tram-track shadows."
+    },
+    {
+      "question": "Rusty sputum, fever, and lobar consolidation most likely indicate infection with what?",
+      "options": [
+        "Mycoplasma pneumoniae",
+        "Streptococcus pneumoniae",
+        "Legionella pneumophila",
+        "Chlamydia psittaci"
+      ],
+      "answer": 1,
+      "explanation": "Pneumococcus classically causes lobar pneumonia with rusty sputum."
+    },
+    {
+      "question": "Cold agglutinins and interstitial pneumonia in a young adult suggest what organism?",
+      "options": [
+        "Streptococcus pneumoniae",
+        "Klebsiella pneumoniae",
+        "Mycoplasma pneumoniae",
+        "Staphylococcus aureus"
+      ],
+      "answer": 2,
+      "explanation": "Mycoplasma causes atypical pneumonia and cold autoimmune hemolysis."
+    },
+    {
+      "question": "Upper lobe cavitation with caseating granulomas suggests what?",
+      "options": [
+        "Sarcoidosis",
+        "Histoplasmosis only",
+        "Hypersensitivity pneumonitis",
+        "Reactivation tuberculosis"
+      ],
+      "answer": 3,
+      "explanation": "Secondary TB favors apices and caseous necrosis."
+    },
+    {
+      "question": "Bilateral hilar adenopathy, noncaseating granulomas, and hypercalcemia suggest what?",
+      "options": [
+        "Sarcoidosis",
+        "Tuberculosis",
+        "Berylliosis only",
+        "Lymphoma"
+      ],
+      "answer": 0,
+      "explanation": "Sarcoid granulomas produce calcitriol causing hypercalcemia."
+    },
+    {
+      "question": "Eggshell calcification of hilar nodes and upper lobe fibrosis suggest what exposure?",
+      "options": [
+        "Asbestos",
+        "Silica",
+        "Coal dust only",
+        "Beryllium"
+      ],
+      "answer": 1,
+      "explanation": "Silicosis causes upper lobe nodules and eggshell nodal calcification."
+    },
+    {
+      "question": "Ferruginous bodies and lower lobe fibrosis suggest what exposure?",
+      "options": [
+        "Silica",
+        "Coal",
+        "Asbestos",
+        "Talc only"
+      ],
+      "answer": 2,
+      "explanation": "Asbestos fibers coated with iron form ferruginous bodies."
+    },
+    {
+      "question": "Basal subpleural honeycombing and fibroblastic foci define what pattern?",
+      "options": [
+        "Organizing pneumonia",
+        "Desquamative interstitial pneumonia",
+        "Acute eosinophilic pneumonia",
+        "Usual interstitial pneumonia"
+      ],
+      "answer": 3,
+      "explanation": "UIP is the histologic pattern of idiopathic pulmonary fibrosis."
+    },
+    {
+      "question": "Hyaline membranes and diffuse alveolar damage after sepsis indicate what?",
+      "options": [
+        "ARDS",
+        "Cardiogenic edema",
+        "Asthma",
+        "Pulmonary alveolar proteinosis"
+      ],
+      "answer": 0,
+      "explanation": "ARDS reflects diffuse alveolar damage with protein-rich edema."
+    },
+    {
+      "question": "Sudden dyspnea, pleuritic pain, tachycardia, and leg swelling most suggest what?",
+      "options": [
+        "Pneumothorax",
+        "Pulmonary embolism",
+        "Myocardial infarction",
+        "Pneumonia"
+      ],
+      "answer": 1,
+      "explanation": "DVT embolizing to lungs causes acute dyspnea and pleuritic pain."
+    },
+    {
+      "question": "Central cavitary lung mass with hypercalcemia from PTHrP suggests what cancer?",
+      "options": [
+        "Adenocarcinoma",
+        "Small cell carcinoma",
+        "Squamous cell carcinoma",
+        "Carcinoid tumor"
+      ],
+      "answer": 2,
+      "explanation": "Squamous tumors cavitate and secrete PTHrP."
+    },
+    {
+      "question": "SIADH and ectopic ACTH in a smoker with central lung mass suggest what cancer?",
+      "options": [
+        "Squamous cell carcinoma",
+        "Adenocarcinoma",
+        "Mesothelioma",
+        "Small cell lung carcinoma"
+      ],
+      "answer": 3,
+      "explanation": "Small cell neuroendocrine tumors secrete ADH and ACTH."
+    },
+    {
+      "question": "Peripheral gland-forming lung tumor in a never-smoker is most likely what?",
+      "options": [
+        "Adenocarcinoma",
+        "Squamous cell carcinoma",
+        "Small cell carcinoma",
+        "Large cell carcinoma only"
+      ],
+      "answer": 0,
+      "explanation": "Adenocarcinoma is often peripheral and commonest in never-smokers."
+    },
+    {
+      "question": "Pleural tumor expressing calretinin after asbestos exposure is what?",
+      "options": [
+        "Adenocarcinoma",
+        "Malignant mesothelioma",
+        "Squamous cell carcinoma",
+        "Thymoma"
+      ],
+      "answer": 1,
+      "explanation": "Mesothelioma is asbestos-related and calretinin positive."
+    },
+    {
+      "question": "Tracheal deviation away from a hyperresonant hemithorax with hypotension indicates what?",
+      "options": [
+        "Large pleural effusion",
+        "Lobar collapse",
+        "Tension pneumothorax",
+        "Hemothorax"
+      ],
+      "answer": 2,
+      "explanation": "Tension pneumothorax shifts mediastinum and impairs venous return."
+    },
+    {
+      "question": "Thick secretions, bronchiectasis, pancreatic insufficiency, and salty sweat indicate what?",
+      "options": [
+        "Primary ciliary dyskinesia",
+        "Alpha-1 deficiency",
+        "Kartagener syndrome",
+        "Cystic fibrosis"
+      ],
+      "answer": 3,
+      "explanation": "CFTR dysfunction affects lungs, pancreas, sweat, and vas deferens."
+    },
+    {
+      "question": "Premature infant with ground-glass lungs and hyaline membranes has what?",
+      "options": [
+        "Neonatal respiratory distress syndrome",
+        "Transient tachypnea",
+        "Meconium aspiration",
+        "Bronchopulmonary dysplasia only"
+      ],
+      "answer": 0,
+      "explanation": "Surfactant deficiency causes alveolar collapse in prematurity."
+    },
+    {
+      "question": "Foul-smelling sputum and cavity with air-fluid level after aspiration suggest what?",
+      "options": [
+        "Tuberculosis",
+        "Lung abscess from anaerobes",
+        "Squamous carcinoma",
+        "Hydatid cyst"
+      ],
+      "answer": 1,
+      "explanation": "Anaerobic aspiration causes necrotizing abscess with foul sputum."
+    },
+    {
+      "question": "Which pleural fluid pattern indicates exudate?",
+      "options": [
+        "Low protein and low LDH",
+        "Transudative hydrostatic fluid",
+        "High protein and high LDH",
+        "Low specific gravity only"
+      ],
+      "answer": 2,
+      "explanation": "Inflammatory effusions have high protein/LDH by Light criteria."
+    },
+    {
+      "question": "Right ventricular hypertrophy from chronic lung disease is called what?",
+      "options": [
+        "Left heart failure",
+        "Restrictive cardiomyopathy",
+        "Constrictive pericarditis",
+        "Cor pulmonale"
+      ],
+      "answer": 3,
+      "explanation": "Cor pulmonale is right heart failure secondary to pulmonary hypertension from lung disease."
+    },
+    {
+      "question": "Which hepatitis virus requires HBV for replication?",
+      "options": [
+        "Hepatitis D",
+        "Hepatitis A",
+        "Hepatitis C",
+        "Hepatitis E"
+      ],
+      "answer": 0,
+      "explanation": "HDV is defective and needs HBsAg envelope."
+    },
+    {
+      "question": "Ground-glass hepatocytes filled with surface antigen indicate chronic infection with what?",
+      "options": [
+        "Hepatitis C virus",
+        "Hepatitis B virus",
+        "Hepatitis A virus",
+        "Cytomegalovirus"
+      ],
+      "answer": 1,
+      "explanation": "HBsAg accumulates in hepatocyte cytoplasm in chronic HBV."
+    },
+    {
+      "question": "Mallory-Denk bodies, ballooning, and neutrophils in zone 3 suggest what?",
+      "options": [
+        "Viral hepatitis",
+        "Autoimmune hepatitis",
+        "Alcoholic hepatitis",
+        "Ischemic hepatitis only"
+      ],
+      "answer": 2,
+      "explanation": "Alcoholic steatohepatitis shows ballooning, Mallory bodies, and neutrophils."
+    },
+    {
+      "question": "Esophageal varices, splenomegaly, and ascites in cirrhosis result mainly from what?",
+      "options": [
+        "Hypoalbuminemia only",
+        "Hepatic artery thrombosis",
+        "Biliary obstruction",
+        "Portal hypertension"
+      ],
+      "answer": 3,
+      "explanation": "Portal hypertension causes portosystemic collaterals, splenomegaly, and ascites."
+    },
+    {
+      "question": "Raised alpha-fetoprotein and a liver mass in HBV cirrhosis suggest what?",
+      "options": [
+        "Hepatocellular carcinoma",
+        "Cholangiocarcinoma",
+        "Hepatic adenoma",
+        "Focal nodular hyperplasia"
+      ],
+      "answer": 0,
+      "explanation": "HCC commonly arises in HBV-related cirrhosis and may raise AFP."
+    },
+    {
+      "question": "Middle-aged woman with pruritus, raised alkaline phosphatase, and antimitochondrial antibodies has what?",
+      "options": [
+        "Primary sclerosing cholangitis",
+        "Primary biliary cholangitis",
+        "Autoimmune hepatitis",
+        "Choledocholithiasis"
+      ],
+      "answer": 1,
+      "explanation": "PBC destroys small intrahepatic ducts and is AMA positive."
+    },
+    {
+      "question": "Man with ulcerative colitis and beaded bile duct strictures has what?",
+      "options": [
+        "Primary biliary cholangitis",
+        "Caroli disease",
+        "Primary sclerosing cholangitis",
+        "Biliary atresia"
+      ],
+      "answer": 2,
+      "explanation": "PSC is associated with UC and multifocal biliary strictures."
+    },
+    {
+      "question": "Bronze diabetes, cirrhosis, and arthropathy suggest accumulation of what?",
+      "options": [
+        "Copper",
+        "Glycogen",
+        "Amyloid",
+        "Iron"
+      ],
+      "answer": 3,
+      "explanation": "Hemochromatosis causes iron deposition in liver, pancreas, skin, joints, and heart."
+    },
+    {
+      "question": "Kayser-Fleischer rings, low ceruloplasmin, and basal ganglia disease suggest what?",
+      "options": [
+        "Wilson disease",
+        "Hemochromatosis",
+        "Alpha-1 deficiency",
+        "Gilbert syndrome"
+      ],
+      "answer": 0,
+      "explanation": "Copper accumulation affects liver, cornea, and basal ganglia."
+    },
+    {
+      "question": "Painful hepatomegaly, ascites, and hepatic vein thrombosis indicate what?",
+      "options": [
+        "Portal vein thrombosis",
+        "Budd-Chiari syndrome",
+        "Constrictive pericarditis",
+        "Hepatic artery aneurysm"
+      ],
+      "answer": 1,
+      "explanation": "Hepatic venous outflow obstruction causes congestion and ascites."
+    },
+    {
+      "question": "Centrilobular necrosis after overdose, treated with N-acetylcysteine, is due to what drug?",
+      "options": [
+        "Aspirin",
+        "Isoniazid",
+        "Acetaminophen",
+        "Valproate"
+      ],
+      "answer": 2,
+      "explanation": "NAPQI depletes glutathione; NAC is antidote."
+    },
+    {
+      "question": "Child with viral illness given aspirin develops encephalopathy and microvesicular steatosis. Diagnosis?",
+      "options": [
+        "Acetaminophen toxicity",
+        "Wilson disease",
+        "Acute fatty liver of pregnancy",
+        "Reye syndrome"
+      ],
+      "answer": 3,
+      "explanation": "Reye syndrome is mitochondrial dysfunction after aspirin in viral illness."
+    },
+    {
+      "question": "Fever, jaundice, and right upper quadrant pain indicate what biliary condition?",
+      "options": [
+        "Acute cholangitis",
+        "Acute cholecystitis",
+        "Choledocholithiasis only",
+        "Biliary colic"
+      ],
+      "answer": 0,
+      "explanation": "Charcot triad suggests infected obstructed bile duct."
+    },
+    {
+      "question": "Interface hepatitis with plasma cells and anti-smooth muscle antibodies suggests what?",
+      "options": [
+        "Viral hepatitis",
+        "Autoimmune hepatitis",
+        "Alcoholic hepatitis",
+        "Drug-induced cholestasis"
+      ],
+      "answer": 1,
+      "explanation": "Autoimmune hepatitis shows interface activity and autoantibodies."
+    },
+    {
+      "question": "Anchovy-paste liver abscess material is associated with what organism?",
+      "options": [
+        "Echinococcus granulosus",
+        "Ascaris lumbricoides",
+        "Entamoeba histolytica",
+        "Fasciola hepatica"
+      ],
+      "answer": 2,
+      "explanation": "Amebic abscess contains necrotic brown material."
+    },
+    {
+      "question": "Hydatid cyst with eggshell calcification is caused by what organism?",
+      "options": [
+        "Entamoeba histolytica",
+        "Schistosoma mansoni",
+        "Clonorchis sinensis",
+        "Echinococcus granulosus"
+      ],
+      "answer": 3,
+      "explanation": "Echinococcus causes cystic hydatid disease, often in liver."
+    },
+    {
+      "question": "Unconjugated hyperbilirubinemia worsened by fasting/stress with normal liver enzymes suggests what?",
+      "options": [
+        "Gilbert syndrome",
+        "Dubin-Johnson syndrome",
+        "Rotor syndrome",
+        "Biliary obstruction"
+      ],
+      "answer": 0,
+      "explanation": "Reduced UGT activity causes mild unconjugated hyperbilirubinemia."
+    },
+    {
+      "question": "Black liver pigment with conjugated hyperbilirubinemia suggests what syndrome?",
+      "options": [
+        "Gilbert syndrome",
+        "Dubin-Johnson syndrome",
+        "Crigler-Najjar type I",
+        "Rotor syndrome"
+      ],
+      "answer": 1,
+      "explanation": "Defective canalicular excretion causes pigment accumulation."
+    },
+    {
+      "question": "Asterixis, confusion, and raised ammonia in cirrhosis indicate what?",
+      "options": [
+        "Uremia",
+        "Hypoglycemia only",
+        "Hepatic encephalopathy",
+        "Wernicke encephalopathy"
+      ],
+      "answer": 2,
+      "explanation": "Failure to clear ammonia causes encephalopathy and asterixis."
+    },
+    {
+      "question": "Young patient without cirrhosis has HCC with lamellar fibrous bands. Variant?",
+      "options": [
+        "Conventional HCC",
+        "Hepatoblastoma",
+        "Cholangiocarcinoma",
+        "Fibrolamellar HCC"
+      ],
+      "answer": 3,
+      "explanation": "Fibrolamellar HCC occurs in young noncirrhotic patients."
+    },
+    {
+      "question": "Neonate with conjugated jaundice, pale stools, and dark urine most likely has what?",
+      "options": [
+        "Biliary atresia",
+        "Physiologic jaundice",
+        "Breast milk jaundice",
+        "Gilbert syndrome"
+      ],
+      "answer": 0,
+      "explanation": "Obliterated extrahepatic ducts cause obstructive neonatal jaundice."
+    },
+    {
+      "question": "Which liver zone is most susceptible to ischemic injury?",
+      "options": [
+        "Zone 1 periportal",
+        "Zone 3 centrilobular",
+        "Zone 2 midzonal",
+        "Capsular zone"
+      ],
+      "answer": 1,
+      "explanation": "Zone 3 receives least oxygenated blood."
+    },
+    {
+      "question": "Hepatocellular carcinoma risk from aflatoxin involves mutation in what gene commonly?",
+      "options": [
+        "APC",
+        "KRAS",
+        "TP53",
+        "BRAF"
+      ],
+      "answer": 2,
+      "explanation": "Aflatoxin causes characteristic TP53 mutation."
+    },
+    {
+      "question": "Spider angiomas and gynecomastia in cirrhosis mainly reflect what?",
+      "options": [
+        "Increased testosterone production",
+        "Portal vein thrombosis",
+        "Vitamin K deficiency",
+        "Impaired estrogen metabolism"
+      ],
+      "answer": 3,
+      "explanation": "Chronic liver failure alters sex hormone metabolism."
+    },
+    {
+      "question": "Child with nephrotic syndrome, normal light microscopy, and foot process effacement has what?",
+      "options": [
+        "Minimal change disease",
+        "FSGS",
+        "Membranous nephropathy",
+        "IgA nephropathy"
+      ],
+      "answer": 0,
+      "explanation": "Minimal change disease is commonest nephrotic cause in children."
+    },
+    {
+      "question": "Nephrotic syndrome with subepithelial deposits and spike-and-dome pattern indicates what?",
+      "options": [
+        "Minimal change disease",
+        "Membranous nephropathy",
+        "Diabetic nephropathy",
+        "Amyloidosis"
+      ],
+      "answer": 1,
+      "explanation": "Membranous disease has subepithelial immune deposits."
+    },
+    {
+      "question": "Gross hematuria during an upper respiratory infection with mesangial IgA indicates what?",
+      "options": [
+        "Post-streptococcal GN",
+        "Alport syndrome",
+        "IgA nephropathy",
+        "Thin basement membrane disease"
+      ],
+      "answer": 2,
+      "explanation": "Synpharyngitic hematuria is classic for IgA nephropathy."
+    },
+    {
+      "question": "Hematuria, hearing loss, and anterior lenticonus suggest what?",
+      "options": [
+        "Goodpasture syndrome",
+        "IgA nephropathy",
+        "Fabry disease",
+        "Alport syndrome"
+      ],
+      "answer": 3,
+      "explanation": "Type IV collagen defect affects kidney, ear, and eye."
+    },
+    {
+      "question": "Linear IgG along GBM with hemoptysis and crescentic GN indicates what?",
+      "options": [
+        "Anti-GBM disease",
+        "ANCA vasculitis",
+        "Lupus nephritis",
+        "IgA nephropathy"
+      ],
+      "answer": 0,
+      "explanation": "Goodpasture syndrome shows linear anti-GBM staining."
+    },
+    {
+      "question": "PR3-ANCA, sinusitis, lung nodules, and pauci-immune crescentic GN indicate what?",
+      "options": [
+        "Microscopic polyangiitis",
+        "Granulomatosis with polyangiitis",
+        "Eosinophilic GPA",
+        "Goodpasture syndrome"
+      ],
+      "answer": 1,
+      "explanation": "GPA combines upper airway, lung, and kidney vasculitis with PR3-ANCA."
+    },
+    {
+      "question": "Nephritic syndrome, low C3, and subepithelial humps after pharyngitis indicate what?",
+      "options": [
+        "IgA nephropathy",
+        "Membranous nephropathy",
+        "Post-streptococcal glomerulonephritis",
+        "Lupus nephritis"
+      ],
+      "answer": 2,
+      "explanation": "PSGN follows streptococcal infection with humps and low complement."
+    },
+    {
+      "question": "Full-house immunofluorescence and wire-loop deposits indicate what renal disease?",
+      "options": [
+        "IgA nephropathy",
+        "Diabetic nephropathy",
+        "FSGS",
+        "Lupus nephritis"
+      ],
+      "answer": 3,
+      "explanation": "Lupus shows all immunoglobulins and complement components."
+    },
+    {
+      "question": "Kimmelstiel-Wilson nodules and microalbuminuria indicate what?",
+      "options": [
+        "Diabetic nephropathy",
+        "Hypertensive nephrosclerosis",
+        "Amyloidosis",
+        "Membranous nephropathy"
+      ],
+      "answer": 0,
+      "explanation": "Diabetes causes mesangial nodules and basement membrane thickening."
+    },
+    {
+      "question": "Muddy brown casts, FENa over 2%, and recent hypotension indicate what?",
+      "options": [
+        "Prerenal azotemia",
+        "Acute tubular necrosis",
+        "Glomerulonephritis",
+        "Interstitial nephritis"
+      ],
+      "answer": 1,
+      "explanation": "ATN causes tubular epithelial injury and granular casts."
+    },
+    {
+      "question": "Fever, rash, eosinophilia, and white cell casts after a new drug indicate what?",
+      "options": [
+        "Pyelonephritis",
+        "ATN",
+        "Acute interstitial nephritis",
+        "Glomerulonephritis"
+      ],
+      "answer": 2,
+      "explanation": "Drug hypersensitivity causes interstitial inflammation with eosinophils."
+    },
+    {
+      "question": "Fever, flank pain, dysuria, and white blood cell casts indicate what?",
+      "options": [
+        "Cystitis",
+        "Glomerulonephritis",
+        "Prostatitis",
+        "Acute pyelonephritis"
+      ],
+      "answer": 3,
+      "explanation": "WBC casts localize inflammation to renal parenchyma."
+    },
+    {
+      "question": "Clear cells, VHL loss, hematuria, and polycythemia suggest what tumor?",
+      "options": [
+        "Clear cell renal cell carcinoma",
+        "Papillary RCC",
+        "Chromophobe RCC",
+        "Oncocytoma"
+      ],
+      "answer": 0,
+      "explanation": "VHL loss stabilizes HIF and increases EPO/VEGF."
+    },
+    {
+      "question": "Childhood triphasic renal tumor associated with WT1 is what?",
+      "options": [
+        "Neuroblastoma",
+        "Wilms tumor",
+        "Clear cell sarcoma",
+        "Renal medullary carcinoma"
+      ],
+      "answer": 1,
+      "explanation": "Wilms tumor has blastemal, epithelial, and stromal elements."
+    },
+    {
+      "question": "Squamous bladder cancer in a patient with schistosomiasis is linked to which species?",
+      "options": [
+        "Schistosoma mansoni",
+        "Schistosoma japonicum",
+        "Schistosoma haematobium",
+        "Schistosoma intercalatum"
+      ],
+      "answer": 2,
+      "explanation": "S. haematobium infects bladder and predisposes to squamous carcinoma."
+    },
+    {
+      "question": "Staghorn calculus with alkaline urine and urease-producing bacteria is composed of what?",
+      "options": [
+        "Calcium oxalate",
+        "Uric acid",
+        "Cystine",
+        "Struvite"
+      ],
+      "answer": 3,
+      "explanation": "Struvite forms in alkaline urine from urease organisms such as Proteus."
+    },
+    {
+      "question": "Hexagonal urinary crystals and recurrent stones in a child suggest what stone type?",
+      "options": [
+        "Cystine",
+        "Calcium phosphate",
+        "Struvite",
+        "Uric acid"
+      ],
+      "answer": 0,
+      "explanation": "Cystinuria causes hexagonal cystine crystals."
+    },
+    {
+      "question": "Radiolucent stones in gout with acidic urine are composed of what?",
+      "options": [
+        "Calcium oxalate",
+        "Uric acid",
+        "Struvite",
+        "Cystine"
+      ],
+      "answer": 1,
+      "explanation": "Uric acid stones are radiolucent and form in acidic urine."
+    },
+    {
+      "question": "Anemia, hyperkalemia, metabolic acidosis, and secondary hyperparathyroidism indicate what?",
+      "options": [
+        "Acute prerenal failure only",
+        "Nephrotic syndrome",
+        "Chronic kidney disease",
+        "Renal tubular acidosis type 1 only"
+      ],
+      "answer": 2,
+      "explanation": "CKD causes loss of EPO, acid excretion, potassium handling, and vitamin D activation."
+    },
+    {
+      "question": "BUN/creatinine over 20 and FENa under 1% in dehydration indicate what?",
+      "options": [
+        "Acute tubular necrosis",
+        "Glomerulonephritis",
+        "Obstructive uropathy",
+        "Prerenal azotemia"
+      ],
+      "answer": 3,
+      "explanation": "Intact tubules avidly reabsorb sodium and urea in prerenal states."
+    },
+    {
+      "question": "Adult bilateral renal cysts, liver cysts, and berry aneurysm risk indicate what?",
+      "options": [
+        "Autosomal dominant polycystic kidney disease",
+        "Autosomal recessive PKD",
+        "Simple cysts",
+        "Medullary sponge kidney"
+      ],
+      "answer": 0,
+      "explanation": "ADPKD is associated with intracranial aneurysms and liver cysts."
+    },
+    {
+      "question": "String-of-beads renal artery in a young woman with hypertension indicates what?",
+      "options": [
+        "Atherosclerosis",
+        "Fibromuscular dysplasia",
+        "Takayasu arteritis",
+        "Renal vein thrombosis"
+      ],
+      "answer": 1,
+      "explanation": "FMD causes medial fibroplasia with beaded appearance."
+    },
+    {
+      "question": "Nephrotic syndrome with Congo red apple-green birefringence in glomeruli indicates what?",
+      "options": [
+        "Diabetic nephropathy",
+        "Membranous nephropathy",
+        "Renal amyloidosis",
+        "FSGS"
+      ],
+      "answer": 2,
+      "explanation": "Amyloid deposits show characteristic Congo red birefringence."
+    },
+    {
+      "question": "Tram-track double contours and HCV cryoglobulinemia suggest what GN pattern?",
+      "options": [
+        "Minimal change disease",
+        "IgA nephropathy",
+        "Membranous nephropathy",
+        "Membranoproliferative glomerulonephritis"
+      ],
+      "answer": 3,
+      "explanation": "MPGN shows capillary wall remodeling and subendothelial deposits."
+    },
+    {
+      "question": "Segmental glomerular scarring with nephrotic syndrome in HIV infection suggests what?",
+      "options": [
+        "Focal segmental glomerulosclerosis",
+        "Minimal change disease",
+        "Membranous nephropathy",
+        "Diabetic nephropathy"
+      ],
+      "answer": 0,
+      "explanation": "HIV-associated nephropathy is a collapsing FSGS variant."
+    },
+    {
+      "question": "Envelope-shaped urinary crystals with hypercalciuria suggest what stone type?",
+      "options": [
+        "Struvite",
+        "Calcium oxalate",
+        "Uric acid",
+        "Cystine"
+      ],
+      "answer": 1,
+      "explanation": "Calcium oxalate stones commonly show envelope/dumbbell crystals."
+    },
+    {
+      "question": "Which finding best distinguishes nephrotic from nephritic syndrome?",
+      "options": [
+        "Hematuria with red cell casts",
+        "Hypertension with oliguria",
+        "Proteinuria over 3.5 g/day with hypoalbuminemia and edema",
+        "Raised creatinine alone"
+      ],
+      "answer": 2,
+      "explanation": "Heavy proteinuria and hypoalbuminemia define nephrotic syndrome."
+    },
+    {
+      "question": "Papillary necrosis with hematuria in diabetes and chronic NSAID use reflects injury to what structure?",
+      "options": [
+        "Glomerular tuft only",
+        "Renal capsule",
+        "Ureteric urothelium",
+        "Renal papillae"
+      ],
+      "answer": 3,
+      "explanation": "Ischemic necrosis of papillae causes sloughing, hematuria, and obstruction."
+    }
+  ]
+}

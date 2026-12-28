@@ -1,0 +1,1508 @@
+{
+  "subject": "Pharmacology",
+  "topic": "Antimicrobials, CNS and endocrine pharmacology",
+  "flashcards": [
+    {
+      "front": "How do beta-lactam antibiotics kill bacteria?",
+      "back": "They bind penicillin-binding proteins and inhibit peptidoglycan transpeptidation (cross-linking), weakening the cell wall and causing bactericidal lysis."
+    },
+    {
+      "front": "Which drug class is first-line for serious MRSA infection, and what is its target?",
+      "back": "Vancomycin (a glycopeptide) binds D-Ala-D-Ala termini of peptidoglycan precursors, preventing cell-wall synthesis."
+    },
+    {
+      "front": "What mainly determines cross-reactivity between penicillins and cephalosporins?",
+      "back": "Similarity of R1 side chains, not merely the shared beta-lactam ring; identical/similar side chains carry the highest cross-reactivity risk."
+    },
+    {
+      "front": "Aminoglycosides: mechanism and two classic toxicities?",
+      "back": "Irreversibly bind the 30S ribosomal subunit, causing misreading and bactericidal killing; nephrotoxicity and ototoxicity (vestibular/cochlear)."
+    },
+    {
+      "front": "Macrolides: mechanism and key adverse effects?",
+      "back": "Bind 50S subunit and block translocation; GI upset, QT prolongation, cholestatic hepatitis, and CYP3A4 inhibition (especially erythromycin/clarithromycin)."
+    },
+    {
+      "front": "Tetracyclines: mechanism and major contraindications/cautions?",
+      "back": "Bind 30S subunit and block aminoacyl-tRNA attachment; avoid in pregnancy/young children (teeth/bone), photosensitivity, and chelation by Ca2+/Fe2+/antacids reduces absorption."
+    },
+    {
+      "front": "Fluoroquinolones: mechanism and boxed-warning toxicities?",
+      "back": "Inhibit DNA gyrase (topoisomerase II) and topoisomerase IV; tendinitis/tendon rupture, peripheral neuropathy, CNS effects, QT prolongation, and aortic aneurysm/dissection risk."
+    },
+    {
+      "front": "How do trimethoprim and sulfamethoxazole act synergistically?",
+      "back": "Sulfamethoxazole inhibits dihydropteroate synthase and trimethoprim inhibits dihydrofolate reductase, sequentially blocking bacterial folate synthesis."
+    },
+    {
+      "front": "Metronidazole: spectrum, mechanism, and notable interactions?",
+      "back": "Active against anaerobes and protozoa via toxic free radicals damaging DNA; disulfiram-like reaction with alcohol and potentiation of warfarin."
+    },
+    {
+      "front": "Vancomycin infusion reaction vs true allergy?",
+      "back": "Rapid infusion causes histamine-mediated 'red man' flushing/pruritus; slowing infusion and antihistamines help. Monitor for nephrotoxicity and ototoxicity."
+    },
+    {
+      "front": "Linezolid: mechanism and important toxicities?",
+      "back": "Oxazolidinone binding 50S initiation complex; thrombocytopenia/myelosuppression, peripheral/optic neuropathy with prolonged use, and MAO inhibition causing serotonin syndrome with serotonergic drugs."
+    },
+    {
+      "front": "Why is daptomycin not used for pneumonia?",
+      "back": "Pulmonary surfactant inactivates daptomycin. It depolarizes Gram-positive membranes; monitor creatine kinase for myopathy/rhabdomyolysis."
+    },
+    {
+      "front": "Polymyxins (colistin/polymyxin B): mechanism and toxicity?",
+      "back": "Cationic peptides disrupt Gram-negative outer membranes; major toxicities are nephrotoxicity and neurotoxicity."
+    },
+    {
+      "front": "Carbapenems: spectrum and two cautions?",
+      "back": "Very broad beta-lactams including Pseudomonas and anaerobes (ertapenem lacks Pseudomonas); seizure risk (highest imipenem) and they markedly lower valproic acid levels."
+    },
+    {
+      "front": "Ceftriaxone: notable pharmacologic quirks?",
+      "back": "Biliary excretion, can cause biliary sludging; displaces bilirubin in neonates and can precipitate with calcium-containing IV solutions in neonates."
+    },
+    {
+      "front": "Cefepime: generation and key coverage?",
+      "back": "Fourth-generation cephalosporin with strong Pseudomonas and Gram-negative coverage plus Gram-positive activity; neurotoxicity risk in renal impairment."
+    },
+    {
+      "front": "Aztreonam: spectrum and allergy point?",
+      "back": "Monobactam active only against aerobic Gram-negative bacteria including Pseudomonas; generally safe in penicillin allergy except cross-reactivity with ceftazidime due to shared side chain."
+    },
+    {
+      "front": "What does clavulanate add to amoxicillin?",
+      "back": "Clavulanate inhibits many beta-lactamases, extending amoxicillin to beta-lactamase-producing Staphylococcus aureus (MSSA), Haemophilus, Moraxella, and anaerobes."
+    },
+    {
+      "front": "Piperacillin-tazobactam: characteristic coverage?",
+      "back": "Antipseudomonal penicillin plus beta-lactamase inhibitor; covers Pseudomonas, many Enterobacterales, streptococci, MSSA, and anaerobes."
+    },
+    {
+      "front": "Isoniazid: mechanism, toxicity, and prevention?",
+      "back": "Inhibits mycolic acid synthesis in Mycobacterium tuberculosis; hepatotoxicity and pyridoxine-deficiency peripheral neuropathy—give vitamin B6 to at-risk patients."
+    },
+    {
+      "front": "Rifampin: mechanism and classic effects?",
+      "back": "Inhibits bacterial DNA-dependent RNA polymerase; orange-red body fluids and potent CYP induction causing many drug interactions; hepatotoxicity."
+    },
+    {
+      "front": "Pyrazinamide: where it works and adverse effects?",
+      "back": "Active against TB in acidic intracellular environments; hepatotoxicity and hyperuricemia/gout."
+    },
+    {
+      "front": "Ethambutol: mechanism and hallmark toxicity?",
+      "back": "Inhibits arabinosyl transferase in mycobacterial cell-wall synthesis; dose-related optic neuritis with reduced acuity and red-green color blindness."
+    },
+    {
+      "front": "Amphotericin B: mechanism and toxicities?",
+      "back": "Binds ergosterol and forms membrane pores; infusion reactions, nephrotoxicity, hypokalemia, and hypomagnesemia—lipid formulations are less nephrotoxic."
+    },
+    {
+      "front": "Azole antifungals: mechanism and interactions?",
+      "back": "Inhibit lanosterol 14-alpha-demethylase, reducing ergosterol synthesis; CYP inhibition (especially itraconazole/ketoconazole) and QT prolongation."
+    },
+    {
+      "front": "Echinocandins (caspofungin): mechanism and spectrum gap?",
+      "back": "Inhibit beta-1,3-glucan synthesis in fungal cell walls; active against Candida and Aspergillus but not Cryptococcus or Mucorales."
+    },
+    {
+      "front": "Terbinafine: mechanism and main use?",
+      "back": "Inhibits squalene epoxidase, blocking ergosterol synthesis; first-line oral therapy for dermatophyte onychomycosis, with hepatotoxicity and taste disturbance."
+    },
+    {
+      "front": "Acyclovir: activation, mechanism, and renal caution?",
+      "back": "Phosphorylated first by viral thymidine kinase, then inhibits viral DNA polymerase and terminates chains; crystal nephropathy/neurotoxicity—hydrate and dose-adjust in renal impairment."
+    },
+    {
+      "front": "Ganciclovir: main use and dose-limiting toxicity?",
+      "back": "CMV treatment/prophylaxis; myelosuppression (neutropenia/thrombocytopenia) and renal toxicity; valganciclovir is its oral prodrug."
+    },
+    {
+      "front": "Oseltamivir: mechanism and timing?",
+      "back": "Neuraminidase inhibitor preventing influenza virion release; greatest benefit when started within 48 hours, but treat hospitalized/severe cases even later."
+    },
+    {
+      "front": "Tenofovir disoproxil: class, mechanism, toxicities?",
+      "back": "Nucleotide reverse-transcriptase inhibitor for HIV/hepatitis B; renal tubular dysfunction and decreased bone mineral density."
+    },
+    {
+      "front": "Dolutegravir: class and absorption interaction?",
+      "back": "HIV integrase strand-transfer inhibitor; polyvalent cations (Ca2+, Fe2+, Mg2+, Al3+) chelate it and reduce absorption—separate dosing."
+    },
+    {
+      "front": "Why is ritonavir used as a pharmacokinetic booster?",
+      "back": "Potent CYP3A4 inhibition raises levels of co-administered HIV protease inhibitors (and some other antivirals), allowing lower/less frequent dosing."
+    },
+    {
+      "front": "Chloroquine: antimalarial mechanism and chronic toxicity?",
+      "back": "Concentrates in parasite food vacuole and prevents heme detoxification/polymerization; retinopathy with cumulative dose, QT prolongation, and hemolysis in G6PD deficiency risk."
+    },
+    {
+      "front": "Artemisinin derivatives: role in malaria?",
+      "back": "Rapidly parasiticidal drugs; IV artesunate is preferred for severe malaria, followed by a complete oral artemisinin-based combination course."
+    },
+    {
+      "front": "Albendazole: mechanism and uses?",
+      "back": "Binds helminth beta-tubulin, blocking microtubule polymerization; used for many nematodes and tissue cestode infections such as neurocysticercosis/hydatid disease (with specialist care)."
+    },
+    {
+      "front": "Praziquantel: mechanism and main indication?",
+      "back": "Increases calcium permeability in trematode/cestode tegument causing paralysis; drug of choice for schistosomiasis."
+    },
+    {
+      "front": "Ivermectin: mechanism and key indications?",
+      "back": "Opens glutamate-gated chloride channels in invertebrates causing paralysis; Strongyloides and onchocerciasis. Caution with high Loa loa burden (encephalopathy)."
+    },
+    {
+      "front": "Clindamycin: mechanism, strengths, and major risk?",
+      "back": "Binds 50S subunit; excellent anaerobe/Gram-positive coverage and suppresses toxin production; high risk of Clostridioides difficile diarrhea."
+    },
+    {
+      "front": "Nitrofurantoin: where it works and where it does not?",
+      "back": "Concentrates in urine for uncomplicated cystitis only—not pyelonephritis/bacteremia. Risks include pulmonary fibrosis, hepatotoxicity, neuropathy; avoid with significantly reduced renal function."
+    },
+    {
+      "front": "Benzodiazepines: mechanism and reversal agent?",
+      "back": "Positive allosteric modulators of GABA-A receptors increasing frequency of chloride-channel opening; flumazenil reverses but can precipitate seizures in dependence/TCA overdose."
+    },
+    {
+      "front": "Barbiturates vs benzodiazepines at GABA-A receptors?",
+      "back": "Barbiturates increase duration of chloride-channel opening and at high doses directly open channels; narrower therapeutic index, respiratory depression, CYP induction, no specific antidote."
+    },
+    {
+      "front": "Zolpidem: receptor selectivity and caution?",
+      "back": "Preferentially agonizes GABA-A receptors containing alpha-1 subunits (BZ1), aiding sleep onset; complex sleep behaviors and next-day impairment can occur."
+    },
+    {
+      "front": "Phenytoin: mechanism, kinetics, and chronic toxicities?",
+      "back": "Use-dependent voltage-gated sodium-channel blockade; zero-order/saturable kinetics. Gingival hyperplasia, hirsutism, folate deficiency/megaloblastic anemia, osteomalacia, teratogenicity."
+    },
+    {
+      "front": "Carbamazepine: uses and adverse effects?",
+      "back": "Sodium-channel blocker for focal seizures and trigeminal neuralgia; SIADH/hyponatremia, aplastic anemia/agranulocytosis, Stevens-Johnson syndrome (HLA-B*15:02), autoinduction of CYP enzymes."
+    },
+    {
+      "front": "Valproic acid: spectrum and major toxicities?",
+      "back": "Broad-spectrum antiseizure drug (sodium channels, GABA, T-type calcium); hepatotoxicity, pancreatitis, thrombocytopenia, weight gain, and neural-tube defects—avoid in pregnancy when possible."
+    },
+    {
+      "front": "Lamotrigine: mechanism and titration warning?",
+      "back": "Blocks voltage-gated sodium channels and reduces glutamate release; serious rash/Stevens-Johnson risk requires slow titration, especially with valproate."
+    },
+    {
+      "front": "Levetiracetam: target and common adverse effects?",
+      "back": "Binds synaptic vesicle protein SV2A; somnolence, dizziness, and behavioral irritability/aggression; renally cleared."
+    },
+    {
+      "front": "Ethosuximide: indication and mechanism?",
+      "back": "First-line for childhood absence seizures; blocks thalamic T-type calcium channels."
+    },
+    {
+      "front": "Gabapentin/pregabalin: mechanism and uses?",
+      "back": "Bind alpha-2-delta subunit of voltage-gated calcium channels reducing excitatory transmitter release; neuropathic pain, postherpetic neuralgia, adjunct seizures. Sedation/ataxia and misuse potential."
+    },
+    {
+      "front": "Topiramate: adverse effects to remember?",
+      "back": "Cognitive slowing/word-finding difficulty, weight loss, paresthesias, metabolic acidosis and calcium-phosphate kidney stones from carbonic anhydrase inhibition."
+    },
+    {
+      "front": "SSRIs: mechanism and key adverse effects?",
+      "back": "Block serotonin transporter; sexual dysfunction, GI upset, SIADH/hyponatremia, increased bleeding risk, discontinuation syndrome, and serotonin syndrome with interacting drugs."
+    },
+    {
+      "front": "Venlafaxine: dose-related adverse effect?",
+      "back": "SNRI; dose-dependent sustained hypertension from noradrenergic effects, plus prominent discontinuation symptoms if stopped abruptly."
+    },
+    {
+      "front": "Tricyclic antidepressants: toxicity and treatment of cardiac effects?",
+      "back": "NE/5-HT reuptake blockade plus anticholinergic, antihistamine, alpha-1 blockade; overdose causes wide QRS/arrhythmias treated with sodium bicarbonate."
+    },
+    {
+      "front": "MAO inhibitors: classic dangerous interaction?",
+      "back": "Tyramine-rich foods cause hypertensive crisis because intestinal/hepatic MAO-A cannot break down tyramine; serotonergic drugs can cause serotonin syndrome. Washout periods are essential."
+    },
+    {
+      "front": "Bupropion: mechanism, uses, contraindications?",
+      "back": "Norepinephrine-dopamine reuptake inhibitor for depression and smoking cessation; lowers seizure threshold—avoid in seizure disorders and eating disorders. Minimal sexual dysfunction/weight gain."
+    },
+    {
+      "front": "Mirtazapine: mechanism and characteristic effects?",
+      "back": "Alpha-2 autoreceptor/heteroreceptor antagonist plus 5-HT2/5-HT3 and H1 blockade; sedation and increased appetite/weight gain, useful when insomnia/poor appetite coexist."
+    },
+    {
+      "front": "Lithium: therapeutic monitoring and toxicities?",
+      "back": "Narrow therapeutic index; tremor, nephrogenic diabetes insipidus, hypothyroidism, hyperparathyroidism/hypercalcemia, Ebstein anomaly. Thiazides, NSAIDs, ACE inhibitors, dehydration raise levels."
+    },
+    {
+      "front": "Haloperidol: mechanism and major adverse effects?",
+      "back": "Potent D2 antagonism; extrapyramidal symptoms, hyperprolactinemia, QT prolongation/torsades, and neuroleptic malignant syndrome."
+    },
+    {
+      "front": "Clozapine: indication and boxed toxicities?",
+      "back": "Treatment-resistant schizophrenia and suicidality in schizophrenia; agranulocytosis (requires ANC monitoring), seizures, myocarditis, orthostasis, metabolic effects, severe constipation."
+    },
+    {
+      "front": "Risperidone: adverse effect especially prominent?",
+      "back": "D2/5-HT2A antagonism; dose-dependent EPS and marked hyperprolactinemia, plus metabolic effects and orthostasis."
+    },
+    {
+      "front": "Olanzapine: principal long-term concern?",
+      "back": "Atypical antipsychotic with high metabolic risk: weight gain, hyperglycemia/diabetes, dyslipidemia; also sedation and anticholinergic effects."
+    },
+    {
+      "front": "Aripiprazole: distinguishing mechanism and adverse effect?",
+      "back": "Dopamine D2 partial agonist (also 5-HT1A partial agonist, 5-HT2A antagonist); akathisia and impulse-control disorders, relatively low metabolic/prolactin effects."
+    },
+    {
+      "front": "Why combine levodopa with carbidopa in Parkinson disease?",
+      "back": "Carbidopa inhibits peripheral DOPA decarboxylase, increasing levodopa delivery to brain and reducing peripheral nausea/hypotension; it does not cross the blood-brain barrier appreciably."
+    },
+    {
+      "front": "Pramipexole/ropinirole: class and adverse effects?",
+      "back": "Non-ergot D2/D3 dopamine agonists; somnolence/sleep attacks, orthostasis, hallucinations, and impulse-control disorders (gambling, hypersexuality, shopping)."
+    },
+    {
+      "front": "Selegiline/rasagiline: mechanism in Parkinson disease?",
+      "back": "Selective MAO-B inhibitors reduce dopamine breakdown in brain; adjuncts to levodopa. Watch serotonergic interactions and, at higher/nonselective doses, tyramine effects."
+    },
+    {
+      "front": "Donepezil: mechanism and adverse effects?",
+      "back": "Acetylcholinesterase inhibitor for Alzheimer dementia; nausea/diarrhea, bradycardia/syncope, vivid dreams, muscle cramps."
+    },
+    {
+      "front": "Memantine: mechanism and stage of Alzheimer disease?",
+      "back": "NMDA-receptor antagonist reducing glutamate excitotoxicity; used in moderate-to-severe Alzheimer disease. Dizziness/confusion possible."
+    },
+    {
+      "front": "Opioids: mu-receptor effects and antidote?",
+      "back": "Analgesia, respiratory depression, miosis, constipation, nausea, euphoria; naloxone reverses overdose but may precipitate withdrawal and has shorter duration than many opioids."
+    },
+    {
+      "front": "Sumatriptan: mechanism and contraindications?",
+      "back": "5-HT1B/1D agonist causing cranial vasoconstriction and inhibiting trigeminal neuropeptide release; avoid in ischemic heart disease, prior stroke, uncontrolled hypertension, hemiplegic migraine."
+    },
+    {
+      "front": "Rapid-acting vs basal insulin examples?",
+      "back": "Lispro/aspart/glulisine: rapid onset for meals/correction. Glargine/detemir/degludec: long-acting basal insulins with relatively peakless profiles (degludec longest)."
+    },
+    {
+      "front": "Metformin: mechanism, benefits, and cautions?",
+      "back": "Decreases hepatic glucose production and improves insulin sensitivity; weight-neutral, low hypoglycemia alone. GI upset, vitamin B12 deficiency, rare lactic acidosis—caution/stop in acute illness or severe renal impairment."
+    },
+    {
+      "front": "Sulfonylureas: mechanism and risks?",
+      "back": "Close pancreatic beta-cell K-ATP channels, triggering insulin release independent of glucose; hypoglycemia (especially glyburide in older/renal impairment) and weight gain."
+    },
+    {
+      "front": "GLP-1 receptor agonists: effects and warnings?",
+      "back": "Glucose-dependent insulin secretion, glucagon suppression, delayed gastric emptying, satiety/weight loss. Nausea/vomiting, pancreatitis risk, gastroparesis caution, boxed warning for thyroid C-cell tumors in rodents—avoid with medullary thyroid cancer/MEN2 history."
+    },
+    {
+      "front": "SGLT2 inhibitors: mechanism, benefits, adverse effects?",
+      "back": "Block proximal-tubule glucose reabsorption causing glucosuria; cardiorenal benefits in type 2 diabetes/HF/CKD. Genital mycotic infections, volume depletion, euglycemic ketoacidosis."
+    },
+    {
+      "front": "DPP-4 inhibitors (sitagliptin): profile?",
+      "back": "Prevent incretin breakdown, modest A1C lowering, weight-neutral and low hypoglycemia risk alone; dose-adjust in renal impairment (except linagliptin)."
+    },
+    {
+      "front": "Pioglitazone: mechanism and adverse effects?",
+      "back": "PPAR-gamma agonist improving insulin sensitivity; fluid retention/heart-failure exacerbation, weight gain, bone fractures, possible bladder-cancer signal."
+    },
+    {
+      "front": "Levothyroxine: administration pearls?",
+      "back": "Synthetic T4 taken on an empty stomach consistently; iron, calcium, bile-acid resins, and food impair absorption—separate by several hours. Excess causes thyrotoxicosis/osteoporosis/atrial fibrillation."
+    },
+    {
+      "front": "Methimazole vs propylthiouracil (PTU) in hyperthyroidism?",
+      "back": "Both inhibit thyroid peroxidase. Methimazole preferred generally (once daily, less hepatotoxic) but teratogenic in first trimester; PTU preferred in first trimester and thyroid storm (also blocks T4-to-T3 conversion) but risks severe hepatotoxicity."
+    },
+    {
+      "front": "Thionamide warning symptom requiring urgent CBC?",
+      "back": "Fever or sore throat may signal agranulocytosis; stop drug and check absolute neutrophil count urgently."
+    },
+    {
+      "front": "Beta-blockers in thyroid storm: why propranolol/esmolol?",
+      "back": "Control adrenergic symptoms/tachycardia; high-dose propranolol also inhibits peripheral T4-to-T3 conversion. Esmolol is short-acting/titratable."
+    },
+    {
+      "front": "Glucocorticoids: major adverse effects of chronic use?",
+      "back": "Hyperglycemia, hypertension, central obesity, osteoporosis, avascular necrosis, cataracts/glaucoma, infection, mood/sleep disturbance, adrenal suppression—taper after prolonged therapy."
+    },
+    {
+      "front": "Fludrocortisone: primary action and uses?",
+      "back": "Potent mineralocorticoid causing renal sodium/water retention and potassium excretion; primary adrenal insufficiency and some orthostatic hypotension. Hypertension, edema, hypokalemia."
+    },
+    {
+      "front": "Ketoconazole endocrine use?",
+      "back": "Inhibits adrenal/gonadal steroid synthesis and can treat Cushing syndrome; hepatotoxicity, QT prolongation, gynecomastia, and many CYP interactions limit use."
+    },
+    {
+      "front": "Spironolactone: mechanism and adverse effects?",
+      "back": "Aldosterone-receptor antagonist (also androgen-receptor blockade); hyperkalemia, gynecomastia/breast tenderness, menstrual irregularities. Used in heart failure, resistant hypertension, hyperaldosteronism, acne/hirsutism."
+    },
+    {
+      "front": "Desmopressin: mechanism and risks?",
+      "back": "V2-receptor agonist increasing collecting-duct water reabsorption; central diabetes insipidus, nocturia, von Willebrand disease/hemophilia A. Hyponatremia/water intoxication."
+    },
+    {
+      "front": "Octreotide: mechanism and indications?",
+      "back": "Somatostatin analog suppressing GH and GI/pancreatic hormones; acromegaly, carcinoid syndrome, VIPoma, variceal bleeding adjunct. Gallstones, GI upset, glucose dysregulation."
+    },
+    {
+      "front": "Cabergoline/bromocriptine: mechanism and main endocrine use?",
+      "back": "Dopamine D2 agonists suppress prolactin; prolactinoma and hyperprolactinemia. Nausea, orthostasis, impulse-control disorders; cabergoline generally better tolerated."
+    },
+    {
+      "front": "Somatropin: what it is and cautions?",
+      "back": "Recombinant human growth hormone for GH deficiency and selected short-stature conditions; intracranial hypertension, slipped capital femoral epiphysis, glucose intolerance, edema/arthralgia."
+    },
+    {
+      "front": "Combined estrogen-progestin contraceptives: major risks/contraindications?",
+      "back": "Venous thromboembolism, stroke/MI risk especially with smoking over age 35, hypertension, migraine with aura; avoid with prior VTE, estrogen-sensitive cancer, severe liver disease."
+    },
+    {
+      "front": "Mifepristone plus misoprostol: mechanisms?",
+      "back": "Mifepristone antagonizes progesterone receptors; misoprostol (prostaglandin E1 analog) causes uterine contractions/cervical ripening. Used for medication abortion and miscarriage management."
+    },
+    {
+      "front": "Oxytocin: action and adverse effects?",
+      "back": "Stimulates uterine contractions and milk ejection; uterine hyperstimulation/fetal distress, hypotension with rapid IV bolus, and antidiuretic effect causing hyponatremia with prolonged high-dose infusion."
+    },
+    {
+      "front": "Bisphosphonates: mechanism and administration/adverse effects?",
+      "back": "Inhibit osteoclast farnesyl pyrophosphate synthase; oral agents require upright posture with plain water and remaining upright to prevent esophagitis. Osteonecrosis of jaw and atypical femoral fractures are rare long-term risks."
+    },
+    {
+      "front": "Denosumab: mechanism and key cautions?",
+      "back": "Monoclonal antibody against RANKL blocking osteoclast formation; hypocalcemia (correct calcium/vitamin D first), infection/skin reactions, and rebound vertebral fractures if doses are delayed/stopped without follow-on therapy."
+    },
+    {
+      "front": "Teriparatide: paradoxical PTH effect?",
+      "back": "Intermittent PTH analog is anabolic, stimulating osteoblast bone formation in severe osteoporosis (limited duration); hypercalcemia and theoretical osteosarcoma risk—avoid with prior skeletal radiation/Paget disease."
+    },
+    {
+      "front": "Cinacalcet: mechanism and indication?",
+      "back": "Calcimimetic activating calcium-sensing receptor on parathyroid glands, lowering PTH/calcium; secondary hyperparathyroidism on dialysis and hypercalcemia in parathyroid carcinoma. Hypocalcemia, nausea."
+    },
+    {
+      "front": "Calcitriol: what it is and monitoring?",
+      "back": "Active vitamin D (1,25-dihydroxyvitamin D) increasing intestinal calcium/phosphate absorption; hypoparathyroidism and CKD-mineral bone disorder. Hypercalcemia/hyperphosphatemia require monitoring."
+    },
+    {
+      "front": "Finasteride/dutasteride: mechanism and cautions?",
+      "back": "5-alpha-reductase inhibitors reducing dihydrotestosterone; BPH and male-pattern hair loss. Sexual dysfunction, reduced PSA (~50%), teratogenic to male fetus—pregnant people should not handle crushed tablets."
+    },
+    {
+      "front": "Tamsulosin: mechanism and adverse effects?",
+      "back": "Alpha-1A-selective blocker relaxing prostate/bladder-neck smooth muscle in BPH; orthostasis/dizziness, ejaculatory dysfunction, intraoperative floppy-iris syndrome."
+    },
+    {
+      "front": "Raloxifene: mechanism and trade-offs?",
+      "back": "Selective estrogen-receptor modulator with estrogen-agonist effects on bone and antagonist effects in breast/uterus; reduces vertebral fractures and invasive breast-cancer risk but increases venous thromboembolism and hot flashes."
+    }
+  ],
+  "mcqs": [
+    {
+      "question": "A patient with MSSA bacteremia develops a rash on nafcillin. Which agent is most appropriate if the reaction was mild and non-anaphylactic?",
+      "options": [
+        "Vancomycin as mandatory therapy for all beta-lactam rashes",
+        "Aztreonam",
+        "Metronidazole",
+        "Cefazolin"
+      ],
+      "answer": 3,
+      "explanation": "Cefazolin is preferred for MSSA and is often tolerated after mild penicillin rash; vancomycin is inferior for MSSA."
+    },
+    {
+      "question": "Which antibiotic requires dose adjustment and monitoring primarily because of nephrotoxicity and ototoxicity, and is given once daily for Gram-negative sepsis?",
+      "options": [
+        "Gentamicin",
+        "Azithromycin",
+        "Doxycycline",
+        "Clindamycin"
+      ],
+      "answer": 0,
+      "explanation": "Aminoglycosides cause nephrotoxicity/ototoxicity and exhibit concentration-dependent killing."
+    },
+    {
+      "question": "A traveler taking doxycycline for malaria prophylaxis develops a severe sunburn. This is best explained by:",
+      "options": [
+        "Chelation of calcium in skin",
+        "Inhibition of melanin synthesis",
+        "Photosensitivity from tetracyclines",
+        "Mast-cell degranulation"
+      ],
+      "answer": 2,
+      "explanation": "Tetracyclines, especially doxycycline, commonly cause photosensitivity."
+    },
+    {
+      "question": "An older adult on ciprofloxacin develops Achilles tendon pain. What is the best action?",
+      "options": [
+        "Continue and add a statin",
+        "Switch to levofloxacin",
+        "Stop the fluoroquinolone and avoid strenuous tendon loading",
+        "Increase dose to shorten course"
+      ],
+      "answer": 2,
+      "explanation": "Fluoroquinolones increase tendinitis/tendon-rupture risk; stop at first signs."
+    },
+    {
+      "question": "Which pair correctly matches drug and ribosomal target?",
+      "options": [
+        "Aminoglycoside - 50S peptidyl transferase",
+        "Linezolid - 50S initiation complex",
+        "Tetracycline - 50S translocation",
+        "Macrolide - 30S decoding site"
+      ],
+      "answer": 1,
+      "explanation": "Linezolid binds the 50S subunit and prevents formation of a functional initiation complex."
+    },
+    {
+      "question": "A patient on warfarin starts TMP-SMX and INR rises sharply. A major mechanism is:",
+      "options": [
+        "Induction of warfarin clearance",
+        "CYP2C9 inhibition and reduced vitamin K-producing gut flora",
+        "Direct thrombin inhibition by TMP-SMX",
+        "Increased clotting-factor synthesis"
+      ],
+      "answer": 1,
+      "explanation": "TMP-SMX potentiates warfarin through CYP2C9 inhibition and gut-flora effects."
+    },
+    {
+      "question": "Which drug is contraindicated for MRSA pneumonia despite in vitro susceptibility?",
+      "options": [
+        "Linezolid",
+        "Daptomycin",
+        "Vancomycin",
+        "Ceftaroline"
+      ],
+      "answer": 1,
+      "explanation": "Daptomycin is inactivated by pulmonary surfactant."
+    },
+    {
+      "question": "A patient receiving vancomycin develops flushing of face/neck during a rapid infusion, without hypotension or wheeze. Best management?",
+      "options": [
+        "Permanently label anaphylaxis and give epinephrine",
+        "Slow the infusion and give an antihistamine",
+        "Switch to oral vancomycin for bacteremia",
+        "Add a beta-blocker"
+      ],
+      "answer": 1,
+      "explanation": "This is red man syndrome from histamine release, managed by slower infusion/antihistamine."
+    },
+    {
+      "question": "Which cephalosporin has reliable activity against Pseudomonas aeruginosa?",
+      "options": [
+        "Cefazolin",
+        "Cefepime",
+        "Cephalexin",
+        "Ceftriaxone"
+      ],
+      "answer": 1,
+      "explanation": "Cefepime (and ceftazidime) are antipseudomonal cephalosporins; ceftriaxone is not reliable for Pseudomonas."
+    },
+    {
+      "question": "A neonate with hyperbilirubinemia should avoid which antibiotic because it displaces bilirubin from albumin?",
+      "options": [
+        "Ceftriaxone",
+        "Ampicillin",
+        "Gentamicin",
+        "Acyclovir"
+      ],
+      "answer": 0,
+      "explanation": "Ceftriaxone can displace bilirubin and precipitate with calcium in neonates."
+    },
+    {
+      "question": "Which TB drug most characteristically causes red-green color blindness?",
+      "options": [
+        "Isoniazid",
+        "Ethambutol",
+        "Rifampin",
+        "Pyrazinamide"
+      ],
+      "answer": 1,
+      "explanation": "Ethambutol causes optic neuritis with impaired red-green discrimination."
+    },
+    {
+      "question": "A TB patient on rifampin becomes pregnant despite oral contraceptives. The likely reason is:",
+      "options": [
+        "Rifampin directly stimulates ovulation",
+        "CYP induction increasing contraceptive hormone metabolism",
+        "Rifampin blocks estrogen receptors",
+        "Rifampin increases GI absorption of hormones"
+      ],
+      "answer": 1,
+      "explanation": "Rifampin is a potent enzyme inducer and reduces hormonal contraceptive efficacy."
+    },
+    {
+      "question": "Which antifungal is first-line for invasive mucormycosis?",
+      "options": [
+        "Fluconazole",
+        "Caspofungin",
+        "Liposomal amphotericin B",
+        "Terbinafine"
+      ],
+      "answer": 2,
+      "explanation": "Mucorales are resistant to azoles like fluconazole and echinocandins; amphotericin B is preferred initially."
+    },
+    {
+      "question": "A transplant patient on tacrolimus starts voriconazole and tacrolimus levels soar. Why?",
+      "options": [
+        "Azole inhibition of CYP3A4",
+        "Voriconazole induces tacrolimus absorption transporters",
+        "Tacrolimus inhibits voriconazole excretion only",
+        "Increased renal clearance of tacrolimus"
+      ],
+      "answer": 0,
+      "explanation": "Azoles inhibit CYP enzymes, raising calcineurin-inhibitor levels."
+    },
+    {
+      "question": "Which antiviral requires viral thymidine kinase for initial activation?",
+      "options": [
+        "Oseltamivir",
+        "Tenofovir",
+        "Dolutegravir",
+        "Acyclovir"
+      ],
+      "answer": 3,
+      "explanation": "Acyclovir is first phosphorylated by HSV/VZV thymidine kinase."
+    },
+    {
+      "question": "CMV retinitis in advanced HIV is treated with which drug, limited by neutropenia?",
+      "options": [
+        "Acyclovir",
+        "Foscarnet as first choice in all cases",
+        "Ganciclovir",
+        "Ribavirin"
+      ],
+      "answer": 2,
+      "explanation": "Ganciclovir is active against CMV and commonly causes myelosuppression."
+    },
+    {
+      "question": "Which HIV drug class blocks integration of viral DNA into the host genome?",
+      "options": [
+        "Protease inhibitors",
+        "Nucleoside reverse-transcriptase inhibitors",
+        "Integrase strand-transfer inhibitors",
+        "Entry inhibitors"
+      ],
+      "answer": 2,
+      "explanation": "Integrase inhibitors such as dolutegravir block strand transfer."
+    },
+    {
+      "question": "A patient taking dolutegravir also takes calcium/iron supplements at the same time, risking virologic failure because of:",
+      "options": [
+        "CYP induction by calcium",
+        "Increased renal excretion",
+        "Chelation reducing dolutegravir absorption",
+        "Protein-binding displacement"
+      ],
+      "answer": 2,
+      "explanation": "Polyvalent cations chelate integrase inhibitors; separate administration."
+    },
+    {
+      "question": "Severe falciparum malaria with coma should initially receive:",
+      "options": [
+        "IV artesunate",
+        "Oral chloroquine",
+        "Oral primaquine alone",
+        "IV quinidine as preferred over artesunate"
+      ],
+      "answer": 0,
+      "explanation": "IV artesunate is preferred for severe malaria due to faster parasite clearance and lower mortality."
+    },
+    {
+      "question": "Which drug eradicates hypnozoites in Plasmodium vivax/ovale malaria after G6PD testing?",
+      "options": [
+        "Chloroquine alone",
+        "Artemether alone",
+        "Primaquine (or tafenoquine)",
+        "Doxycycline alone"
+      ],
+      "answer": 2,
+      "explanation": "Primaquine/tafenoquine provide radical cure of liver hypnozoites; hemolysis risk in G6PD deficiency."
+    },
+    {
+      "question": "Neurocysticercosis treatment typically combines albendazole with:",
+      "options": [
+        "Corticosteroids (and antiseizure therapy)",
+        "Praziquantel alone without steroids",
+        "Ivermectin",
+        "Metronidazole"
+      ],
+      "answer": 0,
+      "explanation": "Steroids blunt inflammation from dying cysts; specialist management and eye exam are needed."
+    },
+    {
+      "question": "Schistosomiasis is treated primarily with:",
+      "options": [
+        "Praziquantel",
+        "Albendazole",
+        "Ivermectin",
+        "Diethylcarbamazine"
+      ],
+      "answer": 0,
+      "explanation": "Praziquantel is effective against Schistosoma species."
+    },
+    {
+      "question": "Strongyloides hyperinfection in an immunosuppressed patient is treated with:",
+      "options": [
+        "Ivermectin",
+        "Praziquantel",
+        "Mebendazole as sole preferred therapy",
+        "Chloroquine"
+      ],
+      "answer": 0,
+      "explanation": "Ivermectin is drug of choice for strongyloidiasis."
+    },
+    {
+      "question": "A patient develops watery diarrhea after clindamycin. The most concerning pathogen is:",
+      "options": [
+        "Clostridioides difficile",
+        "Campylobacter jejuni",
+        "Entamoeba histolytica",
+        "Giardia lamblia"
+      ],
+      "answer": 0,
+      "explanation": "Clindamycin is a classic precipitant of C. difficile infection."
+    },
+    {
+      "question": "Which antibiotic is appropriate for uncomplicated cystitis but NOT pyelonephritis?",
+      "options": [
+        "Nitrofurantoin",
+        "Ceftriaxone",
+        "Ciprofloxacin",
+        "TMP-SMX"
+      ],
+      "answer": 0,
+      "explanation": "Nitrofurantoin achieves urinary but not tissue/blood levels."
+    },
+    {
+      "question": "Group A streptococcal pharyngitis first-line therapy in a non-allergic patient is:",
+      "options": [
+        "Azithromycin for everyone",
+        "Ciprofloxacin",
+        "Doxycycline",
+        "Penicillin V or amoxicillin"
+      ],
+      "answer": 3,
+      "explanation": "Beta-lactams remain first-line for GAS pharyngitis; resistance has not emerged."
+    },
+    {
+      "question": "Which drug is added to beta-lactams to cover MRSA in severe community-acquired pneumonia when risk factors are present?",
+      "options": [
+        "Aztreonam",
+        "Metronidazole",
+        "Colistin",
+        "Vancomycin or linezolid"
+      ],
+      "answer": 3,
+      "explanation": "MRSA coverage uses vancomycin or linezolid."
+    },
+    {
+      "question": "Anaerobic lung abscess/aspiration with poor dentition: which drug has excellent anaerobic coverage but high C. difficile risk?",
+      "options": [
+        "Clindamycin",
+        "Azithromycin",
+        "Cefazolin",
+        "Gentamicin"
+      ],
+      "answer": 0,
+      "explanation": "Clindamycin covers anaerobes well but predisposes to C. difficile."
+    },
+    {
+      "question": "Which agent inhibits bacterial protein synthesis by binding 50S and is used for atypical pneumonia and chlamydia?",
+      "options": [
+        "Ciprofloxacin",
+        "Azithromycin",
+        "Doxycycline is the only option",
+        "Amoxicillin"
+      ],
+      "answer": 1,
+      "explanation": "Macrolides cover atypical organisms; doxycycline is also used, but azithromycin fits the 50S description."
+    },
+    {
+      "question": "A child with Rocky Mountain spotted fever should receive which drug promptly despite age?",
+      "options": [
+        "Chloramphenicol as preferred",
+        "Amoxicillin",
+        "Doxycycline",
+        "Wait for serology before treating"
+      ],
+      "answer": 2,
+      "explanation": "Doxycycline is treatment of choice for RMSF in all ages; delay increases mortality."
+    },
+    {
+      "question": "Which beta-lactam is uniquely active against MRSA among cephalosporins?",
+      "options": [
+        "Ceftaroline",
+        "Cefepime",
+        "Ceftazidime",
+        "Cefuroxime"
+      ],
+      "answer": 0,
+      "explanation": "Ceftaroline binds PBP2a and covers MRSA."
+    },
+    {
+      "question": "Carbapenem therapy can precipitate seizures in a patient whose epilepsy is controlled on:",
+      "options": [
+        "Levetiracetam",
+        "Valproic acid",
+        "Lamotrigine",
+        "Gabapentin"
+      ],
+      "answer": 1,
+      "explanation": "Carbapenems markedly reduce valproate concentrations."
+    },
+    {
+      "question": "Which drug is used orally for C. difficile infection as a non-absorbed glycopeptide?",
+      "options": [
+        "Oral vancomycin",
+        "IV vancomycin",
+        "Oral daptomycin",
+        "IV metronidazole as preferred"
+      ],
+      "answer": 0,
+      "explanation": "Oral vancomycin acts luminally; IV vancomycin does not reach the colon lumen adequately."
+    },
+    {
+      "question": "Influenza A/B treatment within 48 hours in an outpatient: which drug inhibits neuraminidase?",
+      "options": [
+        "Acyclovir",
+        "Amantadine as preferred",
+        "Oseltamivir",
+        "Ribavirin"
+      ],
+      "answer": 2,
+      "explanation": "Oseltamivir blocks neuraminidase-mediated virion release."
+    },
+    {
+      "question": "Which hepatitis B drug is also an HIV NRTI and can cause renal/bone toxicity?",
+      "options": [
+        "Tenofovir disoproxil fumarate",
+        "Entecavir",
+        "Interferon alfa",
+        "Sofosbuvir"
+      ],
+      "answer": 0,
+      "explanation": "Tenofovir DF is used for HBV/HIV and affects kidney/bone."
+    },
+    {
+      "question": "A patient on isoniazid develops burning feet. The best preventive/treatment vitamin is:",
+      "options": [
+        "Thiamine",
+        "Pyridoxine (vitamin B6)",
+        "Vitamin B12",
+        "Folate"
+      ],
+      "answer": 1,
+      "explanation": "INH depletes pyridoxine, causing peripheral neuropathy."
+    },
+    {
+      "question": "Which drug causes orange discoloration of urine and tears?",
+      "options": [
+        "Ethambutol",
+        "Pyrazinamide",
+        "Rifampin",
+        "Streptomycin"
+      ],
+      "answer": 2,
+      "explanation": "Rifampin colors body fluids orange-red."
+    },
+    {
+      "question": "First-line therapy for latent TB in many patients is a rifamycin-based regimen mainly because it offers:",
+      "options": [
+        "Shorter duration and higher completion rates",
+        "No drug interactions",
+        "No hepatotoxicity risk",
+        "Activity against all drug-resistant TB"
+      ],
+      "answer": 0,
+      "explanation": "Short-course rifamycin regimens improve completion vs prolonged isoniazid."
+    },
+    {
+      "question": "Which antifungal inhibits beta-glucan synthesis?",
+      "options": [
+        "Fluconazole",
+        "Amphotericin B",
+        "Micafungin",
+        "Flucytosine"
+      ],
+      "answer": 2,
+      "explanation": "Echinocandins inhibit beta-1,3-glucan synthase."
+    },
+    {
+      "question": "Cryptococcal meningitis induction therapy classically uses:",
+      "options": [
+        "Fluconazole alone for induction",
+        "Caspofungin",
+        "Terbinafine",
+        "Amphotericin B plus flucytosine"
+      ],
+      "answer": 3,
+      "explanation": "Amphotericin B + flucytosine is preferred induction, followed by fluconazole consolidation."
+    },
+    {
+      "question": "A patient overdoses on a benzodiazepine alone. Which antagonist can reverse sedation but risks seizures in dependence?",
+      "options": [
+        "Naloxone",
+        "Physostigmine",
+        "Atropine",
+        "Flumazenil"
+      ],
+      "answer": 3,
+      "explanation": "Flumazenil antagonizes the benzodiazepine site on GABA-A receptors."
+    },
+    {
+      "question": "Which antiseizure drug shows saturable (zero-order) kinetics, so small dose increases can cause large level rises?",
+      "options": [
+        "Levetiracetam",
+        "Phenytoin",
+        "Gabapentin",
+        "Ethosuximide"
+      ],
+      "answer": 1,
+      "explanation": "Phenytoin metabolism saturates within the therapeutic range."
+    },
+    {
+      "question": "A pregnant patient should avoid valproate when possible mainly due to:",
+      "options": [
+        "Neural-tube defects and neurodevelopmental effects",
+        "Gingival hyperplasia",
+        "Optic neuritis",
+        "Tendon rupture"
+      ],
+      "answer": 0,
+      "explanation": "Valproate is highly teratogenic."
+    },
+    {
+      "question": "Childhood absence seizures with 3-Hz spike-and-wave are treated first-line with:",
+      "options": [
+        "Phenytoin",
+        "Carbamazepine",
+        "Gabapentin",
+        "Ethosuximide"
+      ],
+      "answer": 3,
+      "explanation": "Ethosuximide blocks T-type calcium channels; phenytoin/carbamazepine can worsen absence seizures."
+    },
+    {
+      "question": "Which drug is first-line for trigeminal neuralgia?",
+      "options": [
+        "Sumatriptan",
+        "Carbamazepine",
+        "Donepezil",
+        "Haloperidol"
+      ],
+      "answer": 1,
+      "explanation": "Carbamazepine is classic first-line therapy for trigeminal neuralgia."
+    },
+    {
+      "question": "Lamotrigine rash risk is increased by co-administration with:",
+      "options": [
+        "Carbamazepine",
+        "Phenytoin",
+        "Rifampin",
+        "Valproic acid"
+      ],
+      "answer": 3,
+      "explanation": "Valproate inhibits lamotrigine glucuronidation, raising levels; slower titration is required."
+    },
+    {
+      "question": "Which antidepressant is least likely to cause sexual dysfunction and weight gain but can cause seizures in bulimia?",
+      "options": [
+        "Paroxetine",
+        "Mirtazapine",
+        "Amitriptyline",
+        "Bupropion"
+      ],
+      "answer": 3,
+      "explanation": "Bupropion is activating, weight-neutral, and contraindicated in eating disorders due to seizure risk."
+    },
+    {
+      "question": "A patient on an SSRI starts linezolid and develops agitation, hyperthermia, clonus, and diarrhea. Diagnosis?",
+      "options": [
+        "Neuroleptic malignant syndrome",
+        "Anticholinergic toxicity",
+        "Lithium toxicity",
+        "Serotonin syndrome"
+      ],
+      "answer": 3,
+      "explanation": "Linezolid is an MAO inhibitor; combined with SSRIs it can precipitate serotonin syndrome."
+    },
+    {
+      "question": "TCA overdose with wide QRS and hypotension is treated with:",
+      "options": [
+        "Flumazenil",
+        "Sodium bicarbonate",
+        "Physostigmine as first-line",
+        "Beta-blocker"
+      ],
+      "answer": 1,
+      "explanation": "Sodium bicarbonate overcomes sodium-channel blockade and alkalinizes serum."
+    },
+    {
+      "question": "Which mood stabilizer requires monitoring of renal function, thyroid function, and serum levels?",
+      "options": [
+        "Lamotrigine",
+        "Valproate only",
+        "Carbamazepine only",
+        "Lithium"
+      ],
+      "answer": 3,
+      "explanation": "Lithium affects kidney/thyroid and has a narrow therapeutic index."
+    },
+    {
+      "question": "A patient on haloperidol develops fever, lead-pipe rigidity, confusion, and elevated CK. Most likely diagnosis?",
+      "options": [
+        "Serotonin syndrome",
+        "Malignant hyperthermia from haloperidol",
+        "Anticholinergic delirium",
+        "Neuroleptic malignant syndrome"
+      ],
+      "answer": 3,
+      "explanation": "NMS follows dopamine blockade with rigidity, hyperthermia, autonomic instability, elevated CK."
+    },
+    {
+      "question": "Treatment-resistant schizophrenia after two adequate antipsychotic trials: which drug is indicated?",
+      "options": [
+        "Aripiprazole",
+        "Haloperidol",
+        "Clozapine",
+        "Risperidone"
+      ],
+      "answer": 2,
+      "explanation": "Clozapine is uniquely effective for treatment-resistant schizophrenia."
+    },
+    {
+      "question": "Which antipsychotic most commonly causes hyperprolactinemia with galactorrhea?",
+      "options": [
+        "Aripiprazole",
+        "Quetiapine",
+        "Clozapine",
+        "Risperidone"
+      ],
+      "answer": 3,
+      "explanation": "Risperidone strongly raises prolactin."
+    },
+    {
+      "question": "Parkinson patient develops compulsive gambling on pramipexole. This adverse effect is:",
+      "options": [
+        "Anticholinergic toxicity",
+        "Serotonin syndrome",
+        "Tardive dyskinesia",
+        "Impulse-control disorder from dopamine agonists"
+      ],
+      "answer": 3,
+      "explanation": "D2/D3 agonists can cause impulse-control disorders."
+    },
+    {
+      "question": "Levodopa-induced dyskinesias are best explained by:",
+      "options": [
+        "Peripheral decarboxylase inhibition",
+        "Pulsatile dopaminergic stimulation and disease progression with chronic therapy",
+        "Acetylcholine excess only",
+        "MAO-B inhibition"
+      ],
+      "answer": 1,
+      "explanation": "Long-term levodopa plus nigral loss leads to motor fluctuations/dyskinesias."
+    },
+    {
+      "question": "Which drug class improves Alzheimer cognition by increasing synaptic acetylcholine?",
+      "options": [
+        "NMDA agonists",
+        "Dopamine agonists",
+        "Cholinesterase inhibitors",
+        "MAO inhibitors"
+      ],
+      "answer": 2,
+      "explanation": "Donepezil/rivastigmine/galantamine inhibit acetylcholinesterase."
+    },
+    {
+      "question": "Opioid overdose triad is:",
+      "options": [
+        "Mydriasis, hyperthermia, rigidity",
+        "Bradycardia, bronchospasm, diarrhea",
+        "Respiratory depression, miosis, decreased consciousness",
+        "Hypertension, tremor, mydriasis"
+      ],
+      "answer": 2,
+      "explanation": "Mu agonism causes respiratory depression and pinpoint pupils."
+    },
+    {
+      "question": "Which migraine drug is contraindicated after myocardial infarction?",
+      "options": [
+        "Sumatriptan",
+        "Acetaminophen",
+        "Metoclopramide",
+        "Propranolol for prevention"
+      ],
+      "answer": 0,
+      "explanation": "Triptans cause vasoconstriction and are avoided in ischemic heart disease."
+    },
+    {
+      "question": "Status epilepticus initial treatment is:",
+      "options": [
+        "Oral phenytoin",
+        "IV valproate as first drug before benzodiazepine",
+        "IV lorazepam (or IM midazolam if no IV access)",
+        "Observation for 30 minutes"
+      ],
+      "answer": 2,
+      "explanation": "Benzodiazepines are first-line to terminate status epilepticus."
+    },
+    {
+      "question": "Which drug is used for alcohol withdrawal to prevent seizures/delirium tremens?",
+      "options": [
+        "Haloperidol alone",
+        "Benzodiazepine such as lorazepam/chlordiazepoxide",
+        "Naltrexone",
+        "Disulfiram"
+      ],
+      "answer": 1,
+      "explanation": "Benzodiazepines substitute for alcohol at GABA-A receptors and are tapered."
+    },
+    {
+      "question": "Naltrexone for alcohol/opioid use disorder works by:",
+      "options": [
+        "Mu-opioid receptor antagonism",
+        "GABA-A agonism",
+        "Dopamine reuptake inhibition",
+        "Aldehyde dehydrogenase inhibition"
+      ],
+      "answer": 0,
+      "explanation": "Naltrexone blocks opioid reward; avoid if opioids needed or in acute hepatitis/liver failure."
+    },
+    {
+      "question": "Disulfiram causes aversion to alcohol by inhibiting:",
+      "options": [
+        "Alcohol dehydrogenase",
+        "MAO-A",
+        "Aldehyde dehydrogenase",
+        "CYP2E1 only"
+      ],
+      "answer": 2,
+      "explanation": "Acetaldehyde accumulates, causing flushing, nausea, hypotension."
+    },
+    {
+      "question": "Which SSRI is notorious for discontinuation syndrome due to short half-life and active metabolite absence?",
+      "options": [
+        "Fluoxetine",
+        "Sertraline",
+        "Citalopram",
+        "Paroxetine"
+      ],
+      "answer": 3,
+      "explanation": "Paroxetine (and venlafaxine) commonly cause discontinuation symptoms; fluoxetine's long half-life self-tapers."
+    },
+    {
+      "question": "MAOI plus aged cheese causing hypertensive crisis is due to excess:",
+      "options": [
+        "Serotonin",
+        "Dopamine in gut only",
+        "Histamine",
+        "Tyramine displacing norepinephrine"
+      ],
+      "answer": 3,
+      "explanation": "Tyramine releases norepinephrine when MAO-A is inhibited."
+    },
+    {
+      "question": "A patient on lithium starts a thiazide diuretic and develops coarse tremor, ataxia, confusion. Likely cause?",
+      "options": [
+        "Thiazide-induced hypokalemia alone",
+        "Serotonin syndrome",
+        "Reduced lithium clearance causing lithium toxicity",
+        "Lithium withdrawal"
+      ],
+      "answer": 2,
+      "explanation": "Thiazides increase proximal lithium reabsorption and raise levels."
+    },
+    {
+      "question": "Which antiseizure drug is also first-line for postherpetic neuralgia and diabetic neuropathic pain?",
+      "options": [
+        "Ethosuximide",
+        "Phenytoin as first-line",
+        "Valproate as first-line",
+        "Gabapentin/pregabalin"
+      ],
+      "answer": 3,
+      "explanation": "Gabapentinoids treat neuropathic pain via alpha-2-delta calcium-channel subunits."
+    },
+    {
+      "question": "Topiramate for migraine prophylaxis may cause:",
+      "options": [
+        "Hyperprolactinemia",
+        "Gingival hyperplasia",
+        "Agranulocytosis",
+        "Kidney stones and cognitive slowing"
+      ],
+      "answer": 3,
+      "explanation": "Carbonic anhydrase inhibition promotes stones/acidosis; cognition can slow."
+    },
+    {
+      "question": "Which antipsychotic is a dopamine partial agonist with lower metabolic risk?",
+      "options": [
+        "Olanzapine",
+        "Clozapine",
+        "Aripiprazole",
+        "Chlorpromazine"
+      ],
+      "answer": 2,
+      "explanation": "Aripiprazole partially agonizes D2 receptors."
+    },
+    {
+      "question": "Acute dystonia after metoclopramide/haloperidol is treated with:",
+      "options": [
+        "Benztropine or diphenhydramine",
+        "Naloxone",
+        "Flumazenil",
+        "Physostigmine"
+      ],
+      "answer": 0,
+      "explanation": "Anticholinergics/antihistamines reverse acute dystonic reactions."
+    },
+    {
+      "question": "Tardive dyskinesia from chronic antipsychotics is treated by stopping/reducing offending drug and possibly:",
+      "options": [
+        "Benztropine as definitive therapy",
+        "VMAT2 inhibitor such as valbenazine/deutetrabenazine",
+        "Increasing haloperidol dose",
+        "Levodopa"
+      ],
+      "answer": 1,
+      "explanation": "VMAT2 inhibitors reduce presynaptic dopamine release and improve TD."
+    },
+    {
+      "question": "Which diabetes drug carries risk of euglycemic ketoacidosis during illness/fasting?",
+      "options": [
+        "Metformin",
+        "SGLT2 inhibitor",
+        "Sitagliptin",
+        "Pioglitazone"
+      ],
+      "answer": 1,
+      "explanation": "SGLT2 inhibitors can cause DKA with near-normal glucose."
+    },
+    {
+      "question": "A patient with type 2 diabetes, heart failure, and CKD benefits most from adding:",
+      "options": [
+        "Sulfonylurea",
+        "Pioglitazone",
+        "Insulin as only option",
+        "SGLT2 inhibitor"
+      ],
+      "answer": 3,
+      "explanation": "SGLT2 inhibitors reduce HF hospitalization and CKD progression."
+    },
+    {
+      "question": "GLP-1 receptor agonist therapy should be avoided with personal/family history of:",
+      "options": [
+        "Papillary thyroid cancer only",
+        "Hypothyroidism",
+        "Medullary thyroid carcinoma or MEN 2",
+        "Graves disease"
+      ],
+      "answer": 2,
+      "explanation": "Rodent thyroid C-cell tumor signal underlies the boxed warning."
+    },
+    {
+      "question": "Metformin should be withheld/avoided in which setting due to lactic acidosis risk?",
+      "options": [
+        "Acute hypoxic illness or severe renal impairment",
+        "Mild GI upset",
+        "Vitamin B12 deficiency alone",
+        "Weight loss"
+      ],
+      "answer": 0,
+      "explanation": "Lactic acidosis risk rises with AKI, hypoxia, sepsis, contrast-associated AKI, severe CKD."
+    },
+    {
+      "question": "Which oral diabetes drug causes weight gain and hypoglycemia by closing K-ATP channels?",
+      "options": [
+        "Metformin",
+        "Empagliflozin",
+        "Sitagliptin",
+        "Glipizide"
+      ],
+      "answer": 3,
+      "explanation": "Sulfonylureas stimulate insulin release regardless of glucose."
+    },
+    {
+      "question": "Pioglitazone is contraindicated/cautioned in:",
+      "options": [
+        "Osteoporosis only",
+        "Hypothyroidism",
+        "Symptomatic heart failure",
+        "Gout"
+      ],
+      "answer": 2,
+      "explanation": "Thiazolidinediones cause fluid retention and can worsen HF."
+    },
+    {
+      "question": "Levothyroxine absorption is reduced by co-administered:",
+      "options": [
+        "Vitamin D",
+        "Beta-blockers",
+        "Iron and calcium supplements",
+        "Proton-pump inhibitors have no effect"
+      ],
+      "answer": 2,
+      "explanation": "Iron/calcium bind levothyroxine; separate dosing. PPIs can also reduce absorption."
+    },
+    {
+      "question": "Thyroid storm treatment order classically gives thionamide before iodide because iodide alone can:",
+      "options": [
+        "Block beta receptors",
+        "Provide substrate for new hormone synthesis",
+        "Cause agranulocytosis immediately",
+        "Inhibit T4-to-T3 conversion excessively"
+      ],
+      "answer": 1,
+      "explanation": "Give PTU/methimazole first, then inorganic iodide at least an hour later."
+    },
+    {
+      "question": "A patient on methimazole develops fever and sore throat. Next step?",
+      "options": [
+        "Continue and reassure",
+        "Stop methimazole and obtain urgent CBC with differential",
+        "Add levothyroxine",
+        "Switch to beta-blocker alone"
+      ],
+      "answer": 1,
+      "explanation": "Possible agranulocytosis requires urgent evaluation."
+    },
+    {
+      "question": "Chronic glucocorticoid therapy most characteristically causes:",
+      "options": [
+        "Osteoporosis and hyperglycemia",
+        "Hypokalemia with metabolic acidosis only",
+        "Weight loss and hypoglycemia",
+        "Adrenal hyperplasia"
+      ],
+      "answer": 0,
+      "explanation": "Glucocorticoids increase bone resorption, hepatic glucose output, insulin resistance."
+    },
+    {
+      "question": "Primary adrenal insufficiency replacement requires glucocorticoid plus:",
+      "options": [
+        "Fludrocortisone",
+        "Desmopressin",
+        "Spironolactone",
+        "Ketoconazole"
+      ],
+      "answer": 0,
+      "explanation": "Mineralocorticoid replacement is needed when aldosterone is deficient."
+    },
+    {
+      "question": "Spironolactone in heart failure/hyperaldosteronism can cause:",
+      "options": [
+        "Hypokalemia and hirsutism",
+        "Hyperkalemia and gynecomastia",
+        "Hypernatremia and edema",
+        "Hypocalcemia"
+      ],
+      "answer": 1,
+      "explanation": "Aldosterone blockade retains potassium; antiandrogen effects cause gynecomastia."
+    },
+    {
+      "question": "Central diabetes insipidus is treated with:",
+      "options": [
+        "Thiazide as first-line",
+        "Lithium",
+        "Demeclocycline",
+        "Desmopressin"
+      ],
+      "answer": 3,
+      "explanation": "Desmopressin replaces ADH action at V2 receptors."
+    },
+    {
+      "question": "Acromegaly with persistent GH excess after surgery may be treated with:",
+      "options": [
+        "Octreotide/lanreotide",
+        "Bromocriptine as only therapy",
+        "Desmopressin",
+        "Levothyroxine"
+      ],
+      "answer": 0,
+      "explanation": "Somatostatin analogs suppress GH secretion."
+    },
+    {
+      "question": "Prolactinoma first-line therapy is usually:",
+      "options": [
+        "Transsphenoidal surgery for all microprolactinomas",
+        "Radiation",
+        "Cabergoline",
+        "Octreotide"
+      ],
+      "answer": 2,
+      "explanation": "Dopamine agonists normalize prolactin and shrink most prolactinomas."
+    },
+    {
+      "question": "Combined oral contraceptives increase risk of:",
+      "options": [
+        "Ovarian cancer",
+        "Endometrial cancer",
+        "Iron-deficiency anemia",
+        "Venous thromboembolism"
+      ],
+      "answer": 3,
+      "explanation": "Estrogen increases hepatic clotting-factor production; OCPs reduce ovarian/endometrial cancer risk."
+    },
+    {
+      "question": "Medication abortion regimen uses mifepristone followed by:",
+      "options": [
+        "Oxytocin infusion",
+        "Methotrexate as routine substitute",
+        "Misoprostol",
+        "Ergonovine"
+      ],
+      "answer": 2,
+      "explanation": "Misoprostol induces uterine contractions after progesterone blockade."
+    },
+    {
+      "question": "Postpartum hemorrhage from uterine atony is treated first-line with:",
+      "options": [
+        "Magnesium sulfate",
+        "Oxytocin",
+        "Terbutaline",
+        "Nifedipine"
+      ],
+      "answer": 1,
+      "explanation": "Oxytocin contracts the uterus; tocolytics would worsen atony."
+    },
+    {
+      "question": "Oral bisphosphonate counseling includes:",
+      "options": [
+        "Take with plain water and remain upright for 30-60 minutes",
+        "Take with breakfast and lie down",
+        "Take with calcium for absorption",
+        "Crush and mix with juice"
+      ],
+      "answer": 0,
+      "explanation": "This reduces esophagitis and improves absorption."
+    },
+    {
+      "question": "Denosumab discontinuation without follow-on therapy risks:",
+      "options": [
+        "Permanent hypocalcemia",
+        "Rebound bone turnover and multiple vertebral fractures",
+        "Osteonecrosis in all patients",
+        "Hyperparathyroidism cure"
+      ],
+      "answer": 1,
+      "explanation": "RANKL inhibition reverses rapidly; transition to bisphosphonate is advised."
+    },
+    {
+      "question": "Teriparatide differs from antiresorptives because it:",
+      "options": [
+        "Blocks RANKL",
+        "Stimulates new bone formation (anabolic)",
+        "Inhibits osteoclast farnesyl synthase",
+        "Chelates calcium"
+      ],
+      "answer": 1,
+      "explanation": "Intermittent PTH analog therapy is anabolic."
+    },
+    {
+      "question": "Cinacalcet lowers PTH by:",
+      "options": [
+        "Activating the calcium-sensing receptor",
+        "Blocking vitamin D receptors",
+        "Inhibiting osteoclasts directly",
+        "Increasing renal calcium excretion only"
+      ],
+      "answer": 0,
+      "explanation": "Calcimimetics make parathyroid glands sense higher calcium."
+    },
+    {
+      "question": "Calcitriol excess most likely causes:",
+      "options": [
+        "Hypocalcemia",
+        "Hyperkalemia as primary effect",
+        "Hypercalcemia",
+        "Hypophosphatemia always"
+      ],
+      "answer": 2,
+      "explanation": "Active vitamin D increases intestinal calcium absorption."
+    },
+    {
+      "question": "Finasteride lowers measured PSA by approximately:",
+      "options": [
+        "5 percent",
+        "90 percent",
+        "It raises PSA",
+        "50 percent"
+      ],
+      "answer": 3,
+      "explanation": "Multiply PSA by about two for interpretation in men on 5-alpha-reductase inhibitors."
+    },
+    {
+      "question": "Tamsulosin improves BPH voiding by blocking:",
+      "options": [
+        "5-alpha-reductase",
+        "Muscarinic M3 receptors",
+        "Beta-3 receptors",
+        "Alpha-1A receptors in prostate/bladder neck"
+      ],
+      "answer": 3,
+      "explanation": "Alpha blockade relaxes smooth muscle and improves flow."
+    },
+    {
+      "question": "Which insulin is rapid-acting and taken just before meals?",
+      "options": [
+        "Insulin glargine",
+        "NPH insulin",
+        "Insulin degludec",
+        "Insulin lispro"
+      ],
+      "answer": 3,
+      "explanation": "Lispro/aspart/glulisine are rapid-acting prandial insulins."
+    },
+    {
+      "question": "Hypoglycemia in a patient on glyburide with renal impairment is prolonged because:",
+      "options": [
+        "Active metabolites accumulate and insulin secretion persists",
+        "Glyburide blocks glucagon receptors",
+        "Renal failure increases insulin clearance",
+        "Glyburide is converted to insulin"
+      ],
+      "answer": 0,
+      "explanation": "Long-acting sulfonylureas are risky in older adults/CKD; octreotide may help refractory cases."
+    },
+    {
+      "question": "DPP-4 inhibitors lower glucose mainly by:",
+      "options": [
+        "Causing glucosuria",
+        "Increasing endogenous incretin levels",
+        "Closing K-ATP channels directly",
+        "Blocking hepatic glucose output as primary action"
+      ],
+      "answer": 1,
+      "explanation": "They prevent GLP-1/GIP breakdown."
+    },
+    {
+      "question": "A patient with Graves disease in first trimester needs antithyroid therapy. Preferred drug?",
+      "options": [
+        "Methimazole",
+        "Radioactive iodine",
+        "Propylthiouracil",
+        "Levothyroxine"
+      ],
+      "answer": 2,
+      "explanation": "PTU is preferred in first trimester due to methimazole embryopathy; switch later due to PTU hepatotoxicity."
+    },
+    {
+      "question": "Excess levothyroxine most likely causes:",
+      "options": [
+        "Bradycardia and weight gain",
+        "Atrial fibrillation and bone loss",
+        "Hypothermia",
+        "Constipation"
+      ],
+      "answer": 1,
+      "explanation": "Iatrogenic thyrotoxicosis increases adrenergic/cardiac and bone-resorption effects."
+    }
+  ]
+}

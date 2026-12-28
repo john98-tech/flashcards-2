@@ -1,0 +1,1508 @@
+{
+  "subject": "Microbiology",
+  "topic": "Virology, parasitology and immunology basics",
+  "flashcards": [
+    {
+      "front": "Why are enveloped viruses generally more sensitive to detergents and drying than naked viruses?",
+      "back": "Their lipid envelope, acquired from host membranes, is disrupted by detergents, solvents and desiccation; naked capsids are more environmentally stable."
+    },
+    {
+      "front": "What does the Baltimore classification group viruses by?",
+      "back": "Genome type and the route used to produce messenger RNA (dsDNA, ssDNA, dsRNA, +ssRNA, -ssRNA, retroviruses and pararetroviruses)."
+    },
+    {
+      "front": "Why can positive-sense single-stranded RNA act directly as mRNA?",
+      "back": "Its sequence has the same polarity as mRNA, so host ribosomes can translate it immediately after uncoating."
+    },
+    {
+      "front": "Why must negative-sense RNA viruses package an RNA-dependent RNA polymerase in the virion?",
+      "back": "Their genome cannot be translated directly; the packaged polymerase must first transcribe it into positive-sense mRNA."
+    },
+    {
+      "front": "Which three enzymatic activities are encoded by retroviral pol?",
+      "back": "Reverse transcriptase, integrase and protease (reverse transcriptase also has RNase H activity)."
+    },
+    {
+      "front": "Where does herpes simplex virus establish latency, and what triggers reactivation?",
+      "back": "Sensory ganglia, classically trigeminal for HSV-1 and sacral for HSV-2; stress, fever, UV light and immunosuppression can reactivate it."
+    },
+    {
+      "front": "Where does varicella-zoster virus remain latent, and what disease follows reactivation?",
+      "back": "Dorsal root and cranial nerve ganglia; reactivation causes shingles in a dermatomal distribution."
+    },
+    {
+      "front": "Which receptor does Epstein-Barr virus use to infect B cells, and what antibody test is classically positive in infectious mononucleosis?",
+      "back": "CD21 (complement receptor 2); heterophile antibodies detected by the monospot test."
+    },
+    {
+      "front": "What histologic finding is characteristic of cytomegalovirus infection?",
+      "back": "Enlarged cells with large intranuclear 'owl's eye' inclusions."
+    },
+    {
+      "front": "How do high-risk HPV oncoproteins E6 and E7 promote cancer?",
+      "back": "E6 promotes degradation of p53 and E7 inactivates Rb, removing cell-cycle checkpoints."
+    },
+    {
+      "front": "Which hepatitis B marker indicates immunity after vaccination, and which indicates past natural infection?",
+      "back": "Anti-HBs indicates immunity in both; anti-HBc indicates past natural infection and is absent after vaccination alone."
+    },
+    {
+      "front": "What is the hepatitis B 'window period'?",
+      "back": "The interval after HBsAg disappears and before anti-HBs appears, when anti-HBc IgM may be the only detectable marker."
+    },
+    {
+      "front": "Why is there no effective vaccine against hepatitis C virus?",
+      "back": "Its RNA polymerase is error-prone and the envelope proteins are highly variable, allowing immune escape; it is a flavivirus that often causes chronic infection."
+    },
+    {
+      "front": "How is hepatitis A virus transmitted and what is its usual course?",
+      "back": "Fecal-oral transmission; it causes acute hepatitis only, without chronic carriage."
+    },
+    {
+      "front": "Which hepatitis virus has especially high mortality in pregnant patients?",
+      "back": "Hepatitis E virus, a fecal-orally transmitted RNA virus associated with waterborne outbreaks."
+    },
+    {
+      "front": "Which HIV surface protein binds CD4, and which coreceptors are used for entry?",
+      "back": "gp120 binds CD4; CCR5 (early, macrophage-tropic) or CXCR4 (later, T-cell-tropic) act as coreceptors, followed by gp41-mediated fusion."
+    },
+    {
+      "front": "Which HIV antigen appears early in acute infection and is used in fourth-generation screening tests?",
+      "back": "p24 capsid antigen, detected together with anti-HIV antibodies."
+    },
+    {
+      "front": "What is the difference between influenza antigenic drift and antigenic shift?",
+      "back": "Drift is gradual point mutation in hemagglutinin/neuraminidase causing seasonal epidemics; shift is reassortment of segmented genome between strains, potentially causing pandemics."
+    },
+    {
+      "front": "Which virus is the classic cause of bronchiolitis in infants, and what monoclonal antibody can prevent severe disease in high-risk infants?",
+      "back": "Respiratory syncytial virus (RSV); palivizumab (and newer long-acting nirsevimab) provide passive prophylaxis."
+    },
+    {
+      "front": "Which virus classically causes croup with a barking cough and steeple sign on neck X-ray?",
+      "back": "Parainfluenza virus, causing laryngotracheitis with subglottic narrowing."
+    },
+    {
+      "front": "What are Koplik spots and with which virus are they associated?",
+      "back": "Small white spots on an erythematous base on buccal mucosa, pathognomonic early sign of measles."
+    },
+    {
+      "front": "What late neurologic complication can follow measles years later?",
+      "back": "Subacute sclerosing panencephalitis (SSPE), a progressive fatal encephalitis from persistent defective measles virus."
+    },
+    {
+      "front": "Which mumps complications occur in postpubertal males and in the CNS?",
+      "back": "Orchitis (which can impair fertility) and aseptic meningitis; parotitis is the hallmark glandular feature."
+    },
+    {
+      "front": "What is the classic congenital rubella syndrome triad?",
+      "back": "Cataracts, sensorineural deafness and patent ductus arteriosus (with 'blueberry muffin' rash from extramedullary hematopoiesis)."
+    },
+    {
+      "front": "What are Negri bodies and in which disease are they found?",
+      "back": "Eosinophilic cytoplasmic inclusions in neurons, classically in Purkinje cells and hippocampus in rabies."
+    },
+    {
+      "front": "Which spinal cord cells does poliovirus destroy, and what paralysis results?",
+      "back": "Anterior horn motor neurons, causing asymmetric flaccid paralysis without sensory loss."
+    },
+    {
+      "front": "What is the difference between IPV and OPV polio vaccines?",
+      "back": "IPV is inactivated, given by injection, induces humoral immunity and cannot cause vaccine-associated paralysis; OPV is live oral, induces mucosal immunity but rarely reverts to neurovirulence."
+    },
+    {
+      "front": "Which virus causes winter vomiting disease outbreaks on cruise ships?",
+      "back": "Norovirus, a highly contagious calicivirus spread fecal-orally and by fomites/aerosolized vomitus."
+    },
+    {
+      "front": "Why can a second dengue infection with a different serotype be more severe?",
+      "back": "Antibody-dependent enhancement: non-neutralizing antibodies from the first infection facilitate viral entry into monocytes/macrophages, increasing viral load and plasma leakage."
+    },
+    {
+      "front": "Which cells are the main target of parvovirus B19, and what crises can it cause?",
+      "back": "Erythroid progenitor cells bearing P antigen; it can cause aplastic crisis in chronic hemolytic anemia, fifth disease in children and hydrops fetalis in pregnancy."
+    },
+    {
+      "front": "Which polyomavirus causes progressive multifocal leukoencephalopathy in immunosuppression?",
+      "back": "JC virus, infecting oligodendrocytes and causing demyelination without inflammation."
+    },
+    {
+      "front": "Which polyomavirus causes nephropathy and hemorrhagic cystitis after transplantation?",
+      "back": "BK virus, reactivating under immunosuppression, especially after kidney or bone marrow transplant."
+    },
+    {
+      "front": "Which host receptor does SARS-CoV-2 spike protein bind?",
+      "back": "Angiotensin-converting enzyme 2 (ACE2), with TMPRSS2 aiding entry in respiratory epithelium."
+    },
+    {
+      "front": "What is a prion and why is it resistant to usual sterilization?",
+      "back": "A misfolded protein (PrPSc) with no nucleic acid that templates misfolding of normal PrP; it resists heat, radiation and formaldehyde, requiring strong alkali/autoclaving protocols."
+    },
+    {
+      "front": "Which parasite causes flask-shaped intestinal ulcers and 'anchovy paste' liver abscesses?",
+      "back": "Entamoeba histolytica; trophozoites ingest red blood cells and spread via portal vein to liver."
+    },
+    {
+      "front": "Why does Giardia lamblia cause malabsorption without bloody diarrhea?",
+      "back": "Trophozoites attach to duodenal mucosa with a sucking disc and impair absorption but do not invade tissue or cause blood loss."
+    },
+    {
+      "front": "Which protozoan causes watery diarrhea in AIDS, is acid-fast on stool stain and resists chlorination?",
+      "back": "Cryptosporidium parvum/hominis; oocysts are chlorine-resistant and cause chronic diarrhea when CD4 counts are low."
+    },
+    {
+      "front": "What clinical sign and microscopy finding suggest Trichomonas vaginalis?",
+      "back": "'Strawberry cervix' with punctate hemorrhages and motile trichomonads on wet mount of frothy green discharge."
+    },
+    {
+      "front": "How is toxoplasmosis acquired, and what brain lesion does it cause in AIDS?",
+      "back": "Ingestion of oocysts from cat feces or tissue cysts in undercooked meat; in AIDS it causes multiple ring-enhancing brain lesions."
+    },
+    {
+      "front": "Which Plasmodium species causes the most severe malaria and why?",
+      "back": "Plasmodium falciparum; infected red cells express PfEMP1 causing cytoadherence and microvascular sequestration, with high parasitemia and multiple infected RBCs."
+    },
+    {
+      "front": "Which Plasmodium species form dormant liver hypnozoites, and what drug eradicates them?",
+      "back": "P. vivax and P. ovale; primaquine (or tafenoquine) after checking G6PD status."
+    },
+    {
+      "front": "Which Plasmodium species is associated with nephrotic syndrome and quartan fever?",
+      "back": "Plasmodium malariae, with 72-hour fever cycles and immune-complex glomerulonephritis."
+    },
+    {
+      "front": "What blood smear finding and clinical setting suggest babesiosis?",
+      "back": "Intraerythrocytic tetrads ('Maltese cross') after Ixodes tick bite; severe hemolysis especially in asplenic patients."
+    },
+    {
+      "front": "What are the chronic cardiac and GI complications of Chagas disease?",
+      "back": "Trypanosoma cruzi causes dilated cardiomyopathy with apical aneurysm and megaesophagus/megacolon from autonomic denervation."
+    },
+    {
+      "front": "Which vector transmits African sleeping sickness and what is Winterbottom sign?",
+      "back": "Tsetse fly transmits Trypanosoma brucei; Winterbottom sign is posterior cervical lymphadenopathy in early stage."
+    },
+    {
+      "front": "What is kala-azar and how is the parasite seen in macrophages?",
+      "back": "Visceral leishmaniasis from Leishmania donovani (sandfly); amastigotes with kinetoplasts ('dot-dash') inside macrophages."
+    },
+    {
+      "front": "Which amoeba causes fulminant meningoencephalitis after swimming in warm freshwater?",
+      "back": "Naegleria fowleri, entering via olfactory mucosa through the cribriform plate."
+    },
+    {
+      "front": "Which amoeba causes keratitis in contact lens users and granulomatous encephalitis in immunocompromised hosts?",
+      "back": "Acanthamoeba species, with cysts resistant to treatment."
+    },
+    {
+      "front": "What pulmonary syndrome can Ascaris lumbricoides larvae cause during migration?",
+      "back": "Loeffler syndrome: transient eosinophilic pneumonitis with cough and infiltrates as larvae pass through lungs."
+    },
+    {
+      "front": "How is Enterobius vermicularis diagnosed and what symptom does it cause?",
+      "back": "Cellophane tape test for eggs in the morning; nocturnal perianal itching in children."
+    },
+    {
+      "front": "Which whipworm infection can cause rectal prolapse in heavy infection?",
+      "back": "Trichuris trichiura, embedding in colonic mucosa."
+    },
+    {
+      "front": "How do hookworms cause iron-deficiency anemia?",
+      "back": "Ancylostoma duodenale and Necator americanus attach to small-intestinal mucosa and feed on blood; larvae penetrate skin causing ground itch."
+    },
+    {
+      "front": "Why can Strongyloides stercoralis cause fatal hyperinfection after corticosteroids?",
+      "back": "Its autoinfection cycle allows larvae to multiply within the host; immunosuppression permits massive dissemination with gram-negative sepsis."
+    },
+    {
+      "front": "What triad follows Trichinella spiralis infection from undercooked pork?",
+      "back": "Periorbital edema, myalgias with eosinophilia and splinter hemorrhages, as larvae encyst in skeletal muscle."
+    },
+    {
+      "front": "What is the difference between taeniasis and cysticercosis from Taenia solium?",
+      "back": "Eating undercooked pork with cysticerci causes adult tapeworm taeniasis; ingesting T. solium eggs causes tissue cysticercosis, including neurocysticercosis with seizures."
+    },
+    {
+      "front": "Why must a hydatid cyst not be aspirated carelessly?",
+      "back": "Echinococcus granulosus cyst fluid is antigenic and contains protoscolices; spillage can cause anaphylaxis and secondary seeding."
+    },
+    {
+      "front": "Which Schistosoma species has a lateral-spined egg and which has a terminal spine?",
+      "back": "S. mansoni (and japonicum with small lateral knob) versus S. haematobium with terminal spine causing hematuria and bladder squamous cell carcinoma risk."
+    },
+    {
+      "front": "Which liver fluke from undercooked fish is associated with cholangiocarcinoma?",
+      "back": "Clonorchis sinensis (also Opisthorchis), residing in bile ducts."
+    },
+    {
+      "front": "Which fluke causes hemoptysis mimicking tuberculosis after eating raw crab or crayfish?",
+      "back": "Paragonimus westermani, the lung fluke."
+    },
+    {
+      "front": "Which lymphatic filarial worm causes elephantiasis and how is it transmitted?",
+      "back": "Wuchereria bancrofti (and Brugia), transmitted by mosquitoes; adults obstruct lymphatics."
+    },
+    {
+      "front": "Which filarial parasite causes river blindness and what is its vector?",
+      "back": "Onchocerca volvulus, transmitted by blackflies; microfilariae in skin and eye cause dermatitis and blindness."
+    },
+    {
+      "front": "What are Calabar swellings and an eye worm a sign of?",
+      "back": "Loa loa infection, transmitted by deerflies (Chrysops), with transient angioedema and adult worm crossing conjunctiva."
+    },
+    {
+      "front": "Which tapeworm from raw freshwater fish causes vitamin B12 deficiency?",
+      "back": "Diphyllobothrium latum, competing for B12 and causing megaloblastic anemia."
+    },
+    {
+      "front": "Why does tissue helminth infection typically cause eosinophilia while most protozoal infections do not?",
+      "back": "Helminths are large extracellular parasites; Th2 cytokines IL-5 recruit eosinophils that degranulate on antibody-coated larvae."
+    },
+    {
+      "front": "What distinguishes innate from adaptive immunity?",
+      "back": "Innate immunity is immediate, germline-encoded and non-specific without memory; adaptive immunity is antigen-specific, clonal and generates memory."
+    },
+    {
+      "front": "What enzyme defect causes chronic granulomatous disease and which organisms are problematic?",
+      "back": "Defective NADPH oxidase prevents respiratory burst; catalase-positive organisms such as Staphylococcus aureus, Aspergillus and Burkholderia cause recurrent abscesses."
+    },
+    {
+      "front": "How do natural killer cells recognize targets by 'missing self'?",
+      "back": "Inhibitory receptors sense MHC class I; loss of MHC I on virus-infected or tumor cells removes inhibition and permits killing, also via CD16-mediated ADCC."
+    },
+    {
+      "front": "Which complement pathways converge at C3 and what forms the membrane attack complex?",
+      "back": "Classical, lectin and alternative pathways form C3 convertase; C5b-9 forms the membrane attack complex that lyses cells, important against Neisseria."
+    },
+    {
+      "front": "What disease results from C1 esterase inhibitor deficiency?",
+      "back": "Hereditary angioedema from excess bradykinin, causing episodic swelling without urticaria; C4 is low during attacks."
+    },
+    {
+      "front": "Which cells express MHC class I versus class II, and which T cells recognize them?",
+      "back": "MHC I on all nucleated cells presents endogenous peptides to CD8 T cells; MHC II on professional antigen-presenting cells presents exogenous peptides to CD4 T cells."
+    },
+    {
+      "front": "What is the role of TAP in antigen presentation?",
+      "back": "Transporter associated with antigen processing moves cytosolic peptides from proteasome into endoplasmic reticulum for loading onto MHC I."
+    },
+    {
+      "front": "What do positive and negative selection in the thymus accomplish?",
+      "back": "Positive selection in cortex preserves T cells recognizing self-MHC; negative selection in medulla deletes strongly self-reactive clones, aided by AIRE-driven tissue antigen expression."
+    },
+    {
+      "front": "Which kinase defect causes X-linked agammaglobulinemia?",
+      "back": "Bruton tyrosine kinase (BTK) defect blocks B-cell maturation, causing absent mature B cells and low all immunoglobulins after maternal IgG wanes."
+    },
+    {
+      "front": "Which immunoglobulin crosses placenta, which dominates mucosal secretions, and which is pentameric in primary responses?",
+      "back": "IgG crosses placenta; secretory IgA dominates mucosa; IgM is pentameric and first produced."
+    },
+    {
+      "front": "What signaling defect causes hyper-IgM syndrome?",
+      "back": "Defective CD40 ligand on T cells (or CD40/AID defects) prevents class-switch recombination, so IgM is normal/high while IgG/IgA are low."
+    },
+    {
+      "front": "Where do somatic hypermutation and affinity maturation occur?",
+      "back": "In germinal centers of secondary lymphoid organs, driven by activation-induced cytidine deaminase (AID)."
+    },
+    {
+      "front": "Match Th1, Th2 and Th17 to their hallmark cytokines and functions.",
+      "back": "Th1: IFN-gamma, macrophage activation against intracellular microbes. Th2: IL-4/IL-5/IL-13, allergy and helminths. Th17: IL-17/IL-22, neutrophil recruitment against extracellular bacteria and fungi."
+    },
+    {
+      "front": "Which cytokine is the major T-cell growth factor and target of calcineurin inhibitors' downstream effect?",
+      "back": "IL-2; cyclosporine and tacrolimus block calcineurin/NFAT signaling and IL-2 transcription."
+    },
+    {
+      "front": "Define the four hypersensitivity types with one example each.",
+      "back": "I: IgE/mast cell anaphylaxis. II: antibody cytotoxicity, e.g. autoimmune hemolytic anemia. III: immune complexes, e.g. SLE glomerulonephritis. IV: T-cell delayed, e.g. contact dermatitis."
+    },
+    {
+      "front": "How does Goodpasture syndrome exemplify type II hypersensitivity?",
+      "back": "Antibodies against type IV collagen in glomerular and alveolar basement membranes cause rapidly progressive glomerulonephritis and pulmonary hemorrhage."
+    },
+    {
+      "front": "Why is serum sickness a type III hypersensitivity reaction?",
+      "back": "Antibodies form complexes with foreign serum proteins that deposit in vessels, joints and glomeruli, activating complement."
+    },
+    {
+      "front": "What mediates type IV hypersensitivity and how long does it take to peak?",
+      "back": "Antigen-specific T cells and macrophages; reactions peak at 48-72 hours, as in tuberculin skin test."
+    },
+    {
+      "front": "Distinguish hyperacute, acute and chronic transplant rejection.",
+      "back": "Hyperacute: preformed donor antibodies, minutes, thrombosis. Acute: T-cell and/or antibody-mediated, days to months. Chronic: gradual fibrosis and transplant vasculopathy over months to years."
+    },
+    {
+      "front": "What is graft-versus-host disease and which grafts cause it?",
+      "back": "Donor T cells attack recipient skin, gut and liver, mainly after allogeneic bone marrow transplantation."
+    },
+    {
+      "front": "Which enzyme deficiency causes a form of SCID with toxic purine metabolites?",
+      "back": "Adenosine deaminase deficiency, causing lymphocyte toxicity and severe combined immunodeficiency."
+    },
+    {
+      "front": "What developmental defect causes DiGeorge syndrome and its classic features?",
+      "back": "22q11.2 deletion affecting third/fourth pharyngeal pouches: thymic aplasia (T-cell deficiency), hypoparathyroidism with hypocalcemia and conotruncal heart defects."
+    },
+    {
+      "front": "What triad and platelet finding suggest Wiskott-Aldrich syndrome?",
+      "back": "Eczema, recurrent infections and thrombocytopenia with small platelets, from WAS protein cytoskeletal defect."
+    },
+    {
+      "front": "Why do patients with leukocyte adhesion deficiency form little pus and have delayed umbilical cord separation?",
+      "back": "Defective beta-2 integrins (CD18) prevent neutrophil firm adhesion and extravasation, causing leukocytosis without pus."
+    },
+    {
+      "front": "What giant granules and pigment dilution suggest Chediak-Higashi syndrome?",
+      "back": "LYST defect impairs lysosomal trafficking, causing giant cytoplasmic granules in leukocytes, partial albinism and recurrent pyogenic infections."
+    },
+    {
+      "front": "Which HLA allele is strongly associated with ankylosing spondylitis and which with celiac disease?",
+      "back": "HLA-B27 with ankylosing spondylitis; HLA-DQ2/DQ8 with celiac disease."
+    },
+    {
+      "front": "Why are live attenuated vaccines generally avoided in pregnancy and severe immunodeficiency?",
+      "back": "The weakened organism can replicate and cause disease in a host unable to control it or infect the fetus."
+    },
+    {
+      "front": "What is the advantage of conjugating a bacterial polysaccharide to a protein carrier in vaccines?",
+      "back": "It converts a T-independent response into a T-dependent one, producing memory and efficacy in infants (e.g. Hib, pneumococcal conjugate)."
+    },
+    {
+      "front": "What is the difference between active and passive immunity?",
+      "back": "Active immunity follows infection or vaccination with memory formation; passive immunity is transfer of preformed antibodies, immediate but temporary."
+    },
+    {
+      "front": "How do PD-1 and CTLA-4 checkpoint inhibitors enhance antitumor immunity, and what toxicity results?",
+      "back": "They block inhibitory signals on T cells, increasing activation; immune-related adverse events such as colitis, pneumonitis and endocrinopathies can occur."
+    },
+    {
+      "front": "What are Councilman bodies and which mosquito-borne flavivirus causes black vomit and jaundice?",
+      "back": "Apoptotic hepatocytes in yellow fever, transmitted by Aedes mosquitoes, with hepatic necrosis, jaundice and hemorrhagic fever."
+    },
+    {
+      "front": "Which herpesvirus causes temporal lobe encephalitis with personality change and seizures?",
+      "back": "Herpes simplex virus 1, the most common cause of sporadic fatal encephalitis, treated urgently with acyclovir."
+    },
+    {
+      "front": "Which sheep liver fluke is acquired from watercress and migrates through liver parenchyma?",
+      "back": "Fasciola hepatica, causing right upper quadrant pain, fever and eosinophilia during hepatic migration, then biliary obstruction."
+    },
+    {
+      "front": "Which dwarf tapeworm can complete its life cycle in humans with autoinfection?",
+      "back": "Hymenolepis nana, transmitted fecal-orally, especially in children and institutional settings."
+    },
+    {
+      "front": "What infections result from complement C3 deficiency and why?",
+      "back": "Severe recurrent pyogenic bacterial infections because C3b opsonization and downstream complement activation are impaired."
+    },
+    {
+      "front": "Which DNA-repair defect causes ataxia, telangiectasias, immunodeficiency and radiosensitivity?",
+      "back": "ATM gene mutation in ataxia-telangiectasia, impairing response to double-strand DNA breaks."
+    }
+  ],
+  "mcqs": [
+    {
+      "question": "A segmented negative-sense RNA virus reassorts genes between human and avian strains, causing a pandemic. This is:",
+      "options": [
+        "Antigenic shift",
+        "Antigenic drift",
+        "Lysogenic conversion",
+        "Phenotypic mixing"
+      ],
+      "answer": 0,
+      "explanation": "Reassortment of segmented genomes is antigenic shift."
+    },
+    {
+      "question": "A child with sickle cell disease develops sudden severe anemia with reticulocytopenia after a slapped-cheek rash illness in a sibling. The likely virus is:",
+      "options": [
+        "Adenovirus",
+        "Parvovirus B19",
+        "Rotavirus",
+        "Enterovirus 71"
+      ],
+      "answer": 1,
+      "explanation": "Parvovirus B19 infects erythroid progenitors and causes aplastic crisis."
+    },
+    {
+      "question": "Which hepatitis marker pattern indicates immunity from vaccination alone?",
+      "options": [
+        "HBsAg positive, anti-HBs negative",
+        "Anti-HBc IgM positive only",
+        "Anti-HBs positive, anti-HBc negative",
+        "HBeAg positive, anti-HBe negative"
+      ],
+      "answer": 2,
+      "explanation": "Vaccine contains HBsAg, so only anti-HBs develops."
+    },
+    {
+      "question": "A patient has HBsAg negative, anti-HBs negative, anti-HBc IgM positive during acute hepatitis. This is:",
+      "options": [
+        "Resolved hepatitis B with immunity",
+        "Chronic hepatitis B carriage",
+        "Hepatitis B vaccination response",
+        "The window period of hepatitis B"
+      ],
+      "answer": 3,
+      "explanation": "Anti-HBc IgM may be sole marker in the window period."
+    },
+    {
+      "question": "Which virus uses CD21 to enter B lymphocytes and causes atypical lymphocytosis?",
+      "options": [
+        "Epstein-Barr virus",
+        "Cytomegalovirus",
+        "Human herpesvirus 8",
+        "Parvovirus B19"
+      ],
+      "answer": 0,
+      "explanation": "EBV binds CD21 and causes infectious mononucleosis."
+    },
+    {
+      "question": "Owl's eye intranuclear inclusions in an immunocompromised patient with retinitis suggest:",
+      "options": [
+        "Herpes simplex virus",
+        "Cytomegalovirus",
+        "Varicella-zoster virus",
+        "Adenovirus"
+      ],
+      "answer": 1,
+      "explanation": "CMV causes enlarged cells with owl's eye inclusions."
+    },
+    {
+      "question": "E6-mediated p53 degradation and E7-mediated Rb inactivation are mechanisms of:",
+      "options": [
+        "Hepatitis B virus",
+        "Epstein-Barr virus",
+        "High-risk human papillomavirus",
+        "Human T-cell lymphotropic virus"
+      ],
+      "answer": 2,
+      "explanation": "HPV E6/E7 disable tumor suppressors in cervical cancer."
+    },
+    {
+      "question": "Which virus is the classic cause of bronchiolitis in a 3-month-old in winter?",
+      "options": [
+        "Parainfluenza virus",
+        "Rhinovirus",
+        "Influenza B virus",
+        "Respiratory syncytial virus"
+      ],
+      "answer": 3,
+      "explanation": "RSV is the leading cause of infant bronchiolitis."
+    },
+    {
+      "question": "A barking cough, inspiratory stridor and steeple sign in a toddler most suggest:",
+      "options": [
+        "Parainfluenza virus croup",
+        "Epiglottitis from Haemophilus influenzae",
+        "Bacterial tracheitis",
+        "Foreign body aspiration"
+      ],
+      "answer": 0,
+      "explanation": "Parainfluenza causes laryngotracheitis with subglottic narrowing."
+    },
+    {
+      "question": "Koplik spots followed by a descending maculopapular rash and conjunctivitis indicate:",
+      "options": [
+        "Rubella",
+        "Measles",
+        "Scarlet fever",
+        "Roseola"
+      ],
+      "answer": 1,
+      "explanation": "Koplik spots are pathognomonic for measles."
+    },
+    {
+      "question": "A newborn has cataracts, deafness and patent ductus arteriosus after maternal rash in first trimester. The virus is:",
+      "options": [
+        "Cytomegalovirus",
+        "Parvovirus B19",
+        "Rubella virus",
+        "Varicella-zoster virus"
+      ],
+      "answer": 2,
+      "explanation": "Congenital rubella syndrome classically affects eye, ear and heart."
+    },
+    {
+      "question": "Hydrophobia, hypersalivation and Negri bodies are associated with:",
+      "options": [
+        "Poliovirus",
+        "Herpes simplex encephalitis",
+        "Japanese encephalitis virus",
+        "Rabies virus"
+      ],
+      "answer": 3,
+      "explanation": "Rabies causes encephalitis with Negri bodies in neurons."
+    },
+    {
+      "question": "Asymmetric flaccid paralysis with intact sensation after a diarrheal illness in an unvaccinated child suggests destruction of:",
+      "options": [
+        "Anterior horn motor neurons by poliovirus",
+        "Dorsal column neurons by vitamin B12 deficiency",
+        "Peripheral myelin by Campylobacter-triggered autoimmunity",
+        "Cortical motor neurons by measles virus"
+      ],
+      "answer": 0,
+      "explanation": "Poliovirus destroys anterior horn cells."
+    },
+    {
+      "question": "Explosive vomiting and diarrhea affecting many cruise ship passengers within 48 hours most likely reflects:",
+      "options": [
+        "Rotavirus",
+        "Norovirus",
+        "Hepatitis A virus",
+        "Astrovirus"
+      ],
+      "answer": 1,
+      "explanation": "Norovirus causes highly contagious outbreaks with prominent vomiting."
+    },
+    {
+      "question": "Severe dengue with plasma leakage on second infection is best explained by:",
+      "options": [
+        "Molecular mimicry",
+        "Superantigen activation",
+        "Antibody-dependent enhancement",
+        "Complement deficiency"
+      ],
+      "answer": 2,
+      "explanation": "Non-neutralizing antibodies enhance viral entry into monocytes."
+    },
+    {
+      "question": "Progressive multifocal leukoencephalopathy in advanced HIV is caused by:",
+      "options": [
+        "BK virus",
+        "Cytomegalovirus",
+        "Herpes simplex virus",
+        "JC virus"
+      ],
+      "answer": 3,
+      "explanation": "JC virus infects oligodendrocytes causing demyelination."
+    },
+    {
+      "question": "Which HIV protein mediates fusion after gp120 binds CD4 and a coreceptor?",
+      "options": [
+        "gp41",
+        "p24",
+        "Reverse transcriptase",
+        "Integrase"
+      ],
+      "answer": 0,
+      "explanation": "gp41 is the transmembrane fusion protein."
+    },
+    {
+      "question": "Which antiretroviral class blocks strand transfer of viral DNA into host genome?",
+      "options": [
+        "Protease inhibitors",
+        "Integrase inhibitors",
+        "Non-nucleoside reverse transcriptase inhibitors",
+        "Entry inhibitors"
+      ],
+      "answer": 1,
+      "explanation": "Integrase strand transfer inhibitors prevent proviral integration."
+    },
+    {
+      "question": "A positive heterophile antibody test with splenomegaly and posterior cervical lymphadenopathy suggests:",
+      "options": [
+        "Acute HIV infection",
+        "Toxoplasmosis",
+        "Infectious mononucleosis from EBV",
+        "Cytomegalovirus mononucleosis"
+      ],
+      "answer": 2,
+      "explanation": "EBV mononucleosis often has heterophile antibodies."
+    },
+    {
+      "question": "Which virus causes pharyngoconjunctival fever in swimmers and epidemic keratoconjunctivitis?",
+      "options": [
+        "Enterovirus",
+        "Herpes simplex virus",
+        "Parainfluenza virus",
+        "Adenovirus"
+      ],
+      "answer": 3,
+      "explanation": "Adenovirus causes conjunctivitis with pharyngitis/fever."
+    },
+    {
+      "question": "Hand-foot-and-mouth disease in children is most commonly caused by:",
+      "options": [
+        "Coxsackievirus A16",
+        "Herpes simplex virus 1",
+        "Varicella-zoster virus",
+        "Measles virus"
+      ],
+      "answer": 0,
+      "explanation": "Coxsackie A viruses cause hand-foot-and-mouth disease."
+    },
+    {
+      "question": "Which RNA virus family includes hepatitis C and dengue viruses?",
+      "options": [
+        "Picornaviridae",
+        "Flaviviridae",
+        "Coronaviridae",
+        "Paramyxoviridae"
+      ],
+      "answer": 1,
+      "explanation": "HCV and dengue are flaviviruses."
+    },
+    {
+      "question": "A live attenuated vaccine is generally contraindicated in:",
+      "options": [
+        "Mild egg allergy for MMR",
+        "Breastfeeding",
+        "Severe combined immunodeficiency",
+        "Recent antibiotic use"
+      ],
+      "answer": 2,
+      "explanation": "Live vaccines can cause disseminated disease without T-cell control."
+    },
+    {
+      "question": "Which virus establishes latency in dorsal root ganglia and reactivates as shingles?",
+      "options": [
+        "Herpes simplex virus 1",
+        "Epstein-Barr virus",
+        "Cytomegalovirus",
+        "Varicella-zoster virus"
+      ],
+      "answer": 3,
+      "explanation": "VZV latency in sensory ganglia leads to dermatomal shingles."
+    },
+    {
+      "question": "Fever, parotitis and orchitis in an unvaccinated adolescent male suggest:",
+      "options": [
+        "Mumps virus",
+        "Rubella virus",
+        "Parainfluenza virus",
+        "Coxsackievirus B"
+      ],
+      "answer": 0,
+      "explanation": "Mumps causes parotitis and can cause orchitis/meningitis."
+    },
+    {
+      "question": "Which virus has a bullet-shaped virion and negative-sense RNA genome?",
+      "options": [
+        "Influenza virus",
+        "Rabies virus",
+        "Measles virus",
+        "Ebola virus"
+      ],
+      "answer": 1,
+      "explanation": "Rhabdoviruses such as rabies are bullet-shaped."
+    },
+    {
+      "question": "Ebola virus disease is best characterized by:",
+      "options": [
+        "Chronic hepatitis and cirrhosis",
+        "Watery diarrhea only in infants",
+        "Hemorrhagic fever with high case fatality and contact transmission",
+        "Latent infection in sensory ganglia"
+      ],
+      "answer": 2,
+      "explanation": "Ebola causes severe viral hemorrhagic fever."
+    },
+    {
+      "question": "Which receptor is used by SARS-CoV-2 for cell entry?",
+      "options": [
+        "CD4",
+        "CD21",
+        "Sialic acid",
+        "ACE2"
+      ],
+      "answer": 3,
+      "explanation": "Spike binds ACE2 on respiratory and other cells."
+    },
+    {
+      "question": "A prion disease with rapidly progressive dementia, myoclonus and spongiform change is:",
+      "options": [
+        "Creutzfeldt-Jakob disease",
+        "Subacute sclerosing panencephalitis",
+        "Progressive multifocal leukoencephalopathy",
+        "Herpes simplex encephalitis"
+      ],
+      "answer": 0,
+      "explanation": "CJD is a prion disease with spongiform encephalopathy."
+    },
+    {
+      "question": "Which virus is associated with Kaposi sarcoma in HIV infection?",
+      "options": [
+        "Human papillomavirus",
+        "Human herpesvirus 8",
+        "Epstein-Barr virus",
+        "Cytomegalovirus"
+      ],
+      "answer": 1,
+      "explanation": "HHV-8 causes Kaposi sarcoma and primary effusion lymphoma."
+    },
+    {
+      "question": "Adult T-cell leukemia/lymphoma is associated with:",
+      "options": [
+        "HIV-2",
+        "Epstein-Barr virus",
+        "Human T-cell lymphotropic virus 1",
+        "Human herpesvirus 6"
+      ],
+      "answer": 2,
+      "explanation": "HTLV-1 causes adult T-cell leukemia and tropical spastic paraparesis."
+    },
+    {
+      "question": "Which virus causes roseola with high fever followed by rash as fever resolves?",
+      "options": [
+        "Measles virus",
+        "Rubella virus",
+        "Parvovirus B19",
+        "Human herpesvirus 6"
+      ],
+      "answer": 3,
+      "explanation": "HHV-6 causes exanthem subitum (roseola)."
+    },
+    {
+      "question": "Influenza neuraminidase inhibitors such as oseltamivir work by:",
+      "options": [
+        "Preventing release of progeny virions from infected cells",
+        "Blocking viral DNA polymerase",
+        "Inhibiting reverse transcriptase",
+        "Preventing hemagglutinin binding to sialic acid"
+      ],
+      "answer": 0,
+      "explanation": "Neuraminidase cleaves sialic acid to release virions."
+    },
+    {
+      "question": "Which hepatitis virus is a defective virus requiring hepatitis B surface antigen for packaging?",
+      "options": [
+        "Hepatitis E virus",
+        "Hepatitis D virus",
+        "Hepatitis A virus",
+        "Hepatitis C virus"
+      ],
+      "answer": 1,
+      "explanation": "HDV is a satellite of HBV."
+    },
+    {
+      "question": "Bloody diarrhea with flask-shaped colonic ulcers and a right-lobe liver abscess suggests:",
+      "options": [
+        "Giardia lamblia",
+        "Cryptosporidium parvum",
+        "Entamoeba histolytica",
+        "Balantidium coli"
+      ],
+      "answer": 2,
+      "explanation": "E. histolytica invades colon and liver."
+    },
+    {
+      "question": "Greasy, foul-smelling diarrhea without blood after drinking stream water, with pear-shaped trophozoites, suggests:",
+      "options": [
+        "Entamoeba histolytica",
+        "Trichomonas vaginalis",
+        "Cyclospora cayetanensis",
+        "Giardia lamblia"
+      ],
+      "answer": 3,
+      "explanation": "Giardia causes malabsorptive non-bloody diarrhea."
+    },
+    {
+      "question": "Acid-fast oocysts in stool of an AIDS patient with chronic watery diarrhea indicate:",
+      "options": [
+        "Cryptosporidium",
+        "Giardia lamblia",
+        "Microsporidia",
+        "Entamoeba coli"
+      ],
+      "answer": 0,
+      "explanation": "Cryptosporidium oocysts are acid-fast and chlorine-resistant."
+    },
+    {
+      "question": "Motile organisms on wet mount with strawberry cervix indicate:",
+      "options": [
+        "Candida albicans",
+        "Trichomonas vaginalis",
+        "Gardnerella vaginalis",
+        "Neisseria gonorrhoeae"
+      ],
+      "answer": 1,
+      "explanation": "Trichomonads are motile flagellates causing vaginitis."
+    },
+    {
+      "question": "Ring-enhancing brain lesions in AIDS that improve with sulfadiazine-pyrimethamine are most likely:",
+      "options": [
+        "Primary CNS lymphoma",
+        "Tuberculoma",
+        "Toxoplasmosis",
+        "Cryptococcoma"
+      ],
+      "answer": 2,
+      "explanation": "Toxoplasma encephalitis responds to sulfadiazine-pyrimethamine."
+    },
+    {
+      "question": "Banana-shaped gametocytes and multiple infected red blood cells on smear indicate:",
+      "options": [
+        "Plasmodium vivax",
+        "Plasmodium ovale",
+        "Plasmodium malariae",
+        "Plasmodium falciparum"
+      ],
+      "answer": 3,
+      "explanation": "Falciparum has crescent gametocytes and high parasitemia."
+    },
+    {
+      "question": "Relapsing malaria months later from hypnozoites is characteristic of:",
+      "options": [
+        "Plasmodium vivax and ovale",
+        "Plasmodium falciparum only",
+        "Plasmodium malariae only",
+        "Babesia microti"
+      ],
+      "answer": 0,
+      "explanation": "Vivax/ovale form dormant liver hypnozoites."
+    },
+    {
+      "question": "Before primaquine for vivax malaria, which test is essential?",
+      "options": [
+        "HLA-B27",
+        "G6PD activity",
+        "Serum ferritin only",
+        "Direct Coombs test"
+      ],
+      "answer": 1,
+      "explanation": "Primaquine can hemolyze G6PD-deficient red cells."
+    },
+    {
+      "question": "Maltese cross tetrads in red cells after a tick bite in an asplenic patient indicate:",
+      "options": [
+        "Malaria",
+        "Trypanosomiasis",
+        "Babesiosis",
+        "Leishmaniasis"
+      ],
+      "answer": 2,
+      "explanation": "Babesia forms tetrads and severe hemolysis without spleen."
+    },
+    {
+      "question": "Megaesophagus, megacolon and dilated cardiomyopathy years after reduviid bug exposure indicate:",
+      "options": [
+        "African sleeping sickness",
+        "Visceral leishmaniasis",
+        "Schistosomiasis",
+        "Chagas disease"
+      ],
+      "answer": 3,
+      "explanation": "Trypanosoma cruzi destroys autonomic ganglia and myocardium."
+    },
+    {
+      "question": "Posterior cervical lymphadenopathy and daytime somnolence after tsetse fly bite suggest:",
+      "options": [
+        "Trypanosoma brucei infection",
+        "Trypanosoma cruzi infection",
+        "Leishmania donovani infection",
+        "Plasmodium falciparum infection"
+      ],
+      "answer": 0,
+      "explanation": "African trypanosomiasis progresses to CNS sleeping sickness."
+    },
+    {
+      "question": "Fever, pancytopenia, massive splenomegaly and amastigotes in macrophages indicate:",
+      "options": [
+        "Toxoplasmosis",
+        "Visceral leishmaniasis",
+        "Histoplasmosis",
+        "Babesiosis"
+      ],
+      "answer": 1,
+      "explanation": "Kala-azar affects reticuloendothelial system."
+    },
+    {
+      "question": "Fulminant meningoencephalitis days after swimming in a warm lake is most likely:",
+      "options": [
+        "Acanthamoeba castellanii",
+        "Entamoeba histolytica",
+        "Naegleria fowleri",
+        "Angiostrongylus cantonensis"
+      ],
+      "answer": 2,
+      "explanation": "Naegleria enters via olfactory route causing rapid disease."
+    },
+    {
+      "question": "Nocturnal perianal itching in a child with eggs on tape test indicates:",
+      "options": [
+        "Ascaris lumbricoides",
+        "Trichuris trichiura",
+        "Strongyloides stercoralis",
+        "Enterobius vermicularis"
+      ],
+      "answer": 3,
+      "explanation": "Pinworm females lay eggs perianally at night."
+    },
+    {
+      "question": "Iron-deficiency anemia, ground itch and eosinophilia in a barefoot farmer suggest:",
+      "options": [
+        "Hookworm infection",
+        "Pinworm infection",
+        "Whipworm infection",
+        "Tapeworm infection"
+      ],
+      "answer": 0,
+      "explanation": "Hookworms feed on intestinal blood."
+    },
+    {
+      "question": "Fatal hyperinfection with gram-negative sepsis after steroids is a risk of:",
+      "options": [
+        "Ascaris lumbricoides",
+        "Strongyloides stercoralis",
+        "Enterobius vermicularis",
+        "Taenia saginata"
+      ],
+      "answer": 1,
+      "explanation": "Strongyloides autoinfection accelerates with immunosuppression."
+    },
+    {
+      "question": "Periorbital edema, muscle pain, eosinophilia and splinter hemorrhages after undercooked pork suggest:",
+      "options": [
+        "Cysticercosis",
+        "Taeniasis",
+        "Trichinellosis",
+        "Anisakiasis"
+      ],
+      "answer": 2,
+      "explanation": "Trichinella larvae encyst in muscle."
+    },
+    {
+      "question": "Seizures with calcified brain cysts after ingesting Taenia solium eggs indicate:",
+      "options": [
+        "Hydatid disease",
+        "Toxoplasmosis",
+        "Schistosomiasis",
+        "Neurocysticercosis"
+      ],
+      "answer": 3,
+      "explanation": "Egg ingestion causes tissue cysticercosis."
+    },
+    {
+      "question": "A large liver cyst with daughter vesicles and eggshell calcification is most likely:",
+      "options": [
+        "Hydatid cyst from Echinococcus",
+        "Amebic liver abscess",
+        "Pyogenic liver abscess",
+        "Simple hepatic cyst"
+      ],
+      "answer": 0,
+      "explanation": "Echinococcus forms hydatid cysts, often in liver."
+    },
+    {
+      "question": "Terminal-spined eggs in urine with hematuria suggest:",
+      "options": [
+        "Schistosoma mansoni",
+        "Schistosoma haematobium",
+        "Schistosoma japonicum",
+        "Clonorchis sinensis"
+      ],
+      "answer": 1,
+      "explanation": "S. haematobium infects bladder venous plexus."
+    },
+    {
+      "question": "Cholangiocarcinoma risk is increased by chronic infection with:",
+      "options": [
+        "Paragonimus westermani",
+        "Fasciola hepatica",
+        "Clonorchis sinensis",
+        "Schistosoma mansoni"
+      ],
+      "answer": 2,
+      "explanation": "Liver flukes in bile ducts predispose to cholangiocarcinoma."
+    },
+    {
+      "question": "Hemoptysis and rusty sputum after eating raw crab suggest:",
+      "options": [
+        "Clonorchis sinensis",
+        "Fasciola hepatica",
+        "Ascaris lumbricoides",
+        "Paragonimus westermani"
+      ],
+      "answer": 3,
+      "explanation": "Paragonimus is the lung fluke."
+    },
+    {
+      "question": "Elephantiasis from lymphatic obstruction is caused by:",
+      "options": [
+        "Wuchereria bancrofti",
+        "Onchocerca volvulus",
+        "Loa loa",
+        "Dracunculus medinensis"
+      ],
+      "answer": 0,
+      "explanation": "Lymphatic filariasis obstructs lymph drainage."
+    },
+    {
+      "question": "River blindness with skin nodules after blackfly bites is caused by:",
+      "options": [
+        "Loa loa",
+        "Onchocerca volvulus",
+        "Wuchereria bancrofti",
+        "Mansonella perstans"
+      ],
+      "answer": 1,
+      "explanation": "Onchocerca microfilariae damage skin and eyes."
+    },
+    {
+      "question": "Megaloblastic anemia from vitamin B12 deficiency after raw freshwater fish suggests:",
+      "options": [
+        "Taenia saginata",
+        "Hymenolepis nana",
+        "Diphyllobothrium latum",
+        "Enterobius vermicularis"
+      ],
+      "answer": 2,
+      "explanation": "Fish tapeworm competes for B12."
+    },
+    {
+      "question": "Which parasite is acquired from undercooked beef and causes adult tapeworm infection without cysticercosis?",
+      "options": [
+        "Taenia solium",
+        "Echinococcus granulosus",
+        "Diphyllobothrium latum",
+        "Taenia saginata"
+      ],
+      "answer": 3,
+      "explanation": "Beef tapeworm causes taeniasis only."
+    },
+    {
+      "question": "Loeffler syndrome with transient pulmonary infiltrates and eosinophilia can occur during larval migration of:",
+      "options": [
+        "Ascaris lumbricoides",
+        "Enterobius vermicularis",
+        "Taenia saginata",
+        "Giardia lamblia"
+      ],
+      "answer": 0,
+      "explanation": "Ascaris larvae migrate through lungs."
+    },
+    {
+      "question": "Which helminth is transmitted by ingestion of eggs from dog feces and causes visceral larva migrans?",
+      "options": [
+        "Ancylostoma caninum only as adult",
+        "Toxocara canis",
+        "Trichinella spiralis",
+        "Dracunculus medinensis"
+      ],
+      "answer": 1,
+      "explanation": "Toxocara larvae migrate through viscera in humans."
+    },
+    {
+      "question": "A guinea worm emerging from a skin blister after drinking unfiltered water is:",
+      "options": [
+        "Loa loa",
+        "Onchocerca volvulus",
+        "Dracunculus medinensis",
+        "Strongyloides stercoralis"
+      ],
+      "answer": 2,
+      "explanation": "Dracunculus is acquired from copepods in water."
+    },
+    {
+      "question": "Which protozoan causes malaria-like illness but is transmitted by Ixodes ticks?",
+      "options": [
+        "Plasmodium vivax",
+        "Trypanosoma brucei",
+        "Leishmania major",
+        "Babesia microti"
+      ],
+      "answer": 3,
+      "explanation": "Babesia is tick-borne and intraerythrocytic."
+    },
+    {
+      "question": "Cutaneous leishmaniasis with a painless ulcer and raised border after sandfly bite is caused by:",
+      "options": [
+        "Leishmania major/tropica species",
+        "Leishmania donovani",
+        "Trypanosoma cruzi",
+        "Sporothrix schenckii"
+      ],
+      "answer": 0,
+      "explanation": "Old World cutaneous leishmaniasis causes oriental sore."
+    },
+    {
+      "question": "Which parasite causes eosinophilic meningitis after eating raw snails or slugs?",
+      "options": [
+        "Naegleria fowleri",
+        "Angiostrongylus cantonensis",
+        "Acanthamoeba species",
+        "Toxoplasma gondii"
+      ],
+      "answer": 1,
+      "explanation": "Rat lungworm larvae migrate to meninges."
+    },
+    {
+      "question": "Which immune cells kill virus-infected cells lacking MHC class I without prior sensitization?",
+      "options": [
+        "Cytotoxic T cells",
+        "B cells",
+        "Natural killer cells",
+        "Neutrophils"
+      ],
+      "answer": 2,
+      "explanation": "NK cells respond to missing self."
+    },
+    {
+      "question": "Recurrent abscesses with catalase-positive organisms and abnormal dihydrorhodamine test indicate:",
+      "options": [
+        "Leukocyte adhesion deficiency",
+        "Chediak-Higashi syndrome",
+        "Myeloperoxidase deficiency",
+        "Chronic granulomatous disease"
+      ],
+      "answer": 3,
+      "explanation": "Defective NADPH oxidase impairs oxidative burst."
+    },
+    {
+      "question": "Deficiency of terminal complement components C5-C9 predisposes especially to:",
+      "options": [
+        "Neisseria infections",
+        "Streptococcus pneumoniae infections only",
+        "Candida infections",
+        "Herpesvirus infections"
+      ],
+      "answer": 0,
+      "explanation": "Membrane attack complex is key against Neisseria."
+    },
+    {
+      "question": "Episodic angioedema without urticaria, low C4 and family history suggest:",
+      "options": [
+        "IgE-mediated allergy",
+        "C1 esterase inhibitor deficiency",
+        "Complement C3 deficiency",
+        "Mast cell activation from NSAIDs"
+      ],
+      "answer": 1,
+      "explanation": "Hereditary angioedema is bradykinin-mediated."
+    },
+    {
+      "question": "MHC class II molecules present peptides primarily to:",
+      "options": [
+        "CD8 cytotoxic T cells",
+        "Natural killer cells",
+        "CD4 helper T cells",
+        "B cells directly"
+      ],
+      "answer": 2,
+      "explanation": "MHC II on APCs activates CD4 T cells."
+    },
+    {
+      "question": "TAP deficiency would most impair presentation via:",
+      "options": [
+        "MHC class II",
+        "CD1 lipid presentation only",
+        "Complement opsonization",
+        "MHC class I"
+      ],
+      "answer": 3,
+      "explanation": "TAP transports peptides for MHC I loading."
+    },
+    {
+      "question": "AIRE mutation causes failure of:",
+      "options": [
+        "Central tolerance in the thymus",
+        "B-cell class switching",
+        "Complement activation",
+        "Neutrophil oxidative burst"
+      ],
+      "answer": 0,
+      "explanation": "AIRE enables expression of tissue antigens for negative selection."
+    },
+    {
+      "question": "Absent mature B cells and low immunoglobulins in a boy after 6 months of age suggest:",
+      "options": [
+        "Common variable immunodeficiency",
+        "X-linked agammaglobulinemia",
+        "Hyper-IgM syndrome",
+        "DiGeorge syndrome"
+      ],
+      "answer": 1,
+      "explanation": "BTK defect blocks B-cell development."
+    },
+    {
+      "question": "Which immunoglobulin is most abundant in serum and crosses the placenta?",
+      "options": [
+        "IgA",
+        "IgM",
+        "IgG",
+        "IgE"
+      ],
+      "answer": 2,
+      "explanation": "IgG is main serum antibody and placental transfer."
+    },
+    {
+      "question": "High IgM with low IgG and IgA and recurrent sinopulmonary infections suggest:",
+      "options": [
+        "X-linked agammaglobulinemia",
+        "Selective IgA deficiency",
+        "Wiskott-Aldrich syndrome",
+        "Hyper-IgM syndrome"
+      ],
+      "answer": 3,
+      "explanation": "Defective class switching preserves IgM."
+    },
+    {
+      "question": "Somatic hypermutation in germinal centers primarily enables:",
+      "options": [
+        "Affinity maturation of antibodies",
+        "Isotype switching to IgM",
+        "T-cell receptor rearrangement",
+        "Complement activation"
+      ],
+      "answer": 0,
+      "explanation": "Mutations selected for higher antigen affinity."
+    },
+    {
+      "question": "IFN-gamma from Th1 cells is most important for activating:",
+      "options": [
+        "Eosinophils against helminths",
+        "Macrophages against intracellular microbes",
+        "Mast cells in allergy",
+        "Neutrophils via IL-17"
+      ],
+      "answer": 1,
+      "explanation": "Th1 responses control intracellular pathogens."
+    },
+    {
+      "question": "IL-5 is a key cytokine for maturation and recruitment of:",
+      "options": [
+        "Neutrophils",
+        "Basophils only",
+        "Eosinophils",
+        "Plasma cells"
+      ],
+      "answer": 2,
+      "explanation": "IL-5 drives eosinophilia in allergy/helminths."
+    },
+    {
+      "question": "Anaphylaxis after peanut exposure is which hypersensitivity type?",
+      "options": [
+        "Type II",
+        "Type III",
+        "Type IV",
+        "Type I"
+      ],
+      "answer": 3,
+      "explanation": "IgE-mast cell reactions are type I."
+    },
+    {
+      "question": "Autoimmune hemolytic anemia with antibody-coated red cells is:",
+      "options": [
+        "Type II hypersensitivity",
+        "Type I hypersensitivity",
+        "Type III hypersensitivity",
+        "Type IV hypersensitivity"
+      ],
+      "answer": 0,
+      "explanation": "Antibodies against cell-surface antigens cause cytotoxicity."
+    },
+    {
+      "question": "Immune complex deposition in glomeruli in systemic lupus erythematosus is:",
+      "options": [
+        "Type I hypersensitivity",
+        "Type III hypersensitivity",
+        "Type II hypersensitivity",
+        "Type IV hypersensitivity"
+      ],
+      "answer": 1,
+      "explanation": "Soluble immune complexes deposit in tissues."
+    },
+    {
+      "question": "Contact dermatitis to nickel peaking at 48 hours is:",
+      "options": [
+        "Type I hypersensitivity",
+        "Type II hypersensitivity",
+        "Type IV hypersensitivity",
+        "Type III hypersensitivity"
+      ],
+      "answer": 2,
+      "explanation": "Delayed T-cell reactions peak at 48-72 hours."
+    },
+    {
+      "question": "Hyperacute transplant rejection within minutes is caused by:",
+      "options": [
+        "Donor T cells attacking recipient",
+        "Chronic fibrosis",
+        "Recurrent original disease",
+        "Preformed donor-specific antibodies"
+      ],
+      "answer": 3,
+      "explanation": "Preformed antibodies cause rapid thrombosis."
+    },
+    {
+      "question": "Graft-versus-host disease after bone marrow transplant is mediated by:",
+      "options": [
+        "Donor T lymphocytes",
+        "Recipient antibodies",
+        "Donor B lymphocytes only",
+        "Complement deficiency"
+      ],
+      "answer": 0,
+      "explanation": "Donor T cells attack recipient tissues."
+    },
+    {
+      "question": "Thymic aplasia, hypocalcemia and conotruncal heart defect suggest:",
+      "options": [
+        "Wiskott-Aldrich syndrome",
+        "DiGeorge syndrome",
+        "Ataxia-telangiectasia",
+        "Severe combined immunodeficiency from ADA deficiency"
+      ],
+      "answer": 1,
+      "explanation": "22q11 deletion affects thymus, parathyroids and heart."
+    },
+    {
+      "question": "Eczema, thrombocytopenia with small platelets and recurrent infections suggest:",
+      "options": [
+        "Chediak-Higashi syndrome",
+        "Leukocyte adhesion deficiency",
+        "Wiskott-Aldrich syndrome",
+        "Hyper-IgE syndrome"
+      ],
+      "answer": 2,
+      "explanation": "WAS protein defect affects cytoskeleton and platelets."
+    },
+    {
+      "question": "Delayed umbilical cord separation, leukocytosis and absent pus suggest:",
+      "options": [
+        "Chronic granulomatous disease",
+        "Cyclic neutropenia",
+        "Myeloperoxidase deficiency",
+        "Leukocyte adhesion deficiency"
+      ],
+      "answer": 3,
+      "explanation": "Integrin defect prevents neutrophil extravasation."
+    },
+    {
+      "question": "Giant granules in neutrophils with partial albinism suggest:",
+      "options": [
+        "Chediak-Higashi syndrome",
+        "Wiskott-Aldrich syndrome",
+        "Leukocyte adhesion deficiency",
+        "Chronic granulomatous disease"
+      ],
+      "answer": 0,
+      "explanation": "LYST defect impairs lysosomal trafficking."
+    },
+    {
+      "question": "HLA-B27 is most strongly associated with:",
+      "options": [
+        "Rheumatoid arthritis",
+        "Ankylosing spondylitis",
+        "Celiac disease",
+        "Type 1 diabetes mellitus"
+      ],
+      "answer": 1,
+      "explanation": "B27 associates with seronegative spondyloarthropathies."
+    },
+    {
+      "question": "Conjugate vaccines improve infant responses by converting polysaccharide antigens to:",
+      "options": [
+        "T-independent antigens",
+        "Superantigens",
+        "T-dependent antigens",
+        "Tolerogens"
+      ],
+      "answer": 2,
+      "explanation": "Protein conjugation recruits T-cell help and memory."
+    },
+    {
+      "question": "Passive immunity differs from active immunity because it:",
+      "options": [
+        "Requires clonal expansion of B cells",
+        "Lasts for decades after one dose",
+        "Is induced only by live vaccines",
+        "Provides immediate antibodies without memory"
+      ],
+      "answer": 3,
+      "explanation": "Transferred antibodies decay without memory."
+    },
+    {
+      "question": "Checkpoint inhibitors against PD-1 commonly cause:",
+      "options": [
+        "Immune-related adverse events such as colitis and pneumonitis",
+        "Immediate anaphylaxis in all patients",
+        "Bone marrow aplasia",
+        "Hyperacute rejection"
+      ],
+      "answer": 0,
+      "explanation": "Unleashing T cells can cause autoimmunity."
+    },
+    {
+      "question": "Which cytokine is the main pyrogen and acute-phase inducer with IL-6 and TNF?",
+      "options": [
+        "IL-2",
+        "IL-1",
+        "IL-4",
+        "IL-10"
+      ],
+      "answer": 1,
+      "explanation": "IL-1, IL-6 and TNF mediate fever/inflammation."
+    },
+    {
+      "question": "Selective IgA deficiency is associated with increased risk of:",
+      "options": [
+        "Severe combined immunodeficiency",
+        "Hereditary angioedema",
+        "Anaphylaxis to IgA-containing blood products",
+        "Chronic granulomatous disease"
+      ],
+      "answer": 2,
+      "explanation": "Anti-IgA antibodies can react to transfused IgA."
+    },
+    {
+      "question": "Common variable immunodeficiency typically presents with:",
+      "options": [
+        "Absent T cells from birth",
+        "High IgE and eczema only",
+        "Absent neutrophils",
+        "Low IgG with low IgA and/or IgM and recurrent sinopulmonary infections"
+      ],
+      "answer": 3,
+      "explanation": "CVID is a heterogeneous antibody deficiency of later onset."
+    },
+    {
+      "question": "Which cells are professional antigen-presenting cells expressing MHC II and costimulatory molecules?",
+      "options": [
+        "Dendritic cells",
+        "Red blood cells",
+        "Neutrophils only",
+        "Epithelial cells only"
+      ],
+      "answer": 0,
+      "explanation": "Dendritic cells prime naive T cells."
+    },
+    {
+      "question": "CD40 ligand deficiency impairs:",
+      "options": [
+        "Complement membrane attack complex",
+        "Class-switch recombination and macrophage activation",
+        "NK cell missing-self recognition",
+        "Neutrophil chemotaxis only"
+      ],
+      "answer": 1,
+      "explanation": "CD40L-CD40 interaction is key for T-B collaboration."
+    },
+    {
+      "question": "A positive tuberculin skin test reflects:",
+      "options": [
+        "IgE-mediated mast cell degranulation",
+        "Immune complex vasculitis",
+        "Delayed-type hypersensitivity by memory T cells",
+        "Antibody-dependent cellular cytotoxicity"
+      ],
+      "answer": 2,
+      "explanation": "PPD induration is type IV hypersensitivity."
+    },
+    {
+      "question": "Which antibody isotype is a dimer in secretions with secretory component?",
+      "options": [
+        "IgG",
+        "IgM",
+        "IgD",
+        "IgA"
+      ],
+      "answer": 3,
+      "explanation": "Secretory IgA protects mucosal surfaces."
+    }
+  ]
+}
