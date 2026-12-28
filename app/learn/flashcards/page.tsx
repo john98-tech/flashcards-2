@@ -1,7 +1,8 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { ArrowRight, Layers } from 'lucide-react'
-import { PageShell } from '@/components/legal-page'
+import { StudyShell } from '@/components/study-shell'
+import { STUDY_DECKS } from '@/lib/learn/study-decks'
 import { BANK_DECKS, TOTAL_FLASHCARDS } from '@/lib/learn/bank'
 
 export const metadata: Metadata = {
@@ -14,8 +15,7 @@ const SUBJECT_ORDER = ['Biochemistry', 'Blood', 'Physiology']
 
 export default function FlashcardsPage() {
   return (
-    <PageShell
-      icon={Layers}
+    <StudyShell section="flashcards" decks={STUDY_DECKS}
       eyebrow="Flashcards"
       title={`${TOTAL_FLASHCARDS} flashcards, topic by topic`}
       intro="Ten decks of one hundred cards each, covering the biochemistry, blood and physiology facts examiners return to again and again. Flip a card only after you have said the answer out loud, mark it known or still learning, and shuffle the deck to stop yourself memorizing the order instead of the facts. Everything is free and needs no account."
@@ -67,6 +67,6 @@ export default function FlashcardsPage() {
           </section>
         ))}
       </div>
-    </PageShell>
+    </StudyShell>
   )
 }

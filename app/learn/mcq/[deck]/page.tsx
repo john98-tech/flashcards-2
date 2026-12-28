@@ -2,7 +2,8 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import { Layers, ListChecks } from 'lucide-react'
-import { PageShell } from '@/components/legal-page'
+import { StudyShell } from '@/components/study-shell'
+import { STUDY_DECKS } from '@/lib/learn/study-decks'
 import { McqBank } from '@/components/learn/mcq-bank'
 import { BANK_DECKS, getDeck } from '@/lib/learn/bank'
 
@@ -30,8 +31,7 @@ export default async function McqDeckPage({ params }: { params: Promise<{ deck: 
   if (!deck) notFound()
 
   return (
-    <PageShell
-      icon={ListChecks}
+    <StudyShell section="mcq" decks={STUDY_DECKS} activeDeck={deck.slug}
       eyebrow={`${deck.subject} MCQ bank`}
       title={deck.topic}
       intro={`One hundred ${deck.subject.toLowerCase()} questions on ${deck.topic.toLowerCase()}, in batches of twenty-five. Pick an answer to see the explanation right away, and keep going until the batch score stops surprising you.`}
@@ -55,6 +55,6 @@ export default async function McqDeckPage({ params }: { params: Promise<{ deck: 
           </span>
         </Link>
       </div>
-    </PageShell>
+    </StudyShell>
   )
 }

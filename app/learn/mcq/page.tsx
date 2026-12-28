@@ -1,7 +1,8 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { ArrowRight, ListChecks } from 'lucide-react'
-import { PageShell } from '@/components/legal-page'
+import { StudyShell } from '@/components/study-shell'
+import { STUDY_DECKS } from '@/lib/learn/study-decks'
 import { BANK_DECKS, TOTAL_BANK_MCQ } from '@/lib/learn/bank'
 
 export const metadata: Metadata = {
@@ -14,8 +15,7 @@ const SUBJECT_ORDER = ['Biochemistry', 'Blood', 'Physiology']
 
 export default function McqBankPage() {
   return (
-    <PageShell
-      icon={ListChecks}
+    <StudyShell section="mcq" decks={STUDY_DECKS}
       eyebrow="MCQ bank"
       title={`${TOTAL_BANK_MCQ} MCQs, topic by topic`}
       intro="Ten sets of one hundred questions each, in the style examiners actually use: one best answer, plausible distractors, and an explanation for every question — including the ones you got right, because the explanation often holds the exact fact the next question will test. Answer in batches of twenty-five and watch your score build. Everything is free and needs no account."
@@ -67,6 +67,6 @@ export default function McqBankPage() {
           </section>
         ))}
       </div>
-    </PageShell>
+    </StudyShell>
   )
 }

@@ -2,7 +2,8 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import { Layers, ListChecks } from 'lucide-react'
-import { PageShell } from '@/components/legal-page'
+import { StudyShell } from '@/components/study-shell'
+import { STUDY_DECKS } from '@/lib/learn/study-decks'
 import { FlashcardDeck } from '@/components/learn/flashcard-deck'
 import { BANK_DECKS, getDeck } from '@/lib/learn/bank'
 
@@ -34,8 +35,7 @@ export default async function FlashcardDeckPage({
   if (!deck) notFound()
 
   return (
-    <PageShell
-      icon={Layers}
+    <StudyShell section="flashcards" decks={STUDY_DECKS} activeDeck={deck.slug}
       eyebrow={`${deck.subject} flashcards`}
       title={deck.topic}
       intro={`One hundred ${deck.subject.toLowerCase()} flashcards on ${deck.topic.toLowerCase()}. Say each answer out loud before you flip the card, then mark it honestly — the cards you miss are the ones worth repeating tomorrow.`}
@@ -80,6 +80,6 @@ export default async function FlashcardDeckPage({
           </span>
         </Link>
       </div>
-    </PageShell>
+    </StudyShell>
   )
 }
