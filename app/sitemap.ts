@@ -2,7 +2,7 @@ import type { MetadataRoute } from 'next'
 import { LESSONS } from '@/lib/learn'
 import { BANK_DECKS } from '@/lib/learn/bank'
 
-const SITE_URL = 'https://kartwketab.com'
+const SITE_URL = 'https://kartwketab.vercel.app'
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const now = new Date()
