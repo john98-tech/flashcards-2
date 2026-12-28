@@ -1,14 +1,13 @@
 'use client'
 
-import { useMemo, useRef, useState } from 'react'
+import { useMemo, useState } from 'react'
+import { ArrowLeft, ArrowRight, Check, RotateCcw, Shuffle, X } from 'lucide-react'
 import type { Flashcard } from '@/lib/learn/bank'
-import { awardStudy } from '@/components/study-styles'
+import { cn } from '@/lib/utils'
 
 /**
- * Public flashcard deck in the Space's own review markup (.perspective /
- * .flip-inner / .flip-face / .review-actions / .btn.know / .btn.dont):
- * flip a card, mark it known or still learning, shuffle, track progress.
- * No account needed.
+ * Public flashcard deck: flip a card, mark it known or still learning,
+ * shuffle, and track progress. No account needed.
  */
 export function FlashcardDeck({ cards, title }: { cards: Flashcard[]; title: string }) {
   const [order, setOrder] = useState<number[]>(() => cards.map((_, i) => i))
@@ -16,7 +15,6 @@ export function FlashcardDeck({ cards, title }: { cards: Flashcard[]; title: str
   const [flipped, setFlipped] = useState(false)
   const [known, setKnown] = useState<Set<number>>(new Set())
   const [learning, setLearning] = useState<Set<number>>(new Set())
-  const awarded = useRef<Set<number>>(new Set())
 
   const cardIndex = order[pos]
   const card = cards[cardIndex]
@@ -33,7 +31,6 @@ export function FlashcardDeck({ cards, title }: { cards: Flashcard[]; title: str
   }
 
   function mark(isKnown: boolean) {
-    const firstMark = !known.has(cardIndex) && !learning.has(cardIndex)
     setKnown((prev) => {
       const next = new Set(prev)
       if (isKnown) next.add(cardIndex)
@@ -46,12 +43,6 @@ export function FlashcardDeck({ cards, title }: { cards: Flashcard[]; title: str
       else next.add(cardIndex)
       return next
     })
-    if (!awarded.current.has(cardIndex)) {
-      awarded.current.add(cardIndex)
-      awardStudy({ xp: isKnown ? 2 : 1, done: firstMark ? 1 : 0, due: isKnown ? 0 : 1 })
-    } else if (!isKnown) {
-      awardStudy({ due: 0 })
-    }
     go(pos + 1)
   }
 
@@ -75,83 +66,91 @@ export function FlashcardDeck({ cards, title }: { cards: Flashcard[]; title: str
   }
 
   return (
-    <div>
-      <div className="review-progress">
-        <span>
+    <div className="flex flex-col gap-5">
+      <div className="flex flex-wrap items-center justify-between gap-3 text-sm text-muted-foreground">
+        <p>
           Card {pos + 1} of {cards.length} · Known {known.size} · Still learning {learning.size}
-        </span>
-        <span>
-          <button type="button" className="btn secondary" onClick={shuffle} style={{ padding: '7px 14px' }}>
-            Shuffle
-          </button>{' '}
-          <button type="button" className="btn secondary" onClick={reset} style={{ padding: '7px 14px' }}>
-            Restart
+        </p>
+        <div className="flex gap-2">
+          <button
+            type="button"
+            onClick={shuffle}
+            className="inline-flex items-center gap-1.5 rounded-full border px-3 py-1.5 text-xs font-semibold transition-colors hover:text-primary"
+          >
+            <Shuffle className="size-3.5" aria-hidden /> Shuffle
           </button>
-        </span>
-      </div>
-      <div className="bar light" aria-hidden>
-        <i style={{ width: `${progress}%` }} />
-      </div>
-
-      <div className="perspective" style={{ marginTop: 14 }}>
-        <div
-          className={`flip-inner${flipped ? ' flipped' : ''}`}
-          role="button"
-          tabIndex={0}
-          aria-label={`${title} flashcard ${pos + 1}: ${flipped ? 'answer shown, tap to see question' : 'tap to reveal answer'}`}
-          onClick={() => setFlipped((f) => !f)}
-          onKeyDown={(e) => {
-            if (e.key === 'Enter' || e.key === ' ') {
-              e.preventDefault()
-              setFlipped((f) => !f)
-            }
-          }}
-        >
-          <div className="flip-face flip-front">
-            <span className="tag" style={{ alignSelf: 'center' }}>
-              Question
-            </span>
-            <div className="big">{card.front}</div>
-            <div className="hint">Say the answer out loud, then tap to check</div>
-          </div>
-          <div className="flip-face flip-back">
-            <span className="tag amber" style={{ alignSelf: 'center' }}>
-              Answer
-            </span>
-            <div className="big">{card.back}</div>
-            <div className="hint">Tap to flip back</div>
-          </div>
+          <button
+            type="button"
+            onClick={reset}
+            className="inline-flex items-center gap-1.5 rounded-full border px-3 py-1.5 text-xs font-semibold transition-colors hover:text-primary"
+          >
+            <RotateCcw className="size-3.5" aria-hidden /> Restart
+          </button>
         </div>
       </div>
 
-      <div className="review-actions">
-        <button type="button" className="btn secondary" onClick={() => go(pos - 1)}>
-          ← Previous
+      <div className="h-2 overflow-hidden rounded-full bg-muted" aria-hidden>
+        <div className="h-full bg-primary transition-all" style={{ width: `${progress}%` }} />
+      </div>
+
+      <button
+        type="button"
+        onClick={() => setFlipped((f) => !f)}
+        aria-label={`${title} flashcard ${pos + 1}: ${flipped ? 'answer shown, tap to see question' : 'tap to reveal answer'}`}
+        className={cn(
+          'flex min-h-64 w-full flex-col items-center justify-center gap-4 rounded-3xl border p-8 text-center shadow-sm transition-colors',
+          flipped ? 'border-primary/40 bg-accent/60' : 'bg-card/80 hover:border-primary/50',
+        )}
+      >
+        <span className="text-xs font-semibold uppercase tracking-wider text-primary">
+          {flipped ? 'Answer' : 'Question'}
+        </span>
+        <span className="max-w-2xl text-xl font-semibold leading-relaxed text-balance">
+          {flipped ? card.back : card.front}
+        </span>
+        <span className="text-sm text-muted-foreground">
+          {flipped ? 'Tap to flip back' : 'Say the answer out loud, then tap to check'}
+        </span>
+      </button>
+
+      <div className="flex flex-wrap items-center justify-between gap-3">
+        <button
+          type="button"
+          onClick={() => go(pos - 1)}
+          className="inline-flex items-center gap-1.5 rounded-full border px-4 py-2 text-sm font-semibold transition-colors hover:text-primary"
+        >
+          <ArrowLeft className="size-4" aria-hidden /> Previous
         </button>
-        <button type="button" className="btn dont" onClick={() => mark(false)}>
-          Still learning
-        </button>
-        <button type="button" className="btn know" onClick={() => mark(true)}>
-          I know this
-        </button>
-        <button type="button" className="btn secondary" onClick={() => go(pos + 1)}>
-          Next →
+        <div className="flex gap-2">
+          <button
+            type="button"
+            onClick={() => mark(false)}
+            className="inline-flex items-center gap-1.5 rounded-full border border-destructive/40 px-4 py-2 text-sm font-semibold text-destructive transition-colors hover:bg-destructive/10"
+          >
+            <X className="size-4" aria-hidden /> Still learning
+          </button>
+          <button
+            type="button"
+            onClick={() => mark(true)}
+            className="inline-flex items-center gap-1.5 rounded-full border border-emerald-500/50 px-4 py-2 text-sm font-semibold text-emerald-700 transition-colors hover:bg-emerald-500/10 dark:text-emerald-400"
+          >
+            <Check className="size-4" aria-hidden /> I know this
+          </button>
+        </div>
+        <button
+          type="button"
+          onClick={() => go(pos + 1)}
+          className="inline-flex items-center gap-1.5 rounded-full border px-4 py-2 text-sm font-semibold transition-colors hover:text-primary"
+        >
+          Next <ArrowRight className="size-4" aria-hidden />
         </button>
       </div>
 
       {done === cards.length && (
-        <div className="card complete-row done" style={{ marginTop: 18 }}>
-          <div>
-            <b>Deck finished</b>
-            <span>
-              {known.size} known, {learning.size} still learning. Shuffle and redo the ones you
-              missed — that repetition is where the memory is built.
-            </span>
-          </div>
-          <button type="button" className="btn" onClick={shuffle}>
-            Shuffle and redo
-          </button>
-        </div>
+        <p className="rounded-2xl border bg-card/80 px-5 py-4 text-center font-semibold">
+          Deck finished: {known.size} known, {learning.size} still learning. Shuffle and redo the
+          ones you missed — that repetition is where the memory is built.
+        </p>
       )}
     </div>
   )

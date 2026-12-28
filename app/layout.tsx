@@ -11,7 +11,6 @@ import { FeedbackWidget } from '@/components/feedback-widget'
 import { MobileContactMenu } from '@/components/mobile-contact-menu'
 import { getSession } from '@/lib/auth'
 import './globals.css'
-import './studyhub.css'
 
 const plex = IBM_Plex_Sans_Arabic({
   subsets: ['arabic', 'latin'],

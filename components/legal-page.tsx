@@ -1,7 +1,6 @@
 import type { ComponentType, ReactNode } from 'react'
 import { SiteHeader } from '@/components/site-header'
 import { SiteFooter } from '@/components/site-footer'
-import { StudyCursor, StudyHubHead } from '@/components/study-styles'
 
 export type TocItem = { id: string; title: string }
 
@@ -21,12 +20,10 @@ export function PageShell({
   children: ReactNode
 }) {
   return (
-    <div dir="ltr" lang="en" className="studyhub">
-      <StudyHubHead />
-      <StudyCursor />
+    <div className="flex min-h-dvh flex-col">
       <SiteHeader />
       <main className="mx-auto w-full max-w-5xl flex-1 px-4 pb-16 pt-10">
-        <header className="card section-hero" style={{ marginBottom: 28 }}>
+        <header className="rise-in relative mb-10 overflow-hidden rounded-3xl border bg-card/80 p-6 shadow-sm sm:p-10">
           <div
             aria-hidden
             className="pointer-events-none absolute -right-16 -top-16 size-64 rounded-full bg-primary/15 blur-3xl"
@@ -75,7 +72,7 @@ export function LegalDocument({ toc, children }: { toc: TocItem[]; children: Rea
           </ol>
         </nav>
       </aside>
-      <article className="rounded-3xl border border-[#E2DED2] bg-white p-6 shadow-sm sm:p-10">{children}</article>
+      <article className="rounded-3xl border bg-card/80 p-6 shadow-sm sm:p-10">{children}</article>
     </div>
   )
 }
