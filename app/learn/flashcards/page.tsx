@@ -1,6 +1,5 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
-import { ArrowRight, Layers } from 'lucide-react'
 import { StudyShell } from '@/components/study-shell'
 import { STUDY_DECKS } from '@/lib/learn/study-decks'
 import { BANK_DECKS, TOTAL_FLASHCARDS } from '@/lib/learn/bank'
@@ -15,56 +14,55 @@ const SUBJECT_ORDER = ['Biochemistry', 'Blood', 'Physiology']
 
 export default function FlashcardsPage() {
   return (
-    <StudyShell section="flashcards" decks={STUDY_DECKS}
+    <StudyShell
+      section="flashcards"
+      decks={STUDY_DECKS}
       eyebrow="Flashcards"
       title={`${TOTAL_FLASHCARDS} flashcards, topic by topic`}
       intro="Ten decks of one hundred cards each, covering the biochemistry, blood and physiology facts examiners return to again and again. Flip a card only after you have said the answer out loud, mark it known or still learning, and shuffle the deck to stop yourself memorizing the order instead of the facts. Everything is free and needs no account."
       meta={`${TOTAL_FLASHCARDS} cards · ${BANK_DECKS.length} decks · free, no login`}
     >
-      <div className="flex flex-col gap-12">
-        <section className="rounded-3xl border bg-card/80 p-6 shadow-sm sm:p-8">
-          <h2 className="text-xl font-bold">How to use these decks</h2>
-          <div className="mt-3 flex flex-col gap-3 leading-relaxed text-foreground/85">
-            <p>
-              Work one deck at a time and be honest with the two buttons. A card you half-know is a
-              card you do not know yet: mark it still learning and let it come back. The cards you
-              keep missing are a map of exactly what to re-read in the lessons before your next
-              session.
-            </p>
-            <p>
-              Short daily sessions beat one long cram. Twenty cards a day, every day, with the
-              missed ones repeated, will carry a whole subject into long-term memory far better
-              than a single heroic night before the exam.
-            </p>
-          </div>
-        </section>
+      <div className="card keypoints" style={{ marginTop: 0 }}>
+        <h3>How to use these decks</h3>
+        <ul>
+          <li>
+            Work one deck at a time and be honest with the two buttons. A card you half-know is a
+            card you do not know yet: mark it still learning and let it come back. The cards you
+            keep missing are a map of exactly what to re-read in the lessons before your next
+            session.
+          </li>
+          <li>
+            Short daily sessions beat one long cram. Twenty cards a day, every day, with the missed
+            ones repeated, will carry a whole subject into long-term memory far better than a
+            single heroic night before the exam.
+          </li>
+        </ul>
+      </div>
 
+      <div className="section-head">
+        <div>
+          <h2>Your decks</h2>
+          <p>Grouped by subject, one hundred cards each.</p>
+        </div>
+      </div>
+      <div className="card module-card">
         {SUBJECT_ORDER.map((subject) => (
-          <section key={subject} aria-label={`${subject} flashcard decks`}>
-            <h2 className="text-2xl font-bold">{subject}</h2>
-            <div className="mt-5 grid gap-4 sm:grid-cols-2">
-              {BANK_DECKS.filter((deck) => deck.subject === subject).map((deck) => (
-                <Link
-                  key={deck.slug}
-                  href={`/learn/flashcards/${deck.slug}`}
-                  className="group flex items-center justify-between gap-4 rounded-3xl border bg-card/80 p-5 shadow-sm transition-colors hover:border-primary/50"
-                >
-                  <span>
-                    <span className="font-bold leading-snug group-hover:text-primary">
-                      {deck.topic}
-                    </span>
-                    <span className="mt-1 block text-sm text-muted-foreground">
-                      {deck.flashcards.length} flashcards · flip, shuffle, track progress
-                    </span>
-                  </span>
-                  <ArrowRight
-                    className="size-5 shrink-0 text-primary transition-transform group-hover:translate-x-0.5"
-                    aria-hidden
-                  />
-                </Link>
-              ))}
+          <div className="subject" key={subject} style={{ borderTop: 'none', marginTop: 0 }}>
+            <div className="subject-head">
+              <h4>{subject}</h4>
+              <span>
+                {BANK_DECKS.filter((d) => d.subject === subject).length} decks
+              </span>
             </div>
-          </section>
+            {BANK_DECKS.filter((deck) => deck.subject === subject).map((deck) => (
+              <Link key={deck.slug} href={`/learn/flashcards/${deck.slug}`} className="topic-row">
+                <span className="state" aria-hidden />
+                <span>{deck.topic}</span>
+                <span className="kind">Flashcards</span>
+                <span className="mins">{deck.flashcards.length} cards</span>
+              </Link>
+            ))}
+          </div>
         ))}
       </div>
     </StudyShell>
