@@ -15,9 +15,10 @@ type BrowserGroup = DeckGroup & { decks: BrowserDeck[] }
 type Props = {
   groups: BrowserGroup[]
   hasPaid: boolean
+  bankStats: { decks: number; flashcards: number; mcqs: number }
 }
 
-export function HomeHub({ groups, hasPaid }: Props) {
+export function HomeHub({ groups, hasPaid, bankStats }: Props) {
   const demo = useDemoState()
   const [showCards, setShowCards] = useState(false)
   const [progress, setProgress] = useState<{ known: number; decks: number } | null>(null)
@@ -107,19 +108,19 @@ export function HomeHub({ groups, hasPaid }: Props) {
         <Link href="/quiz" className="rounded-full border bg-card px-5 py-2 text-sm font-semibold transition-colors hover:border-primary/40">2000 سؤال MCQ</Link>
       </div>
 
-      {/* Live stats */}
+      {/* Live stats: original decks + question/flashcard bank */}
       <div className="grid grid-cols-3 gap-3 text-center" dir="rtl">
         <div className="rounded-2xl border bg-card p-4">
-          <p className="text-2xl font-bold text-primary" dir="ltr">{groups.length}</p>
-          <p className="mt-1 text-xs text-muted-foreground sm:text-sm">مادة دراسية</p>
+          <p className="text-2xl font-bold text-primary" dir="ltr">{(totalDecks + bankStats.decks).toLocaleString('en-US')}</p>
+          <p className="mt-1 text-xs text-muted-foreground sm:text-sm">مجموعة كروت وأسئلة</p>
         </div>
         <div className="rounded-2xl border bg-card p-4">
-          <p className="text-2xl font-bold text-primary" dir="ltr">{totalDecks}</p>
-          <p className="mt-1 text-xs text-muted-foreground sm:text-sm">مجموعة كروت</p>
+          <p className="text-2xl font-bold text-primary" dir="ltr">{(totalCards + bankStats.flashcards).toLocaleString('en-US')}</p>
+          <p className="mt-1 text-xs text-muted-foreground sm:text-sm">فلاش كارد</p>
         </div>
         <div className="rounded-2xl border bg-card p-4">
-          <p className="text-2xl font-bold text-primary" dir="ltr">{totalCards.toLocaleString('en-US')}</p>
-          <p className="mt-1 text-xs text-muted-foreground sm:text-sm">كارت تسميع</p>
+          <p className="text-2xl font-bold text-primary" dir="ltr">{bankStats.mcqs.toLocaleString('en-US')}</p>
+          <p className="mt-1 text-xs text-muted-foreground sm:text-sm">سؤال MCQ</p>
         </div>
       </div>
 

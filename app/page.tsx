@@ -3,6 +3,7 @@ import { SiteFooter } from '@/components/site-footer'
 import { HomeHub } from '@/components/home-hub'
 import { getDeckGroups, getDeckSummaries } from '@/lib/decks'
 import { canOpen, getAccess } from '@/lib/access'
+import { BANK_DECKS, TOTAL_BANK_FLASHCARDS, TOTAL_BANK_MCQ } from '@/lib/bank'
 
 // Home page now loads flashcards only; the removed study sections are not passed to HomeHub.
 export default async function HomePage() {
@@ -15,6 +16,7 @@ export default async function HomePage() {
       <main className="mx-auto w-full max-w-5xl flex-1 px-4 py-10">
         <HomeHub
           hasPaid={hasPaid}
+          bankStats={{ decks: BANK_DECKS.length, flashcards: TOTAL_BANK_FLASHCARDS, mcqs: TOTAL_BANK_MCQ }}
           groups={groups
             .map((group) => ({
               ...group,
