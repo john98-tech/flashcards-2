@@ -18,7 +18,7 @@ const plex = IBM_Plex_Sans_Arabic({
   variable: '--font-plex',
 })
 
-const SITE_URL = 'https://kartwketab.vercel.app'
+const SITE_URL = 'https://kartwketab.com'
 
 export const metadata: Metadata = {
   title: {

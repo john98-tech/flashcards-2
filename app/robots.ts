@@ -7,6 +7,6 @@ export default function robots(): MetadataRoute.Robots {
       allow: '/',
       disallow: ['/admin/', '/api/'],
     },
-    sitemap: 'https://kartwketab.vercel.app/sitemap.xml',
+    sitemap: 'https://kartwketab.com/sitemap.xml',
   }
 }
