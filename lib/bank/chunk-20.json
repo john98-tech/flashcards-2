@@ -407,20 +407,20 @@
     {
       "question": "A DNA sequence reads 5'-ATG-3' on coding strand. mRNA sequence is?",
       "options": [
-        "5'-AUG-3'",
-        "5'-UAC-3'",
         "5'-CAU-3'",
-        "3'-AUG-5'"
+        "5'-AUG-3'",
+        "3'-AUG-5'",
+        "5'-UAC-3'"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "Coding strand matches mRNA except T to U."
     },
     {
       "question": "Which histone is not in the nucleosome core octamer?",
       "options": [
-        "H2A",
-        "H1",
         "H3",
+        "H1",
+        "H2A",
         "H4"
       ],
       "answer": 1,
@@ -440,21 +440,21 @@
     {
       "question": "Proofreading by DNA polymerase uses:",
       "options": [
-        "5' to 3' exonuclease",
         "Helicase activity",
-        "Ligase activity",
-        "3' to 5' exonuclease"
+        "3' to 5' exonuclease",
+        "5' to 3' exonuclease",
+        "Ligase activity"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "It excises mismatched base."
     },
     {
       "question": "Okazaki fragments are joined by:",
       "options": [
         "DNA ligase",
-        "Primase",
+        "Telomerase",
         "Topoisomerase",
-        "Telomerase"
+        "Primase"
       ],
       "answer": 0,
       "explanation": "Ligase seals nicks."
@@ -462,53 +462,53 @@
     {
       "question": "Telomerase is best described as:",
       "options": [
-        "DNA polymerase I",
         "Reverse transcriptase with RNA template",
         "RNA polymerase III",
+        "DNA polymerase I",
         "Restriction enzyme"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "It extends telomeres."
     },
     {
       "question": "Microsatellite instability in colon cancer suggests defect in:",
       "options": [
+        "Homologous recombination only",
         "Nucleotide excision repair",
         "Base excision repair only",
-        "Mismatch repair",
-        "Homologous recombination only"
+        "Mismatch repair"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "Lynch syndrome genes."
     },
     {
       "question": "Child with severe photosensitivity and skin cancers likely has defect in:",
       "options": [
-        "Mismatch repair",
         "DNA ligase IV only",
-        "Telomerase",
-        "Nucleotide excision repair"
+        "Mismatch repair",
+        "Nucleotide excision repair",
+        "Telomerase"
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "Xeroderma pigmentosum."
     },
     {
       "question": "DNA glycosylase initiates:",
       "options": [
-        "Base excision repair",
+        "Translation",
         "Mismatch repair",
         "Splicing",
-        "Translation"
+        "Base excision repair"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Removes damaged base."
     },
     {
       "question": "BRCA2 loss impairs:",
       "options": [
-        "Base excision repair",
-        "Homologous recombination",
         "Transcription termination",
+        "Homologous recombination",
+        "Base excision repair",
         "tRNA charging"
       ],
       "answer": 1,
@@ -518,19 +518,19 @@
       "question": "mRNA is synthesized by:",
       "options": [
         "RNA polymerase I",
-        "RNA polymerase III",
         "RNA polymerase II",
-        "DNA polymerase alpha"
+        "DNA polymerase alpha",
+        "RNA polymerase III"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "Pol II makes hnRNA/mRNA."
     },
     {
       "question": "Enhancers differ from promoters because enhancers:",
       "options": [
-        "Must overlap start site",
         "Encode protein",
         "Are only in introns",
+        "Must overlap start site",
         "Can act at distance in either orientation"
       ],
       "answer": 3,
@@ -541,8 +541,8 @@
       "options": [
         "GU ... AG",
         "AUG ... UAA",
-        "TATA ... CAAT",
-        "5' cap ... poly-A"
+        "5' cap ... poly-A",
+        "TATA ... CAAT"
       ],
       "answer": 0,
       "explanation": "Splice donor/acceptor."
@@ -550,98 +550,98 @@
     {
       "question": "One gene producing multiple proteins via exon choice is:",
       "options": [
-        "RNA editing only",
         "Alternative splicing",
+        "Gene duplication",
         "Transposition",
-        "Gene duplication"
+        "RNA editing only"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Different isoforms."
     },
     {
       "question": "5' cap consists of:",
       "options": [
-        "Polyadenine",
-        "CCA end",
         "7-methylguanosine",
-        "Modified uridine only"
+        "Modified uridine only",
+        "Polyadenine",
+        "CCA end"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "Protects mRNA."
     },
     {
       "question": "Amino acid delivery to ribosome is by:",
       "options": [
         "mRNA",
-        "rRNA",
         "snRNA",
-        "tRNA"
+        "tRNA",
+        "rRNA"
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "Anticodon pairing."
     },
     {
       "question": "Degeneracy of code mainly reflects variation at:",
       "options": [
-        "Third codon position",
+        "Stop codon",
         "First position only",
         "Start codon",
-        "Stop codon"
+        "Third codon position"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Wobble."
     },
     {
       "question": "Which is a stop codon?",
       "options": [
         "AUG",
-        "UGA",
         "UGG",
+        "UGA",
         "UUU"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "UAA, UAG, UGA stop."
     },
     {
       "question": "Eukaryotic initiation context around AUG is:",
       "options": [
         "Shine-Dalgarno",
-        "Pribnow box",
         "Kozak sequence",
-        "TATA box"
+        "TATA box",
+        "Pribnow box"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "Kozak aids initiation."
     },
     {
       "question": "Secretory proteins enter ER via:",
       "options": [
-        "Nuclear pore",
-        "Proteasome",
         "Lysosome",
-        "Signal peptide and SRP"
+        "Proteasome",
+        "Signal peptide and SRP",
+        "Nuclear pore"
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "Co-translational translocation."
     },
     {
       "question": "Phosphorylation most often occurs on:",
       "options": [
-        "Serine, threonine, tyrosine",
+        "Cysteine only",
         "Alanine, glycine",
-        "Lysine only",
-        "Cysteine only"
+        "Serine, threonine, tyrosine",
+        "Lysine only"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Hydroxyl side chains."
     },
     {
       "question": "E3 ubiquitin ligase provides:",
       "options": [
-        "ATP hydrolysis only",
+        "DNA unwinding",
         "Substrate specificity",
         "Ribosome binding",
-        "DNA unwinding"
+        "ATP hydrolysis only"
       ],
       "answer": 1,
       "explanation": "Tags specific proteins."
@@ -649,45 +649,45 @@
     {
       "question": "Heat shock proteins primarily:",
       "options": [
+        "Assist folding and prevent aggregation",
         "Synthesize DNA",
         "Degrade lipids",
-        "Assist folding and prevent aggregation",
         "Transport oxygen"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "Chaperones."
     },
     {
       "question": "A mutation creating premature stop is:",
       "options": [
-        "Silent",
+        "Nonsense",
         "Missense",
         "Conservative",
-        "Nonsense"
+        "Silent"
       ],
-      "answer": 3,
+      "answer": 0,
       "explanation": "Truncated protein."
     },
     {
       "question": "A to G mutation is a:",
       "options": [
-        "Transition",
         "Transversion",
         "Frameshift",
+        "Transition",
         "Inversion"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Purine to purine."
     },
     {
       "question": "Anticipation is classic in:",
       "options": [
-        "Mitochondrial deletion only",
-        "Trinucleotide repeat expansion",
         "Balanced translocation",
-        "Aneuploidy"
+        "Mitochondrial deletion only",
+        "Aneuploidy",
+        "Trinucleotide repeat expansion"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Earlier/severe in generations."
     },
     {
@@ -704,109 +704,109 @@
     {
       "question": "Mitochondrial disease is transmitted:",
       "options": [
-        "Father to sons only",
+        "By mother to all children variably",
         "Autosomal dominant",
         "X-linked recessive",
-        "By mother to all children variably"
+        "Father to sons only"
       ],
-      "answer": 3,
+      "answer": 0,
       "explanation": "Maternal inheritance."
     },
     {
       "question": "No male-to-male transmission suggests:",
       "options": [
-        "X-linked inheritance",
         "Autosomal dominant",
-        "Mitochondrial",
-        "Autosomal recessive"
+        "Autosomal recessive",
+        "X-linked inheritance",
+        "Mitochondrial"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Father gives Y to son."
     },
     {
       "question": "Cystic fibrosis inheritance is:",
       "options": [
         "Autosomal dominant",
-        "Autosomal recessive",
         "X-linked dominant",
-        "Mitochondrial"
+        "Mitochondrial",
+        "Autosomal recessive"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "CFTR both alleles."
     },
     {
       "question": "Carrier frequency approx 2q when q is small in Hardy-Weinberg because:",
       "options": [
-        "p^2",
         "q^2",
-        "2pq with p near 1",
-        "p+q"
+        "p^2",
+        "p+q",
+        "2pq with p near 1"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "Heterozygotes 2pq."
     },
     {
       "question": "Taq polymerase is used in PCR because it:",
       "options": [
         "Proofreads perfectly",
-        "Needs RNA primer",
+        "Withstands high denaturation temperature",
         "Works at 0C",
-        "Withstands high denaturation temperature"
+        "Needs RNA primer"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "Thermophilic enzyme."
     },
     {
       "question": "qPCR Ct value inversely relates to:",
       "options": [
-        "Starting template amount",
-        "Primer length only",
+        "Cycle temperature",
         "Amplicon color",
-        "Cycle temperature"
+        "Primer length only",
+        "Starting template amount"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Lower Ct, more template."
     },
     {
       "question": "Sanger sequencing uses:",
       "options": [
-        "Guide RNA",
         "Dideoxynucleotides",
+        "Guide RNA",
         "Fluorescent probes only",
         "Restriction digest"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Chain termination."
     },
     {
       "question": "Whole-exome sequencing targets:",
       "options": [
         "Only mitochondria",
-        "Only repeats",
         "Protein-coding regions",
-        "Ribosomal RNA"
+        "Ribosomal RNA",
+        "Only repeats"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "Exons."
     },
     {
       "question": "Western blot detects:",
       "options": [
-        "DNA",
         "RNA",
+        "Protein",
         "Lipid",
-        "Protein"
+        "DNA"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "Antibody detection."
     },
     {
       "question": "FISH is best to detect:",
       "options": [
         "Specific deletion/amplification in cells",
+        "Enzyme activity",
         "Single nucleotide only always",
-        "Protein folding",
-        "Enzyme activity"
+        "Protein folding"
       ],
       "answer": 0,
       "explanation": "Probe hybridization."
@@ -814,9 +814,9 @@
     {
       "question": "Balanced translocation is detected by:",
       "options": [
-        "Microarray reliably",
-        "Karyotype",
         "Western blot",
+        "Karyotype",
+        "Microarray reliably",
         "PCR of exon only"
       ],
       "answer": 1,
@@ -825,10 +825,10 @@
     {
       "question": "CRISPR-Cas9 requires adjacent:",
       "options": [
-        "TATA box",
         "Poly-A tail",
+        "CCA end",
         "PAM sequence",
-        "CCA end"
+        "TATA box"
       ],
       "answer": 2,
       "explanation": "For Cas9 binding/cutting."
@@ -836,34 +836,34 @@
     {
       "question": "Selectable marker in plasmid allows:",
       "options": [
-        "DNA sequencing",
         "Protein secretion",
+        "Growth only of bacteria with plasmid",
         "Splicing",
-        "Growth only of bacteria with plasmid"
+        "DNA sequencing"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "Antibiotic resistance."
     },
     {
       "question": "CpG methylation usually:",
       "options": [
-        "Represses transcription",
         "Activates always",
-        "Causes splicing",
-        "Adds amino acid"
+        "Adds amino acid",
+        "Represses transcription",
+        "Causes splicing"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Epigenetic silencing."
     },
     {
       "question": "Barr body is:",
       "options": [
-        "Y chromosome",
-        "Inactivated X chromosome",
         "Mitochondrion",
-        "Nucleolus"
+        "Nucleolus",
+        "Y chromosome",
+        "Inactivated X chromosome"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Lyonization."
     },
     {
@@ -871,30 +871,30 @@
       "options": [
         "DNA repair",
         "Translation",
-        "Dimerization of transcription factors",
-        "Lipid binding"
+        "Lipid binding",
+        "Dimerization of transcription factors"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "Protein-protein interaction."
     },
     {
       "question": "Lac operon maximal expression requires:",
       "options": [
-        "Glucose present, lactose absent",
-        "Both absent",
         "Both high",
-        "Lactose present, glucose absent"
+        "Lactose present, glucose absent",
+        "Both absent",
+        "Glucose present, lactose absent"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "CAP-cAMP activation."
     },
     {
       "question": "Rb protein blocks:",
       "options": [
         "G1 to S transition",
+        "Apoptosis only",
         "Mitosis exit",
-        "DNA repair",
-        "Apoptosis only"
+        "DNA repair"
       ],
       "answer": 0,
       "explanation": "E2F inhibition."
@@ -902,19 +902,19 @@
     {
       "question": "Cytochrome c release activates:",
       "options": [
-        "Caspase-8 only",
         "Caspase-9",
+        "DNA ligase",
         "Telomerase",
-        "DNA ligase"
+        "Caspase-8 only"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Apoptosome."
     },
     {
       "question": "Knudson two-hit applies to:",
       "options": [
-        "Oncogenes",
         "Mitochondrial genes",
+        "Oncogenes",
         "Tumor suppressor genes",
         "tRNA genes"
       ],
@@ -924,32 +924,32 @@
     {
       "question": "KRAS mutation locks RAS in:",
       "options": [
-        "GDP inactive state",
         "Nucleus",
-        "Proteasome",
-        "GTP-bound active state"
+        "GDP inactive state",
+        "GTP-bound active state",
+        "Proteasome"
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "Impaired GTP hydrolysis."
     },
     {
       "question": "Imatinib targets:",
       "options": [
-        "BCR-ABL tyrosine kinase",
-        "EGFR only",
         "VEGF",
-        "CD20"
+        "CD20",
+        "EGFR only",
+        "BCR-ABL tyrosine kinase"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "CML therapy."
     },
     {
       "question": "HPV E7 inactivates:",
       "options": [
-        "p53",
+        "APC",
         "Rb",
         "BRCA1",
-        "APC"
+        "p53"
       ],
       "answer": 1,
       "explanation": "E6 targets p53."
@@ -957,23 +957,23 @@
     {
       "question": "Most common CFTR mutation deltaF508 causes:",
       "options": [
-        "No transcription always",
         "Gain of channel",
         "Misfolding and degradation",
-        "Splicing of globin"
+        "Splicing of globin",
+        "No transcription always"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "Trafficking defect."
     },
     {
       "question": "Sickle mutation changes beta-globin amino acid 6 to:",
       "options": [
-        "Lysine",
-        "Glutamine",
         "Alanine",
-        "Valine"
+        "Lysine",
+        "Valine",
+        "Glutamine"
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "Glu to Val."
     },
     {
@@ -990,100 +990,100 @@
     {
       "question": "Bite cells and Heinz bodies suggest:",
       "options": [
+        "Spherocytosis only",
         "Iron deficiency",
         "G6PD deficiency hemolysis",
-        "B12 deficiency",
-        "Spherocytosis only"
+        "B12 deficiency"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Oxidative damage."
     },
     {
       "question": "PKU newborn screening detects high:",
       "options": [
-        "Tyrosine only",
-        "Galactose",
         "Phenylalanine",
-        "Ammonia only"
+        "Tyrosine only",
+        "Ammonia only",
+        "Galactose"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "PAH deficiency."
     },
     {
       "question": "Tay-Sachs lacks hepatosplenomegaly unlike:",
       "options": [
+        "Niemann-Pick disease",
         "Gaucher only",
-        "Hurler",
         "Pompe",
-        "Niemann-Pick disease"
+        "Hurler"
       ],
-      "answer": 3,
+      "answer": 0,
       "explanation": "Classic distinction."
     },
     {
       "question": "Gaucher cells are macrophages filled with:",
       "options": [
+        "Glycogen",
         "Glucocerebroside",
         "Sphingomyelin",
-        "Glycogen",
         "Ceramide only"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "Enzyme deficiency."
     },
     {
       "question": "Kayser-Fleischer rings indicate:",
       "options": [
-        "Hemochromatosis",
         "Wilson disease",
-        "Marfan",
-        "NF1"
+        "Hemochromatosis",
+        "NF1",
+        "Marfan"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Copper in cornea."
     },
     {
       "question": "Bronze diabetes is associated with:",
       "options": [
-        "Wilson",
-        "PKU",
         "Hemochromatosis",
-        "Gaucher"
+        "PKU",
+        "Gaucher",
+        "Wilson"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "Iron pancreas/skin."
     },
     {
       "question": "Upward lens dislocation occurs in:",
       "options": [
         "Homocystinuria",
-        "Wilson",
+        "Marfan syndrome",
         "Down syndrome",
-        "Marfan syndrome"
+        "Wilson"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "Fibrillin defect."
     },
     {
       "question": "Edwards syndrome is trisomy:",
       "options": [
-        "18",
-        "21",
+        "8",
         "13",
-        "8"
+        "21",
+        "18"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Patau 13, Down 21."
     },
     {
       "question": "47,XXY karyotype is:",
       "options": [
+        "Down",
         "Turner",
         "Klinefelter syndrome",
-        "Down",
         "Fragile X"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Male hypogonadism."
     },
     {
@@ -1091,40 +1091,40 @@
       "options": [
         "Williams",
         "Angelman",
-        "DiGeorge 22q11 deletion",
-        "Prader-Willi"
+        "Prader-Willi",
+        "DiGeorge 22q11 deletion"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "TBX1 region."
     },
     {
       "question": "Supravalvular aortic stenosis and elfin facies:",
       "options": [
-        "Marfan",
         "Noonan",
         "Turner",
-        "Williams syndrome"
+        "Williams syndrome",
+        "Marfan"
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "Elastin deletion."
     },
     {
       "question": "Macroorchidism and intellectual disability in male:",
       "options": [
-        "Fragile X syndrome",
-        "Klinefelter",
+        "NF1",
         "Down",
-        "NF1"
+        "Fragile X syndrome",
+        "Klinefelter"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "FMR1 expansion."
     },
     {
       "question": "Becker dystrophy differs by:",
       "options": [
-        "Absent dystrophin",
-        "In-frame dystrophin deletion",
         "Autosomal inheritance",
+        "In-frame dystrophin deletion",
+        "Absent dystrophin",
         "Female only"
       ],
       "answer": 1,
@@ -1133,32 +1133,32 @@
     {
       "question": "Caudate atrophy with chorea:",
       "options": [
-        "Parkinson",
         "Alzheimer",
-        "Huntington disease",
-        "ALS"
+        "ALS",
+        "Parkinson",
+        "Huntington disease"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "HTT CAG."
     },
     {
       "question": "Bilateral vestibular schwannomas:",
       "options": [
-        "NF1",
         "MEN1",
-        "VHL",
-        "NF2"
+        "NF2",
+        "NF1",
+        "VHL"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "Merlin gene."
     },
     {
       "question": "Medullary thyroid cancer and pheochromocytoma:",
       "options": [
         "MEN2 RET",
+        "BRCA1",
         "MEN1 menin",
-        "NF1",
-        "BRCA1"
+        "NF1"
       ],
       "answer": 0,
       "explanation": "RET proto-oncogene."
@@ -1166,75 +1166,75 @@
     {
       "question": "PARP inhibitors exploit BRCA defect via:",
       "options": [
+        "Activating telomerase",
         "Blocking translation",
-        "Synthetic lethality in DNA repair",
         "Inhibiting proteasome",
-        "Activating telomerase"
+        "Synthetic lethality in DNA repair"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Homologous recombination loss."
     },
     {
       "question": "Cholestasis pattern shows predominant rise in:",
       "options": [
-        "ALT only",
         "Troponin",
         "ALP and GGT",
+        "ALT only",
         "Lipase"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "Biliary enzymes."
     },
     {
       "question": "Most specific marker of myocardial injury:",
       "options": [
-        "AST",
+        "Cardiac troponin",
         "LDH",
         "Myoglobin",
-        "Cardiac troponin"
+        "AST"
       ],
-      "answer": 3,
+      "answer": 0,
       "explanation": "Troponin I/T."
     },
     {
       "question": "Lipase preferred over amylase because:",
       "options": [
-        "More specific and longer elevation",
         "Cheaper always",
         "Rises in mumps",
-        "Normal in pancreatitis"
+        "Normal in pancreatitis",
+        "More specific and longer elevation"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Pancreatitis."
     },
     {
       "question": "Fructosamine reflects glucose over:",
       "options": [
         "2-3 months",
-        "2-3 weeks",
         "24 hours",
+        "2-3 weeks",
         "1 year"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Glycated albumin."
     },
     {
       "question": "HbA1c diagnostic threshold for diabetes:",
       "options": [
-        "5.0%",
-        "5.7% exactly diagnostic",
+        "7.5% minimum",
         "6.5% or higher",
-        "7.5% minimum"
+        "5.7% exactly diagnostic",
+        "5.0%"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "Confirm if asymptomatic."
     },
     {
       "question": "Friedewald equation fails with high:",
       "options": [
+        "Albumin",
         "HDL",
         "Glucose",
-        "Albumin",
         "Triglycerides"
       ],
       "answer": 3,
@@ -1245,8 +1245,8 @@
       "options": [
         "Reduced UGT1A1 conjugation",
         "Absent bile duct",
-        "Hemolysis only",
-        "Copper transport"
+        "Copper transport",
+        "Hemolysis only"
       ],
       "answer": 0,
       "explanation": "Unconjugated bilirubin."
@@ -1254,31 +1254,31 @@
     {
       "question": "Best rapid marker of liver synthetic failure:",
       "options": [
-        "ALT",
-        "PT/INR",
+        "GGT",
         "ALP",
-        "GGT"
+        "ALT",
+        "PT/INR"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Clotting factors short half-life."
     },
     {
       "question": "Cystatin C advantage over creatinine:",
       "options": [
-        "Measures urine output",
-        "Direct GFR tracer always",
         "Less dependent on muscle mass",
-        "Unaffected by thyroid/steroids completely"
+        "Direct GFR tracer always",
+        "Unaffected by thyroid/steroids completely",
+        "Measures urine output"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "eGFR marker."
     },
     {
       "question": "Severe hyperglycemia causes measured sodium to be:",
       "options": [
-        "High",
         "Unchanged always",
         "Zero",
+        "High",
         "Falsely low by dilution"
       ],
       "answer": 3,
@@ -1287,86 +1287,86 @@
     {
       "question": "A patient has Na 140, Cl 100, HCO3 15 mmol/L. His anion gap is:",
       "options": [
-        "25 mmol/L",
-        "40 mmol/L",
         "15 mmol/L",
-        "55 mmol/L"
+        "55 mmol/L",
+        "25 mmol/L",
+        "40 mmol/L"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Anion gap = Na - (Cl + HCO3) = 140 - 115 = 25 mmol/L, elevated."
     },
     {
       "question": "Methanol poisoning metabolic acidosis is:",
       "options": [
         "Normal gap",
-        "High anion gap",
         "Respiratory alkalosis only",
-        "Metabolic alkalosis"
+        "Metabolic alkalosis",
+        "High anion gap"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Formic acid."
     },
     {
       "question": "Peaked T waves suggest:",
       "options": [
-        "Hypokalemia",
         "Hypocalcemia",
         "Hyperkalemia",
-        "Hypernatremia"
+        "Hypernatremia",
+        "Hypokalemia"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "ECG emergency."
     },
     {
       "question": "PTH effect on phosphate:",
       "options": [
-        "Raises phosphate always",
         "No effect",
+        "Increases renal excretion, lowers serum phosphate",
         "Blocks vitamin D only",
-        "Increases renal excretion, lowers serum phosphate"
+        "Raises phosphate always"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "Phosphaturic."
     },
     {
       "question": "Refeeding hallmark electrolyte fall:",
       "options": [
-        "Phosphate",
         "Sodium",
-        "Calcium only",
-        "Chloride"
+        "Chloride",
+        "Phosphate",
+        "Calcium only"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Insulin shift."
     },
     {
       "question": "Low ferritin indicates:",
       "options": [
-        "Iron overload",
-        "Iron deficiency",
         "Chronic disease always",
-        "B12 deficiency"
+        "B12 deficiency",
+        "Iron overload",
+        "Iron deficiency"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Storage iron."
     },
     {
       "question": "Elevated methylmalonic acid distinguishes:",
       "options": [
+        "Vitamin D deficiency",
         "Folate from iron",
         "B6 from B1",
-        "B12 deficiency from folate",
-        "Vitamin D deficiency"
+        "B12 deficiency from folate"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "B12 cofactor."
     },
     {
       "question": "Primary hyperthyroidism labs:",
       "options": [
+        "Low TSH, low T4",
         "High TSH, low T4",
         "High TSH, high T4 always",
-        "Low TSH, low T4",
         "Low TSH, high free T4"
       ],
       "answer": 3,
@@ -1375,45 +1375,45 @@
     {
       "question": "Primary adrenal insufficiency ACTH is:",
       "options": [
-        "High",
-        "Low",
+        "Normal always",
         "Absent",
-        "Normal always"
+        "High",
+        "Low"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Loss feedback."
     },
     {
       "question": "PSA limitation is:",
       "options": [
-        "Never raised in cancer",
         "Raised in BPH/prostatitis, not cancer-specific",
+        "Never raised in cancer",
         "Only in females",
         "Measures liver function"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Screening controversy."
     },
     {
       "question": "Phenytoin toxicity risk rises nonlinearly due to:",
       "options": [
-        "Renal excretion only",
-        "Protein binding absent",
+        "First-pass only",
         "Saturable metabolism",
-        "First-pass only"
+        "Protein binding absent",
+        "Renal excretion only"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "Zero-order kinetics."
     },
     {
       "question": "N-acetylcysteine treats acetaminophen by:",
       "options": [
-        "Blocking absorption only",
-        "Alkalinizing urine",
         "Chelating lead",
-        "Replenishing glutathione"
+        "Replenishing glutathione",
+        "Alkalinizing urine",
+        "Blocking absorption only"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "Detoxifies NAPQI."
     },
     {
@@ -1421,8 +1421,8 @@
       "options": [
         "Alcohol dehydrogenase",
         "Aldehyde dehydrogenase",
-        "Xanthine oxidase",
-        "Acetylcholinesterase"
+        "Acetylcholinesterase",
+        "Xanthine oxidase"
       ],
       "answer": 0,
       "explanation": "Toxic alcohol antidote."
@@ -1430,21 +1430,21 @@
     {
       "question": "Basophilic stippling and abdominal colic:",
       "options": [
+        "Gout",
         "Iron deficiency",
         "Lead poisoning",
-        "Porphyria",
-        "Gout"
+        "Porphyria"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "ALA dehydratase inhibition."
     },
     {
       "question": "Photosensitive blistering, high uroporphyrin:",
       "options": [
+        "PKU",
         "Acute intermittent porphyria",
-        "Lead poisoning",
         "Porphyria cutanea tarda",
-        "PKU"
+        "Lead poisoning"
       ],
       "answer": 2,
       "explanation": "UROD deficiency."
@@ -1452,9 +1452,9 @@
     {
       "question": "Allopurinol inhibits:",
       "options": [
-        "HGPRT",
-        "Uricase",
         "Adenosine deaminase",
+        "Uricase",
+        "HGPRT",
         "Xanthine oxidase"
       ],
       "answer": 3,
@@ -1463,45 +1463,45 @@
     {
       "question": "SIADH urine osmolality is:",
       "options": [
-        "Inappropriately concentrated",
-        "Maximally dilute",
         "Zero",
+        "Maximally dilute",
+        "Inappropriately concentrated",
         "Equal to water"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "ADH excess."
     },
     {
       "question": "ApoB48 is found on:",
       "options": [
+        "VLDL only",
         "LDL only",
-        "Chylomicrons",
         "HDL",
-        "VLDL only"
+        "Chylomicrons"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Intestinal particles."
     },
     {
       "question": "Hyperammonemia with high orotic acid:",
       "options": [
+        "OTC deficiency",
         "PKU",
         "MSUD",
-        "OTC deficiency",
         "Galactosemia"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "Urea cycle."
     },
     {
       "question": "Downward lens dislocation and thrombosis:",
       "options": [
+        "Homocystinuria",
         "Marfan",
-        "Wilson",
         "Gaucher",
-        "Homocystinuria"
+        "Wilson"
       ],
-      "answer": 3,
+      "answer": 0,
       "explanation": "Cystathionine beta-synthase."
     }
   ]

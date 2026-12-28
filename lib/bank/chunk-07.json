@@ -407,42 +407,42 @@
     {
       "question": "Which structure is the first to receive glomerular filtrate?",
       "options": [
-        "Bowman capsule",
-        "Loop of Henle",
         "Collecting duct",
+        "Loop of Henle",
+        "Bowman capsule",
         "Proximal convoluted tubule"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Filtrate passes from glomerular capillaries into Bowman space before entering the proximal tubule."
     },
     {
       "question": "Long loops of Henle extending deep into the medulla belong mainly to which nephrons?",
       "options": [
         "Cortical nephrons",
+        "Collecting duct nephrons",
         "Juxtamedullary nephrons",
-        "Superficial nephrons only",
-        "Collecting duct nephrons"
+        "Superficial nephrons only"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Juxtamedullary nephrons generate the deep medullary gradient needed for concentrated urine."
     },
     {
       "question": "Which cells form the visceral layer of Bowman capsule?",
       "options": [
+        "Parietal epithelial cells",
         "Endothelial cells",
         "Mesangial cells",
-        "Podocytes",
-        "Parietal epithelial cells"
+        "Podocytes"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "Podocyte foot processes wrap glomerular capillaries and form the slit diaphragm."
     },
     {
       "question": "Nephrin is a key protein of which structure?",
       "options": [
+        "Tight junction of proximal tubule",
         "Basement membrane collagen",
         "Macula densa",
-        "Tight junction of proximal tubule",
         "Slit diaphragm"
       ],
       "answer": 3,
@@ -451,65 +451,65 @@
     {
       "question": "The negative charge of the glomerular basement membrane mainly comes from:",
       "options": [
-        "Heparan sulfate proteoglycans",
         "Albumin",
+        "Aquaporin-1",
         "Fibrinogen",
-        "Aquaporin-1"
+        "Heparan sulfate proteoglycans"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Heparan sulfate repels negatively charged albumin."
     },
     {
       "question": "A healthy GFR is closest to:",
       "options": [
+        "10 mL/min",
         "40 mL/min",
-        "110 mL/min",
         "400 mL/min",
-        "10 mL/min"
+        "110 mL/min"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Normal GFR is roughly 90-120 mL/min/1.73 m2."
     },
     {
       "question": "Filtration fraction is calculated as:",
       "options": [
         "Clearance of PAH / inulin",
+        "Urine flow / GFR",
         "Renal plasma flow / GFR",
-        "GFR / renal plasma flow",
-        "Urine flow / GFR"
+        "GFR / renal plasma flow"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "It is the fraction of plasma flow that is filtered, normally about 0.20."
     },
     {
       "question": "PAH clearance estimates renal plasma flow because PAH is:",
       "options": [
         "Stored in medulla",
+        "Filtered and secreted",
         "Converted to urea",
-        "Only reabsorbed",
-        "Filtered and secreted"
+        "Only reabsorbed"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "Near-complete extraction by filtration plus secretion makes clearance approximate plasma flow."
     },
     {
       "question": "Inulin clearance measures GFR because inulin is:",
       "options": [
-        "Freely filtered, not reabsorbed or secreted",
         "Protein bound",
         "Secreted only",
+        "Freely filtered, not reabsorbed or secreted",
         "Reabsorbed only"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Its urinary excretion equals its filtered load."
     },
     {
       "question": "Creatinine clearance overestimates GFR mainly because creatinine is:",
       "options": [
-        "Reabsorbed in collecting duct",
-        "Secreted by proximal tubule",
         "Synthesised in glomerulus",
-        "Filtered incompletely"
+        "Secreted by proximal tubule",
+        "Filtered incompletely",
+        "Reabsorbed in collecting duct"
       ],
       "answer": 1,
       "explanation": "Tubular secretion adds creatinine beyond the filtered amount."
@@ -517,19 +517,19 @@
     {
       "question": "Increased NaCl at the macula densa normally causes:",
       "options": [
-        "Increased renin release",
-        "Afferent dilation and higher GFR",
         "Afferent constriction and lower GFR",
-        "Efferent dilation only"
+        "Afferent dilation and higher GFR",
+        "Efferent dilation only",
+        "Increased renin release"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "This is tubuloglomerular feedback."
     },
     {
       "question": "Moderate efferent arteriolar constriction will:",
       "options": [
-        "Raise renal plasma flow",
         "Abolish filtration",
+        "Raise renal plasma flow",
         "Lower glomerular pressure",
         "Raise filtration fraction"
       ],
@@ -540,9 +540,9 @@
       "question": "Afferent arteriolar constriction will:",
       "options": [
         "Decrease GFR",
-        "Increase renal blood flow",
+        "Increase GFR",
         "Increase filtration fraction greatly",
-        "Increase GFR"
+        "Increase renal blood flow"
       ],
       "answer": 0,
       "explanation": "Less inflow lowers glomerular hydrostatic pressure."
@@ -550,10 +550,10 @@
     {
       "question": "Which force opposes glomerular filtration?",
       "options": [
-        "Glomerular hydrostatic pressure",
-        "Capillary oncotic pressure",
         "Bowman capsule oncotic pressure near zero",
-        "Renal vein pressure fall"
+        "Capillary oncotic pressure",
+        "Renal vein pressure fall",
+        "Glomerular hydrostatic pressure"
       ],
       "answer": 1,
       "explanation": "Plasma proteins retain water within capillaries."
@@ -561,8 +561,8 @@
     {
       "question": "Most filtered sodium and water are reabsorbed in the:",
       "options": [
-        "Collecting duct",
         "Distal tubule",
+        "Collecting duct",
         "Proximal convoluted tubule",
         "Thin ascending limb"
       ],
@@ -573,31 +573,31 @@
       "question": "SGLT2 is located mainly in the:",
       "options": [
         "Thick ascending limb",
+        "Early proximal tubule",
         "Principal cell",
-        "Macula densa",
-        "Early proximal tubule"
+        "Macula densa"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "It reabsorbs most filtered glucose with sodium."
     },
     {
       "question": "Proximal bicarbonate reabsorption depends most directly on:",
       "options": [
-        "NHE3 and carbonic anhydrase",
-        "NKCC2",
         "Pendrin",
-        "ENaC"
+        "NKCC2",
+        "ENaC",
+        "NHE3 and carbonic anhydrase"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Secreted H+ titrates filtered bicarbonate to CO2 and water."
     },
     {
       "question": "Penicillin elimination is enhanced by which proximal process?",
       "options": [
-        "Glucose cotransport",
-        "Organic anion secretion",
         "Urea recycling",
-        "Calcium reabsorption"
+        "Organic anion secretion",
+        "Calcium reabsorption",
+        "Glucose cotransport"
       ],
       "answer": 1,
       "explanation": "Probenecid blocks this secretion and prolongs penicillin action."
@@ -606,9 +606,9 @@
       "question": "Glucosuria with normal plasma glucose suggests:",
       "options": [
         "Efferent constriction",
-        "Diabetes insipidus",
+        "High ADH",
         "Proximal tubule dysfunction",
-        "High ADH"
+        "Diabetes insipidus"
       ],
       "answer": 2,
       "explanation": "Failure to reabsorb filtered glucose occurs in Fanconi syndrome."
@@ -616,23 +616,23 @@
     {
       "question": "PTH increases urinary phosphate excretion by:",
       "options": [
-        "Blocking NKCC2",
         "Increasing GFR only",
         "Stimulating NaPi cotransporters",
-        "Inhibiting proximal NaPi cotransporters"
+        "Inhibiting proximal NaPi cotransporters",
+        "Blocking NKCC2"
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "Less proximal reabsorption means more phosphate excreted."
     },
     {
       "question": "The thin descending limb is most permeable to:",
       "options": [
-        "Water",
-        "Urea only",
         "Potassium",
-        "Sodium chloride"
+        "Sodium chloride",
+        "Urea only",
+        "Water"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Water leaves into the hyperosmotic medulla."
     },
     {
@@ -640,8 +640,8 @@
       "options": [
         "Chloride",
         "Water",
-        "Potassium",
-        "Sodium"
+        "Sodium",
+        "Potassium"
       ],
       "answer": 1,
       "explanation": "Salt reabsorption without water dilutes tubular fluid."
@@ -649,63 +649,63 @@
     {
       "question": "NKCC2 transports which ions into thick ascending limb cells?",
       "options": [
-        "H and bicarbonate",
-        "Ca and phosphate",
+        "Na and glucose",
         "Na, K and 2Cl",
-        "Na and glucose"
+        "Ca and phosphate",
+        "H and bicarbonate"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "Its stoichiometry gives the transporter its name."
     },
     {
       "question": "The medullary osmotic gradient is generated mainly by:",
       "options": [
-        "Glomerular filtration",
-        "Vasa recta secretion",
         "Collecting duct water loss alone",
-        "Countercurrent multiplication in loops of Henle"
+        "Glomerular filtration",
+        "Countercurrent multiplication in loops of Henle",
+        "Vasa recta secretion"
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "Ascending limb salt transport multiplied by opposite flows builds the gradient."
     },
     {
       "question": "Vasa recta function primarily as:",
       "options": [
-        "Countercurrent exchangers",
         "Filtration barriers",
         "Hormone-secreting vessels",
+        "Countercurrent exchangers",
         "Countercurrent multipliers"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "They preserve the gradient while supplying blood."
     },
     {
       "question": "Thiazide diuretics block:",
       "options": [
-        "NKCC2",
-        "NCC",
         "ENaC",
-        "Carbonic anhydrase"
+        "Carbonic anhydrase",
+        "NKCC2",
+        "NCC"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "NCC is the distal convoluted tubule Na-Cl cotransporter."
     },
     {
       "question": "TRPV5 channels mediate reabsorption of:",
       "options": [
         "Phosphate",
-        "Sodium",
         "Calcium",
-        "Magnesium only"
+        "Magnesium only",
+        "Sodium"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "They are apical calcium channels in distal tubule cells."
     },
     {
       "question": "Principal cells reabsorb sodium mainly through:",
       "options": [
-        "SGLT2",
         "NKCC2",
+        "SGLT2",
         "NCC",
         "ENaC"
       ],
@@ -715,12 +715,12 @@
     {
       "question": "Alpha-intercalated cells secrete:",
       "options": [
+        "Bicarbonate",
         "Hydrogen ions",
-        "Sodium",
         "Glucose",
-        "Bicarbonate"
+        "Sodium"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "They acidify urine and generate new bicarbonate for blood."
     },
     {
@@ -728,8 +728,8 @@
       "options": [
         "Sodium",
         "Bicarbonate",
-        "Potassium",
-        "Calcium"
+        "Calcium",
+        "Potassium"
       ],
       "answer": 1,
       "explanation": "It secretes bicarbonate when base must be excreted."
@@ -748,64 +748,64 @@
     {
       "question": "ADH release is most sensitive to changes in:",
       "options": [
-        "Plasma calcium",
+        "Plasma osmolality",
         "Blood glucose",
-        "Urine pH",
-        "Plasma osmolality"
+        "Plasma calcium",
+        "Urine pH"
       ],
-      "answer": 3,
+      "answer": 0,
       "explanation": "Small osmolality rises trigger ADH and thirst."
     },
     {
       "question": "Aldosterone increases expression of:",
       "options": [
-        "ENaC and Na/K-ATPase",
-        "SGLT2 and GLUT2",
+        "NKCC2 and NCC",
         "Aquaporin-1 only",
-        "NKCC2 and NCC"
+        "ENaC and Na/K-ATPase",
+        "SGLT2 and GLUT2"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "This retains sodium and promotes potassium secretion."
     },
     {
       "question": "Renin cleaves angiotensinogen to form:",
       "options": [
-        "Angiotensin II",
         "Angiotensin I",
-        "Aldosterone",
-        "Bradykinin"
+        "Bradykinin",
+        "Angiotensin II",
+        "Aldosterone"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "ACE then converts angiotensin I to angiotensin II."
     },
     {
       "question": "ACE is abundant on endothelium of the:",
       "options": [
-        "Vasa recta only",
-        "Liver sinusoids",
         "Pulmonary capillaries",
-        "Glomerular podocytes"
+        "Glomerular podocytes",
+        "Vasa recta only",
+        "Liver sinusoids"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "Pulmonary endothelium is a major site of conversion."
     },
     {
       "question": "Angiotensin II preferentially constricts which glomerular vessel at moderate levels?",
       "options": [
-        "Vasa recta",
+        "Efferent arteriole",
         "Peritubular capillary",
-        "Afferent arteriole",
-        "Efferent arteriole"
+        "Vasa recta",
+        "Afferent arteriole"
       ],
-      "answer": 3,
+      "answer": 0,
       "explanation": "This preserves GFR when perfusion pressure falls."
     },
     {
       "question": "ANP is released mainly from:",
       "options": [
         "Atrial myocytes",
-        "Juxtaglomerular cells",
         "Adrenal cortex",
+        "Juxtaglomerular cells",
         "Ventricular myocytes"
       ],
       "answer": 0,
@@ -814,10 +814,10 @@
     {
       "question": "Which stimulus increases renin release?",
       "options": [
-        "High afferent pressure",
+        "High angiotensin II",
         "Beta-1 sympathetic activation",
         "High distal NaCl",
-        "High angiotensin II"
+        "High afferent pressure"
       ],
       "answer": 1,
       "explanation": "Sympathetic beta-1 signalling stimulates granular cells."
@@ -826,9 +826,9 @@
       "question": "ACE inhibitor cough is attributed to increased:",
       "options": [
         "Prostaglandin E2 only",
-        "Aldosterone",
+        "Renin substrate",
         "Bradykinin",
-        "Renin substrate"
+        "Aldosterone"
       ],
       "answer": 2,
       "explanation": "ACE normally breaks down bradykinin."
@@ -836,155 +836,155 @@
     {
       "question": "Total body water in a lean adult man is about what fraction of body weight?",
       "options": [
-        "80 percent",
-        "20 percent",
+        "60 percent",
         "40 percent",
-        "60 percent"
+        "80 percent",
+        "20 percent"
       ],
-      "answer": 3,
+      "answer": 0,
       "explanation": "Intracellular fluid is about 40 percent and extracellular about 20 percent."
     },
     {
       "question": "Plasma volume is approximately what fraction of body weight?",
       "options": [
-        "5 percent",
         "15 percent",
         "25 percent",
-        "40 percent"
+        "40 percent",
+        "5 percent"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Interstitial fluid is about 15 percent and plasma about 5 percent."
     },
     {
       "question": "Calculated plasma osmolality uses sodium multiplied by:",
       "options": [
-        "One",
         "Two",
+        "One",
         "Four",
         "Ten"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Sodium and its accompanying anions dominate osmolality."
     },
     {
       "question": "Which solute is an ineffective osmole for cell volume?",
       "options": [
-        "Sodium chloride",
         "Glucose in insulin deficiency",
-        "Urea",
-        "Mannitol"
+        "Mannitol",
+        "Sodium chloride",
+        "Urea"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "Urea crosses cell membranes and does not sustain water shifts."
     },
     {
       "question": "Infusion of hypertonic saline will initially:",
       "options": [
+        "Shrink cells by drawing water out",
         "Lower plasma osmolality",
-        "Stop ADH release",
         "Expand intracellular fluid",
-        "Shrink cells by drawing water out"
+        "Stop ADH release"
       ],
-      "answer": 3,
+      "answer": 0,
       "explanation": "Water moves from intracellular to extracellular fluid."
     },
     {
       "question": "Extracellular fluid volume is determined mainly by total body:",
       "options": [
-        "Sodium",
-        "Calcium",
+        "Potassium",
         "Phosphate",
-        "Potassium"
+        "Sodium",
+        "Calcium"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Water follows sodium to maintain osmolality."
     },
     {
       "question": "Insulin shifts potassium:",
       "options": [
-        "Out of cells",
         "Into cells",
         "Into urine directly",
-        "Into bone"
+        "Into bone",
+        "Out of cells"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "It stimulates Na/K-ATPase, useful in hyperkalaemia treatment."
     },
     {
       "question": "Alkalosis tends to cause:",
       "options": [
-        "Calcium excretion only",
-        "Hyperkalaemia by cellular shift",
         "Hypokalaemia by cellular shift",
-        "No potassium change"
+        "No potassium change",
+        "Calcium excretion only",
+        "Hyperkalaemia by cellular shift"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "H+ leaves cells and potassium enters to maintain electroneutrality."
     },
     {
       "question": "Peaked T waves and widened QRS most suggest:",
       "options": [
         "Hypocalcaemia",
-        "Hypermagnesaemia",
         "Hypokalaemia",
-        "Hyperkalaemia"
+        "Hyperkalaemia",
+        "Hypermagnesaemia"
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "These are classic hyperkalaemia ECG changes."
     },
     {
       "question": "U waves are most associated with:",
       "options": [
-        "Hypokalaemia",
+        "Hyperkalaemia",
         "Hypernatraemia",
         "Metabolic acidosis",
-        "Hyperkalaemia"
+        "Hypokalaemia"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Hypokalaemia also flattens T waves."
     },
     {
       "question": "PTH secretion rises in response to low:",
       "options": [
+        "Calcitriol",
         "Magnesium excess",
         "Ionised calcium",
-        "Phosphate only",
-        "Calcitriol"
+        "Phosphate only"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Calcium-sensing receptors on parathyroid cells detect ionised calcium."
     },
     {
       "question": "FGF23 primarily causes:",
       "options": [
-        "Sodium retention",
+        "Calcium wasting",
         "Phosphate retention",
-        "Renal phosphate wasting",
-        "Calcium wasting"
+        "Sodium retention",
+        "Renal phosphate wasting"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "It inhibits proximal phosphate reabsorption and calcitriol synthesis."
     },
     {
       "question": "New bicarbonate is generated when the kidney excretes H+ as:",
       "options": [
-        "Bicarbonate",
-        "Urea",
         "Free H+ only",
-        "Ammonium and titratable acid"
+        "Ammonium and titratable acid",
+        "Bicarbonate",
+        "Urea"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "Buffering excreted H+ allows large acid excretion."
     },
     {
       "question": "In chronic respiratory acidosis, plasma bicarbonate is:",
       "options": [
-        "High",
-        "Unchanged by kidney",
+        "Normal",
         "Low",
-        "Normal"
+        "High",
+        "Unchanged by kidney"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Renal compensation retains and generates bicarbonate."
     },
     {
@@ -1013,52 +1013,52 @@
       "question": "Fanconi syndrome most closely resembles which RTA type?",
       "options": [
         "Type 4",
-        "No acidosis",
+        "Type 2 proximal",
         "Type 1",
-        "Type 2 proximal"
+        "No acidosis"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "Proximal bicarbonate wasting causes type 2 RTA."
     },
     {
       "question": "Type 4 RTA typically features:",
       "options": [
-        "Hyperkalaemia",
         "Severe alkalosis",
-        "High aldosterone effect",
-        "Hypokalaemia"
+        "Hyperkalaemia",
+        "Hypokalaemia",
+        "High aldosterone effect"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "Aldosterone deficiency or resistance impairs potassium and H+ excretion."
     },
     {
       "question": "Furosemide acts in the:",
       "options": [
-        "Proximal tubule",
         "Thick ascending limb",
+        "Collecting duct",
         "Distal tubule",
-        "Collecting duct"
+        "Proximal tubule"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "It blocks NKCC2."
     },
     {
       "question": "Loop diuretics increase urinary excretion of:",
       "options": [
-        "Bicarbonate only",
-        "Protein",
         "Calcium",
-        "Glucose"
+        "Glucose",
+        "Protein",
+        "Bicarbonate only"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "Loss of lumen-positive voltage reduces paracellular calcium reabsorption."
     },
     {
       "question": "Thiazides tend to cause:",
       "options": [
+        "Hypocalcaemia",
         "Hyperkalaemia",
         "Metabolic acidosis",
-        "Hypocalcaemia",
         "Hypercalcaemia"
       ],
       "answer": 3,
@@ -1067,34 +1067,34 @@
     {
       "question": "Spironolactone can cause:",
       "options": [
-        "Hyperkalaemia",
-        "Ototoxicity",
         "Glucosuria",
-        "Hypokalaemia"
+        "Hypokalaemia",
+        "Hyperkalaemia",
+        "Ototoxicity"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Aldosterone blockade reduces potassium excretion."
     },
     {
       "question": "Amiloride blocks:",
       "options": [
         "NCC",
+        "NKCC2",
         "ENaC",
-        "Carbonic anhydrase",
-        "NKCC2"
+        "Carbonic anhydrase"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "It is a direct epithelial sodium channel blocker."
     },
     {
       "question": "Acetazolamide causes urine to become:",
       "options": [
-        "Glucose rich",
-        "More acidic",
         "More alkaline",
-        "Protein rich"
+        "More acidic",
+        "Protein rich",
+        "Glucose rich"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "Bicarbonate wasting alkalinises urine and acidifies blood."
     },
     {
@@ -1102,21 +1102,21 @@
       "options": [
         "Hypoglycaemia",
         "Bradycardia",
-        "Bronchospasm",
-        "Initial extracellular volume expansion"
+        "Initial extracellular volume expansion",
+        "Bronchospasm"
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "It draws water into extracellular fluid before diuresis."
     },
     {
       "question": "SGLT2 inhibitors reduce intraglomerular pressure partly by:",
       "options": [
+        "Blocking macula densa feedback",
         "Increasing distal NaCl delivery and tubuloglomerular feedback",
         "Constricting efferent arteriole",
-        "Raising ADH",
-        "Blocking macula densa feedback"
+        "Raising ADH"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "More distal NaCl triggers afferent constriction."
     },
     {
@@ -1133,195 +1133,195 @@
     {
       "question": "Bladder storage is promoted by beta-3 mediated:",
       "options": [
-        "Ureteric peristalsis",
-        "Detrusor contraction",
+        "External sphincter relaxation",
         "Detrusor relaxation",
-        "External sphincter relaxation"
+        "Ureteric peristalsis",
+        "Detrusor contraction"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "Sympathetic activity relaxes detrusor during filling."
     },
     {
       "question": "The external urethral sphincter is controlled by the:",
       "options": [
-        "Vagus nerve",
-        "Pelvic nerve",
         "Hypogastric nerve",
-        "Pudendal nerve"
+        "Pudendal nerve",
+        "Pelvic nerve",
+        "Vagus nerve"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "Somatic pudendal fibres allow voluntary control."
     },
     {
       "question": "Sacral parasympathetic outflow to bladder arises from:",
       "options": [
-        "S2-S4",
-        "C3-C5",
+        "L2-L4",
         "T10-L1",
-        "L2-L4"
+        "C3-C5",
+        "S2-S4"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "These segments form the sacral micturition reflex."
     },
     {
       "question": "ADH increases inner medullary urea reabsorption via:",
       "options": [
-        "SGLT1",
         "UT-A1 transporters",
         "ENaC",
+        "SGLT1",
         "NKCC2"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Urea recycling supports medullary hyperosmolality."
     },
     {
       "question": "Positive free water clearance indicates:",
       "options": [
-        "No urine flow",
-        "Concentrated urine production",
         "Excretion of solute-free water",
+        "Concentrated urine production",
+        "No urine flow",
         "ADH excess"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "It occurs when urine is dilute relative to plasma."
     },
     {
       "question": "Dilute urine formation requires salt reabsorption without water in the:",
       "options": [
-        "Glomerulus",
-        "Bowman capsule",
         "Proximal tubule",
-        "Thick ascending limb"
+        "Glomerulus",
+        "Thick ascending limb",
+        "Bowman capsule"
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "This segment is the diluting segment."
     },
     {
       "question": "Maximum urine concentration in humans is about:",
       "options": [
-        "1200 mOsm/kg",
-        "3000 mOsm/kg",
         "300 mOsm/kg",
-        "600 mOsm/kg"
+        "3000 mOsm/kg",
+        "600 mOsm/kg",
+        "1200 mOsm/kg"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "This requires a full medullary gradient and ADH."
     },
     {
       "question": "Central diabetes insipidus responds to desmopressin because:",
       "options": [
-        "Kidneys are resistant",
-        "ADH is deficient but kidneys can respond",
         "Aldosterone is high",
-        "Glucose is high"
+        "Glucose is high",
+        "Kidneys are resistant",
+        "ADH is deficient but kidneys can respond"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Replacing ADH restores aquaporin insertion."
     },
     {
       "question": "Nephrogenic diabetes insipidus can be caused by:",
       "options": [
         "Thiazides only as treatment",
+        "Desmopressin",
         "Low calcium",
-        "Lithium",
-        "Desmopressin"
+        "Lithium"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "Lithium impairs collecting duct ADH signalling."
     },
     {
       "question": "SIADH typically shows:",
       "options": [
-        "Hyperkalaemia and alkalosis",
-        "Polyuria and thirst",
+        "Hyponatraemia and concentrated urine",
         "Hypernatraemia and dilute urine",
-        "Hyponatraemia and concentrated urine"
+        "Hyperkalaemia and alkalosis",
+        "Polyuria and thirst"
       ],
-      "answer": 3,
+      "answer": 0,
       "explanation": "Water retention dilutes plasma sodium."
     },
     {
       "question": "Primary aldosteronism shows renin that is:",
       "options": [
-        "Suppressed",
         "Normal with high potassium",
-        "Unmeasurable due to ACE",
-        "High"
+        "High",
+        "Suppressed",
+        "Unmeasurable due to ACE"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Volume expansion suppresses renin despite high aldosterone."
     },
     {
       "question": "Bartter syndrome mimics chronic use of:",
       "options": [
-        "Thiazides",
-        "Loop diuretics",
+        "Spironolactone",
         "Acetazolamide",
-        "Spironolactone"
+        "Loop diuretics",
+        "Thiazides"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Thick ascending limb transport is defective."
     },
     {
       "question": "Gitelman syndrome is distinguished by:",
       "options": [
+        "Hypertension",
         "Hyperkalaemia",
         "Hypercalciuria",
-        "Hypocalciuria and hypomagnesaemia",
-        "Hypertension"
+        "Hypocalciuria and hypomagnesaemia"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "It mimics thiazide action at NCC."
     },
     {
       "question": "Liddle syndrome responds best to:",
       "options": [
         "Furosemide",
+        "Amiloride",
         "Acetazolamide",
-        "Spironolactone",
-        "Amiloride"
+        "Spironolactone"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "ENaC is constitutively active independent of aldosterone."
     },
     {
       "question": "Heavy albuminuria most directly indicates injury to:",
       "options": [
-        "Glomerular filtration barrier",
-        "Collecting duct",
+        "Proximal tubule only",
         "Ureter",
-        "Proximal tubule only"
+        "Collecting duct",
+        "Glomerular filtration barrier"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Podocyte or basement membrane injury lets albumin through."
     },
     {
       "question": "Renal blood flow is about what share of resting cardiac output?",
       "options": [
         "5 percent",
+        "2 percent",
         "20-25 percent",
-        "50 percent",
-        "2 percent"
+        "50 percent"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "High flow supports filtration."
     },
     {
       "question": "NSAIDs are most likely to precipitate renal failure when GFR depends on:",
       "options": [
         "ANP",
-        "Angiotensin II efferent tone only",
         "Prostaglandin afferent dilation",
+        "Angiotensin II efferent tone only",
         "ADH"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "Volume depletion makes afferent dilation prostaglandin dependent."
     },
     {
       "question": "Renal sympathetic activation increases sodium reabsorption and:",
       "options": [
-        "Blocks ENaC",
         "Dilates afferent arteriole",
+        "Blocks ENaC",
         "Suppresses renin",
         "Stimulates renin"
       ],
@@ -1331,142 +1331,142 @@
     {
       "question": "Erythropoietin production increases when renal tissue is:",
       "options": [
-        "Hypoxic",
-        "Alkalotic",
         "Hypercalcaemic",
-        "Hyperoxic"
+        "Hyperoxic",
+        "Hypoxic",
+        "Alkalotic"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "HIF stabilisation drives erythropoietin transcription."
     },
     {
       "question": "1-alpha-hydroxylase in kidney is stimulated by:",
       "options": [
-        "Calcitriol excess",
         "PTH",
         "FGF23",
-        "Hypercalcaemia"
+        "Hypercalcaemia",
+        "Calcitriol excess"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "PTH promotes calcitriol formation."
     },
     {
       "question": "Urine specific gravity can be falsely high with:",
       "options": [
+        "Low ADH",
         "Diabetes insipidus",
         "Dilute urine",
-        "Glucosuria or radiographic contrast",
-        "Low ADH"
+        "Glucosuria or radiographic contrast"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "Large solutes raise density more than osmolality."
     },
     {
       "question": "A BUN-to-creatinine ratio above 20 often suggests:",
       "options": [
-        "Glomerulonephritis",
-        "Postrenal obstruction only",
         "Intrinsic tubular necrosis",
-        "Prerenal azotaemia"
+        "Prerenal azotaemia",
+        "Postrenal obstruction only",
+        "Glomerulonephritis"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "Urea reabsorption rises in prerenal states."
     },
     {
       "question": "Which segment reabsorbs amino acids almost completely?",
       "options": [
-        "Proximal convoluted tubule",
+        "Collecting duct",
         "Thin descending limb",
-        "Distal tubule",
-        "Collecting duct"
+        "Proximal convoluted tubule",
+        "Distal tubule"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Sodium-coupled transporters reclaim filtered amino acids."
     },
     {
       "question": "Magnesium reabsorption occurs largely in the:",
       "options": [
-        "Glomerulus",
         "Thick ascending limb",
+        "Ureter",
         "Bowman capsule",
-        "Ureter"
+        "Glomerulus"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Paracellular transport driven by lumen-positive voltage is important."
     },
     {
       "question": "The lumen-positive voltage in thick ascending limb is generated by:",
       "options": [
-        "Pendrin",
-        "ENaC sodium entry",
+        "Aquaporin-2",
         "Potassium recycling through ROMK",
-        "Aquaporin-2"
+        "ENaC sodium entry",
+        "Pendrin"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "K+ back-leak makes lumen positive, driving Ca and Mg reabsorption."
     },
     {
       "question": "Which hormone increases distal calcium reabsorption while causing phosphaturia?",
       "options": [
-        "ADH",
+        "PTH",
         "ANP",
         "Aldosterone",
-        "PTH"
+        "ADH"
       ],
-      "answer": 3,
+      "answer": 0,
       "explanation": "PTH conserves calcium but wastes phosphate."
     },
     {
       "question": "Hypomagnesaemia can cause refractory:",
       "options": [
+        "Metabolic alkalosis only",
         "Hypokalaemia and hypocalcaemia",
         "Hyponatraemia only",
-        "Metabolic alkalosis only",
         "Hyperkalaemia and hypercalcaemia"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "Magnesium is needed for PTH action and potassium handling."
     },
     {
       "question": "Osmoreceptors are located mainly in the:",
       "options": [
         "Adrenal medulla",
-        "Hypothalamus",
+        "Macula densa",
         "Carotid body",
-        "Macula densa"
+        "Hypothalamus"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "They regulate ADH and thirst."
     },
     {
       "question": "Baroreceptor-mediated ADH release becomes important during:",
       "options": [
-        "Alkalosis",
-        "Small osmolality changes",
         "Significant hypovolaemia or hypotension",
-        "Hypercalcaemia"
+        "Alkalosis",
+        "Hypercalcaemia",
+        "Small osmolality changes"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "Volume defence can override osmolality."
     },
     {
       "question": "Which diuretic is most useful for acute pulmonary oedema?",
       "options": [
         "Acetazolamide",
-        "Mannitol",
+        "Loop diuretic",
         "Thiazide",
-        "Loop diuretic"
+        "Mannitol"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "Furosemide gives rapid potent natriuresis and venodilation."
     },
     {
       "question": "Which electrolyte abnormality is shared by loop and thiazide diuretics?",
       "options": [
         "Hypokalaemia",
-        "Hypernatraemia",
+        "Hyperkalaemia",
         "Hypocalcaemia in both",
-        "Hyperkalaemia"
+        "Hypernatraemia"
       ],
       "answer": 0,
       "explanation": "Increased distal sodium delivery drives potassium secretion."
@@ -1474,34 +1474,34 @@
     {
       "question": "Urinary concentrating ability is lost earliest when which structure is damaged?",
       "options": [
-        "Glomerulus",
-        "Medullary loop and collecting duct system",
         "Proximal tubule only",
-        "Bladder"
+        "Bladder",
+        "Glomerulus",
+        "Medullary loop and collecting duct system"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "The medullary gradient and ADH response are required."
     },
     {
       "question": "Which finding best supports prerenal acute kidney injury?",
       "options": [
+        "Fractional sodium excretion below 1 percent",
         "Urine osmolality below 300 mOsm/kg",
         "Urine sodium above 40 mmol/L",
-        "Fractional sodium excretion below 1 percent",
         "Muddy brown casts"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "Avid sodium retention gives low fractional sodium excretion."
     },
     {
       "question": "During bladder filling, pontine and cortical control mainly:",
       "options": [
+        "Inhibit voiding until appropriate",
         "Relax external sphincter",
         "Increase ADH",
-        "Trigger detrusor contraction",
-        "Inhibit voiding until appropriate"
+        "Trigger detrusor contraction"
       ],
-      "answer": 3,
+      "answer": 0,
       "explanation": "Higher centres suppress the micturition reflex during storage."
     }
   ]

@@ -407,54 +407,54 @@
     {
       "question": "A bee sting causes rapid redness, warmth, and swelling of the skin. Which mediator chiefly causes the vasodilation and increased permeability?",
       "options": [
-        "Histamine",
+        "Interleukin-6",
         "Bradykinin",
         "Leukotriene B4",
-        "Interleukin-6"
+        "Histamine"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Histamine from mast cells dilates arterioles and increases venular permeability in immediate hypersensitivity and acute inflammation."
     },
     {
       "question": "Leukocytes loosely tumble along activated endothelium before firm adhesion. This rolling is mediated mainly by:",
       "options": [
+        "Complement C3b opsonization",
         "Beta2 integrins binding ICAM-1",
         "Selectins binding sialyl-Lewis X",
-        "PECAM-1 at endothelial junctions",
-        "Complement C3b opsonization"
+        "PECAM-1 at endothelial junctions"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Selectin-carbohydrate interactions are low affinity, producing rolling; integrins then mediate firm arrest."
     },
     {
       "question": "An infant has delayed umbilical cord separation, recurrent bacterial infections without pus, and marked leukocytosis. The likely defect is in:",
       "options": [
-        "NADPH oxidase",
-        "Myeloperoxidase",
         "CD18 beta2 integrins",
-        "Terminal complement components"
+        "Terminal complement components",
+        "NADPH oxidase",
+        "Myeloperoxidase"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "Leukocyte adhesion deficiency type 1 from CD18 mutation prevents firm adhesion and extravasation, so pus does not form."
     },
     {
       "question": "A boy has recurrent Staphylococcus and Aspergillus abscesses with granulomas. Nitroblue tetrazolium test is negative. The defect is in:",
       "options": [
-        "Lysosomal trafficking (LYST)",
+        "NADPH oxidase",
         "Beta2 integrins",
         "C5-C9 complement",
-        "NADPH oxidase"
+        "Lysosomal trafficking (LYST)"
       ],
-      "answer": 3,
+      "answer": 0,
       "explanation": "Chronic granulomatous disease impairs the respiratory burst, predisposing to catalase-positive organisms."
     },
     {
       "question": "Which complement fragment is both an anaphylatoxin and the most potent chemotaxin for neutrophils?",
       "options": [
         "C5a",
+        "C5b-9 membrane attack complex",
         "C3b",
-        "C3a",
-        "C5b-9 membrane attack complex"
+        "C3a"
       ],
       "answer": 0,
       "explanation": "C5a recruits and activates neutrophils and triggers mast-cell degranulation; C3b mainly opsonizes."
@@ -473,45 +473,45 @@
     {
       "question": "In asthma, cysteinyl leukotrienes LTC4, LTD4, and LTE4 mainly cause:",
       "options": [
+        "Fever via the hypothalamus",
         "Neutrophil chemotaxis only",
         "Platelet aggregation",
-        "Bronchoconstriction and increased vascular permeability",
-        "Fever via the hypothalamus"
+        "Bronchoconstriction and increased vascular permeability"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "Cysteinyl leukotrienes (slow-reacting substance of anaphylaxis) constrict bronchi and increase permeability."
     },
     {
       "question": "Aspirin reduces pain and fever in inflammation mainly by inhibiting:",
       "options": [
         "Lipoxygenase, reducing leukotrienes",
-        "Phospholipase A2 directly",
+        "Cyclooxygenase, reducing prostaglandin synthesis",
         "Histamine H1 receptors",
-        "Cyclooxygenase, reducing prostaglandin synthesis"
+        "Phospholipase A2 directly"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "COX inhibition lowers PGE2 (pain/fever) and thromboxane A2, explaining anti-inflammatory and antiplatelet effects."
     },
     {
       "question": "Corticosteroids broadly suppress inflammation in part by inhibiting:",
       "options": [
-        "Phospholipase A2, reducing arachidonic acid release",
         "Cyclooxygenase only",
-        "Complement C5 cleavage",
-        "Selectin expression only"
+        "Phospholipase A2, reducing arachidonic acid release",
+        "Selectin expression only",
+        "Complement C5 cleavage"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "Steroids induce annexin/lipocortin that blocks phospholipase A2, cutting both prostaglandin and leukotriene production."
     },
     {
       "question": "In septic shock, which cytokine is most responsible for hypotension, fever, and cachexia?",
       "options": [
-        "Interleukin-4",
-        "Tumor necrosis factor (TNF)",
         "Interleukin-10",
-        "Transforming growth factor-beta"
+        "Transforming growth factor-beta",
+        "Tumor necrosis factor (TNF)",
+        "Interleukin-4"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "High TNF levels cause vasodilation, endothelial activation, fever, and muscle wasting."
     },
     {
@@ -519,18 +519,18 @@
       "options": [
         "Interleukin-5",
         "Interferon-gamma",
-        "Interleukin-1",
-        "Eotaxin"
+        "Eotaxin",
+        "Interleukin-1"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "IL-1 (with TNF) raises the hypothalamic set point via PGE2 and promotes leukocyte recruitment."
     },
     {
       "question": "A patient on an ACE inhibitor develops dry cough and angioedema. This is due to accumulation of:",
       "options": [
         "Histamine",
-        "Serotonin",
         "Leukotriene B4",
+        "Serotonin",
         "Bradykinin"
       ],
       "answer": 3,
@@ -539,12 +539,12 @@
     {
       "question": "Recurrent Neisseria meningitis in a young adult most suggests deficiency of:",
       "options": [
-        "Terminal complement components C5-C9",
         "C3b opsonin",
-        "NADPH oxidase",
-        "Beta2 integrins"
+        "Terminal complement components C5-C9",
+        "Beta2 integrins",
+        "NADPH oxidase"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "The membrane attack complex is essential for killing Neisseria; its deficiency causes recurrent neisserial infection."
     },
     {
@@ -552,8 +552,8 @@
       "options": [
         "C5a",
         "C3b",
-        "C3a",
-        "C1q inhibitor"
+        "C1q inhibitor",
+        "C3a"
       ],
       "answer": 1,
       "explanation": "C3b (and IgG Fc) are the main opsonins recognized by phagocytes."
@@ -562,33 +562,33 @@
       "question": "In acute inflammation, which cell predominates in the first 6-24 hours, and which follows at 24-48 hours?",
       "options": [
         "Monocytes, then neutrophils",
+        "Eosinophils, then plasma cells",
         "Lymphocytes, then eosinophils",
-        "Neutrophils, then monocytes/macrophages",
-        "Eosinophils, then plasma cells"
+        "Neutrophils, then monocytes/macrophages"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "Neutrophils arrive first and are short-lived; monocytes follow and become macrophages."
     },
     {
       "question": "Marked eosinophilia with tissue inflammation is most characteristic of:",
       "options": [
         "Acute bacterial abscess",
-        "Viral infection",
         "Caseating tuberculosis",
-        "Helminth parasitic infection and allergic disease"
+        "Helminth parasitic infection and allergic disease",
+        "Viral infection"
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "Eosinophils, recruited by IL-5 and eotaxin, attack parasites and mediate allergic inflammation."
     },
     {
       "question": "Mast cell degranulation in anaphylaxis is triggered mainly by cross-linking of:",
       "options": [
-        "IgE bound to Fc-epsilon receptors",
+        "Toll-like receptor 4",
         "IgG bound to Fc-gamma receptors",
         "Complement C3b receptors",
-        "Toll-like receptor 4"
+        "IgE bound to Fc-epsilon receptors"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Allergen cross-links mast-cell IgE, releasing histamine, tryptase, prostaglandins, and leukotrienes."
     },
     {
@@ -596,8 +596,8 @@
       "options": [
         "Interleukin-4 from Th2 cells",
         "Interferon-gamma from Th1 cells",
-        "Interleukin-6 from hepatocytes",
-        "TGF-beta from platelets"
+        "TGF-beta from platelets",
+        "Interleukin-6 from hepatocytes"
       ],
       "answer": 1,
       "explanation": "IFN-gamma classically activates macrophages, which become epithelioid and fuse into giant cells in granulomas."
@@ -605,142 +605,142 @@
     {
       "question": "A lung biopsy shows granulomas with central caseous necrosis and acid-fast bacilli. The diagnosis is:",
       "options": [
-        "Sarcoidosis",
+        "Crohn disease",
         "Foreign-body reaction",
-        "Tuberculosis",
-        "Crohn disease"
+        "Sarcoidosis",
+        "Tuberculosis"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "Caseating granulomas with AFB are classic for Mycobacterium tuberculosis infection."
     },
     {
       "question": "Bilateral hilar lymphadenopathy with noncaseating granulomas and elevated ACE suggests:",
       "options": [
         "Tuberculosis",
-        "Histoplasmosis",
+        "Sarcoidosis",
         "Silicosis",
-        "Sarcoidosis"
+        "Histoplasmosis"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "Sarcoidosis forms tight noncaseating granulomas, often in lungs and hilar nodes."
     },
     {
       "question": "A granuloma around retained suture material with randomly scattered giant-cell nuclei is a:",
       "options": [
+        "Fibrinous exudate",
         "Foreign-body granuloma",
         "Caseating granuloma",
-        "Suppurative granuloma",
-        "Fibrinous exudate"
+        "Suppurative granuloma"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "Inert foreign material elicits foreign-body giant cells without caseation."
     },
     {
       "question": "Transmural bowel inflammation with skip lesions and noncaseating granulomas suggests:",
       "options": [
         "Ulcerative colitis",
+        "Ischemic colitis",
         "Crohn disease",
-        "Acute appendicitis",
-        "Ischemic colitis"
+        "Acute appendicitis"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Crohn disease is transmural, discontinuous, and may show noncaseating granulomas."
     },
     {
       "question": "Which feature best distinguishes chronic from acute inflammation?",
       "options": [
-        "Neutrophil predominance",
         "Vasodilation and edema",
-        "Mononuclear infiltrate with angiogenesis and fibrosis",
-        "Fibrinous exudate"
+        "Neutrophil predominance",
+        "Fibrinous exudate",
+        "Mononuclear infiltrate with angiogenesis and fibrosis"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "Chronic inflammation shows macrophages/lymphocytes, new vessels, and scarring from simultaneous destruction and repair."
     },
     {
       "question": "An abscess cavity filled with pus results mainly from:",
       "options": [
-        "Coagulative necrosis",
         "Caseous necrosis",
         "Fat necrosis",
-        "Liquefactive necrosis by neutrophil enzymes"
+        "Liquefactive necrosis by neutrophil enzymes",
+        "Coagulative necrosis"
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "Neutrophil lysosomal enzymes liquefy tissue, forming pus in pyogenic infection."
     },
     {
       "question": "A shaggy fibrinous exudate on the pericardium described as bread-and-butter is seen in:",
       "options": [
-        "Fibrinous pericarditis, e.g. uremia or post-MI",
-        "Serous pericarditis",
         "Purulent meningitis",
-        "Caseating pericarditis"
+        "Serous pericarditis",
+        "Caseating pericarditis",
+        "Fibrinous pericarditis, e.g. uremia or post-MI"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Fibrin strands between visceral and parietal pericardium give the bread-and-butter appearance."
     },
     {
       "question": "CSF with many neutrophils, high protein, and low glucose most indicates:",
       "options": [
-        "Viral meningitis",
         "Acute bacterial meningitis",
+        "Viral meningitis",
         "Tuberculous meningitis",
         "Fungal meningitis"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Pyogenic meningitis produces a purulent, neutrophil-rich exudate with hypoglycorrhachia."
     },
     {
       "question": "Loss of surface epithelium with excavation of underlying tissue, as in a gastric lesion, is called an:",
       "options": [
-        "Sinus",
-        "Fistula",
         "Ulcer",
+        "Fistula",
+        "Sinus",
         "Abscess"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "An ulcer is a local defect of an epithelial surface from sloughing of necrotic tissue."
     },
     {
       "question": "Fever during infection is produced when prostaglandin E2 acts on the:",
       "options": [
-        "Pituitary to release ACTH",
+        "Hypothalamus to raise the temperature set point",
         "Liver to release CRP",
-        "Bone marrow to release neutrophils",
-        "Hypothalamus to raise the temperature set point"
+        "Pituitary to release ACTH",
+        "Bone marrow to release neutrophils"
       ],
-      "answer": 3,
+      "answer": 0,
       "explanation": "Pyrogens increase hypothalamic PGE2, resetting thermoregulation upward."
     },
     {
       "question": "C-reactive protein rises in inflammation because IL-6 stimulates its synthesis in the:",
       "options": [
-        "Liver, where it acts as an opsonin",
-        "Bone marrow, where it kills bacteria",
         "Endothelium, where it causes vasodilation",
-        "Kidney, where it filters immune complexes"
+        "Kidney, where it filters immune complexes",
+        "Bone marrow, where it kills bacteria",
+        "Liver, where it acts as an opsonin"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "CRP is a hepatic acute-phase protein that opsonizes microbes and activates complement."
     },
     {
       "question": "Anemia of chronic disease is largely due to IL-6-induced hepcidin causing:",
       "options": [
-        "Increased erythropoietin production",
-        "Iron sequestration in macrophages and reduced gut iron absorption",
         "Hemolysis of red cells",
-        "Vitamin B12 malabsorption"
+        "Vitamin B12 malabsorption",
+        "Increased erythropoietin production",
+        "Iron sequestration in macrophages and reduced gut iron absorption"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Hepcidin degrades ferroportin, trapping iron and limiting it for erythropoiesis."
     },
     {
       "question": "Which tissue regenerates most readily after injury because it is labile?",
       "options": [
-        "Cardiac muscle",
         "Neurons",
+        "Skeletal muscle fibers",
         "Intestinal surface epithelium",
-        "Skeletal muscle fibers"
+        "Cardiac muscle"
       ],
       "answer": 2,
       "explanation": "Gut epithelium continuously renews from stem cells, unlike permanent tissues."
@@ -748,32 +748,32 @@
     {
       "question": "After myocardial infarction, dead cardiac myocytes are replaced mainly by:",
       "options": [
-        "Regenerated cardiac myocytes",
         "Granulation tissue permanently",
-        "Cartilage",
-        "Fibrous scar tissue"
+        "Fibrous scar tissue",
+        "Regenerated cardiac myocytes",
+        "Cartilage"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "Cardiac muscle is a permanent tissue, so healing is by scar, risking aneurysm and failure."
     },
     {
       "question": "Which stable tissue can regenerate mass after partial surgical removal?",
       "options": [
-        "Liver hepatocytes",
-        "Neurons",
         "Cardiac myocytes",
+        "Neurons",
+        "Liver hepatocytes",
         "Retinal ganglion cells"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Hepatocytes re-enter the cell cycle under HGF/EGF after partial hepatectomy."
     },
     {
       "question": "The tensile strength of a mature scar depends mainly on which collagen?",
       "options": [
-        "Type II collagen",
+        "Elastin alone",
         "Type I collagen",
         "Type IV collagen",
-        "Elastin alone"
+        "Type II collagen"
       ],
       "answer": 1,
       "explanation": "Type I collagen provides strength in skin, bone, tendon, and mature scar."
@@ -781,64 +781,64 @@
     {
       "question": "Arterial rupture and bowel perforation in vascular Ehlers-Danlos syndrome result from defective:",
       "options": [
-        "Type I collagen",
         "Type II collagen",
         "Type III collagen",
-        "Fibrillin-1"
+        "Fibrillin-1",
+        "Type I collagen"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "COL3A1 mutation weakens vessel and hollow-organ walls rich in type III collagen."
     },
     {
       "question": "Scurvy impairs wound healing because vitamin C is required for:",
       "options": [
-        "Cross-linking by lysyl oxidase",
         "Elastin synthesis",
         "Prostaglandin synthesis",
-        "Hydroxylation of proline and lysine in collagen"
+        "Hydroxylation of proline and lysine in collagen",
+        "Cross-linking by lysyl oxidase"
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "Without hydroxylation, collagen triple helix is unstable and wounds heal poorly."
     },
     {
       "question": "Copper deficiency impairs healing because copper is a cofactor for:",
       "options": [
+        "NADPH oxidase",
         "Lysyl oxidase, which cross-links collagen and elastin",
         "Prolyl hydroxylase",
-        "Matrix metalloproteinases",
-        "NADPH oxidase"
+        "Matrix metalloproteinases"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "Lysyl oxidase cross-linking gives collagen its tensile strength."
     },
     {
       "question": "New blood vessel formation in granulation tissue and tumors is driven chiefly by:",
       "options": [
-        "Platelet-derived growth factor",
         "Vascular endothelial growth factor (VEGF)",
+        "TGF-beta alone",
         "Epidermal growth factor",
-        "TGF-beta alone"
+        "Platelet-derived growth factor"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "VEGF stimulates endothelial proliferation, migration, and permeability in angiogenesis."
     },
     {
       "question": "Excess TGF-beta activity in a wound most directly promotes:",
       "options": [
-        "Re-epithelialization only",
-        "Neutrophil chemotaxis",
         "Fibrosis and scar formation",
-        "Angiogenesis without matrix"
+        "Angiogenesis without matrix",
+        "Neutrophil chemotaxis",
+        "Re-epithelialization only"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "TGF-beta stimulates fibroblast collagen production and inhibits matrix degradation."
     },
     {
       "question": "Which growth factor from platelet alpha granules recruits fibroblasts and smooth muscle cells to a wound?",
       "options": [
+        "Nerve growth factor",
         "Erythropoietin",
         "Insulin-like growth factor-1",
-        "Nerve growth factor",
         "Platelet-derived growth factor (PDGF)"
       ],
       "answer": 3,
@@ -847,32 +847,32 @@
     {
       "question": "Pink, soft, granular tissue filling a healing wound, rich in capillaries and fibroblasts, is:",
       "options": [
-        "Granulation tissue",
-        "Keloid",
+        "Fibrinous exudate",
         "Caseous necrosis",
-        "Fibrinous exudate"
+        "Granulation tissue",
+        "Keloid"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Granulation tissue is the hallmark of the proliferative phase of repair."
     },
     {
       "question": "A clean surgical incision with apposed edges healing with a thin scar is healing by:",
       "options": [
-        "Secondary intention",
-        "Primary intention",
         "Organization of a hematoma",
-        "Regeneration of permanent tissue"
+        "Regeneration of permanent tissue",
+        "Primary intention",
+        "Secondary intention"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Minimal tissue loss and apposition define primary intention."
     },
     {
       "question": "Wound contraction in a large open wound is mediated mainly by:",
       "options": [
-        "Keratinocytes at the edge",
+        "Neutrophils",
         "Endothelial cells",
         "Myofibroblasts in granulation tissue",
-        "Neutrophils"
+        "Keratinocytes at the edge"
       ],
       "answer": 2,
       "explanation": "Myofibroblasts expressing alpha-smooth muscle actin contract secondary-intention wounds."
@@ -881,20 +881,20 @@
       "question": "The maximum tensile strength a healed skin wound attains is about:",
       "options": [
         "100% of normal skin",
-        "30% of normal skin",
+        "70-80% of normal skin",
         "50% of normal skin",
-        "70-80% of normal skin"
+        "30% of normal skin"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "Even mature scars remain weaker than unwounded skin."
     },
     {
       "question": "Diabetes impairs wound healing mainly through:",
       "options": [
         "Microvascular disease, neuropathy, infection risk, and leukocyte dysfunction",
-        "Excess collagen cross-linking",
+        "Vitamin C excess",
         "Increased angiogenesis",
-        "Vitamin C excess"
+        "Excess collagen cross-linking"
       ],
       "answer": 0,
       "explanation": "Hyperglycemia impairs perfusion, sensation, immunity, and fibroblast function."
@@ -902,56 +902,56 @@
     {
       "question": "Corticosteroids delay wound healing chiefly by:",
       "options": [
-        "Increasing fibroblast proliferation",
         "Suppressing inflammation and collagen synthesis",
+        "Increasing fibroblast proliferation",
         "Enhancing angiogenesis",
         "Blocking matrix metalloproteinases"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Steroids blunt the inflammatory phase and fibroblast collagen production."
     },
     {
       "question": "A raised scar that extends beyond the original wound margins and recurs after excision is a:",
       "options": [
-        "Hypertrophic scar",
-        "Contracture",
         "Keloid",
-        "Granulation tissue"
+        "Contracture",
+        "Granulation tissue",
+        "Hypertrophic scar"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "Keloids overgrow wound boundaries, often on earlobes and sternum, with a genetic predisposition."
     },
     {
       "question": "A raised scar confined within the wound boundaries that tends to regress is a:",
       "options": [
+        "Hypertrophic scar",
         "Keloid",
-        "Dehiscence",
         "Sinus tract",
-        "Hypertrophic scar"
+        "Dehiscence"
       ],
-      "answer": 3,
+      "answer": 0,
       "explanation": "Hypertrophic scars stay within the injury margins, unlike keloids."
     },
     {
       "question": "Sudden rupture of an abdominal surgical wound with protrusion of bowel is:",
       "options": [
-        "Wound dehiscence",
         "Contracture",
-        "Keloid formation",
-        "Secondary intention"
+        "Wound dehiscence",
+        "Secondary intention",
+        "Keloid formation"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "Dehiscence is promoted by infection, obesity, and raised intra-abdominal pressure."
     },
     {
       "question": "A burn scar across the elbow that progressively limits extension is a:",
       "options": [
-        "Keloid",
         "Contracture",
+        "Fistula",
         "Hypertrophic scar",
-        "Fistula"
+        "Keloid"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Excessive contraction of scar, especially after burns, deforms joints."
     },
     {
@@ -968,34 +968,34 @@
     {
       "question": "Endothelial tip cells sprouting into a wound under VEGF signaling is the basis of:",
       "options": [
-        "Vasculogenesis from marrow only",
-        "Lymphangiogenesis only",
         "Arteriolar hyalinosis",
-        "Angiogenesis"
+        "Vasculogenesis from marrow only",
+        "Angiogenesis",
+        "Lymphangiogenesis only"
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "Sprouting angiogenesis from existing vessels supplies granulation tissue and tumors."
     },
     {
       "question": "Scar remodeling and collagen turnover are carried out mainly by:",
       "options": [
-        "Matrix metalloproteinases balanced by TIMPs",
         "Lysyl oxidase alone",
         "Myeloperoxidase",
+        "Matrix metalloproteinases balanced by TIMPs",
         "Complement membrane attack complex"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "MMPs degrade matrix during remodeling; TIMPs restrain them."
     },
     {
       "question": "Re-epithelialization of a skin wound is stimulated most directly by:",
       "options": [
-        "PDGF acting on smooth muscle",
         "Epidermal growth factor acting on keratinocytes",
-        "VEGF acting on endothelium",
-        "TNF acting on hepatocytes"
+        "PDGF acting on smooth muscle",
+        "TNF acting on hepatocytes",
+        "VEGF acting on endothelium"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "EGF drives keratinocyte migration and proliferation across the wound surface."
     },
     {
@@ -1003,29 +1003,29 @@
       "options": [
         "Mild edema",
         "Suture material choice",
-        "Infection",
-        "Patient age alone"
+        "Patient age alone",
+        "Infection"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "Infection prolongs inflammation and increases tissue destruction and scarring."
     },
     {
       "question": "Protein malnutrition delays healing mainly by impairing:",
       "options": [
-        "Selectin-mediated rolling",
-        "Complement activation",
         "Prostaglandin production",
-        "Collagen synthesis and immune function"
+        "Collagen synthesis and immune function",
+        "Selectin-mediated rolling",
+        "Complement activation"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "Amino acid deficiency limits fibroblast collagen production and host defense."
     },
     {
       "question": "Which feature most reliably indicates a benign tumor?",
       "options": [
         "Encapsulation with no invasion or metastasis",
-        "Large size",
         "Rapid growth",
+        "Large size",
         "Necrosis within the mass"
       ],
       "answer": 0,
@@ -1034,31 +1034,31 @@
     {
       "question": "Which feature most reliably indicates malignancy?",
       "options": [
-        "Encapsulation",
         "Invasion of surrounding tissue or metastasis",
-        "Slow growth",
-        "Well-differentiated cells"
+        "Well-differentiated cells",
+        "Encapsulation",
+        "Slow growth"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Invasive growth and metastasis define malignant behavior."
     },
     {
       "question": "A malignant tumor arising from glandular epithelium is a:",
       "options": [
-        "Sarcoma",
-        "Lymphoma",
         "Adenocarcinoma",
-        "Melanoma"
+        "Melanoma",
+        "Lymphoma",
+        "Sarcoma"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "Carcinomas arise from epithelium; gland-forming ones are adenocarcinomas."
     },
     {
       "question": "A malignant tumor of smooth muscle is a:",
       "options": [
+        "Adenocarcinoma",
         "Leiomyoma",
         "Rhabdomyoma",
-        "Adenocarcinoma",
         "Leiomyosarcoma"
       ],
       "answer": 3,
@@ -1067,21 +1067,21 @@
     {
       "question": "Despite ending in -oma, which tumor is malignant?",
       "options": [
-        "Melanoma",
         "Lipoma",
         "Fibroma",
+        "Melanoma",
         "Adenoma"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Melanoma, lymphoma, seminoma, and hepatoma are malignant exceptions to the -oma rule."
     },
     {
       "question": "A disorganized mass of mature tissues native to the site, such as a pulmonary hamartoma, is a:",
       "options": [
-        "Choristoma",
+        "Carcinoma in situ",
         "Hamartoma",
         "Teratoma",
-        "Carcinoma in situ"
+        "Choristoma"
       ],
       "answer": 1,
       "explanation": "Hamartomas are developmental malformations of tissues normally present at that site."
@@ -1090,11 +1090,11 @@
       "question": "Normal pancreatic tissue found in the gastric wall is an example of:",
       "options": [
         "Hamartoma",
+        "Dysplasia",
         "Metaplasia",
-        "Choristoma (heterotopia)",
-        "Dysplasia"
+        "Choristoma (heterotopia)"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "A choristoma is ectopic normal tissue in an abnormal location."
     },
     {
@@ -1111,21 +1111,21 @@
     {
       "question": "Full-thickness epithelial atypia with an intact basement membrane is:",
       "options": [
-        "Carcinoma in situ",
-        "Invasive carcinoma",
         "Metaplasia",
-        "Hyperplasia"
+        "Invasive carcinoma",
+        "Hyperplasia",
+        "Carcinoma in situ"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "CIS has malignant cytology without invasion, so it cannot metastasize yet."
     },
     {
       "question": "Disordered epithelial maturation with cytologic atypia that may progress to cancer is:",
       "options": [
-        "Metaplasia",
-        "Dysplasia",
         "Hypertrophy",
-        "Anaplasia"
+        "Dysplasia",
+        "Anaplasia",
+        "Metaplasia"
       ],
       "answer": 1,
       "explanation": "Dysplasia is a premalignant change, graded by severity and extent."
@@ -1133,20 +1133,20 @@
     {
       "question": "Carcinomas most commonly spread first via:",
       "options": [
-        "Bloodstream to lung",
-        "Transcoelomic seeding",
         "Lymphatics to regional lymph nodes",
-        "Perineural invasion only"
+        "Bloodstream to lung",
+        "Perineural invasion only",
+        "Transcoelomic seeding"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "Epithelial cancers typically use lymphatic spread first, hence sentinel node biopsy."
     },
     {
       "question": "Sarcomas most commonly metastasize via:",
       "options": [
+        "Direct implantation",
         "Lymphatics to nodes",
         "Transcoelomic seeding",
-        "Direct implantation",
         "Hematogenous spread, often to lung"
       ],
       "answer": 3,
@@ -1155,98 +1155,98 @@
     {
       "question": "Ovarian carcinoma spreading over peritoneal surfaces illustrates:",
       "options": [
-        "Transcoelomic seeding",
         "Lymphatic spread",
-        "Hematogenous spread",
-        "Perineural spread"
+        "Perineural spread",
+        "Transcoelomic seeding",
+        "Hematogenous spread"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Tumor cells seed the peritoneal cavity, causing ascites and implants."
     },
     {
       "question": "Cancer cells achieve replicative immortality mainly by reactivating:",
       "options": [
-        "RB to block E2F",
-        "Telomerase to maintain telomeres",
+        "Mismatch repair",
         "p53 to induce apoptosis",
-        "Mismatch repair"
+        "Telomerase to maintain telomeres",
+        "RB to block E2F"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Telomerase prevents telomere shortening and senescence in most cancers."
     },
     {
       "question": "Mutant RAS remains active in colon and pancreatic cancers because it cannot efficiently:",
       "options": [
-        "Bind GTP",
-        "Activate RAF",
         "Hydrolyze GTP to GDP",
-        "Localize to the membrane"
+        "Localize to the membrane",
+        "Bind GTP",
+        "Activate RAF"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "Impaired GTPase activity locks RAS in the active GTP-bound state."
     },
     {
       "question": "The t(9;22) BCR-ABL fusion in chronic myeloid leukemia creates a constitutively active:",
       "options": [
-        "Serine protease",
         "Transcription factor MYC",
-        "DNA repair enzyme",
-        "Tyrosine kinase inhibited by imatinib"
+        "Serine protease",
+        "Tyrosine kinase inhibited by imatinib",
+        "DNA repair enzyme"
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "BCR-ABL kinase signaling drives CML and is a model targeted-therapy success."
     },
     {
       "question": "HER2-amplified breast cancer is treated with trastuzumab because HER2 is a:",
       "options": [
-        "Growth factor receptor tyrosine kinase",
-        "Tumor suppressor",
         "DNA mismatch repair protein",
-        "Cyclin-dependent kinase"
+        "Cyclin-dependent kinase",
+        "Growth factor receptor tyrosine kinase",
+        "Tumor suppressor"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "HER2/ERBB2 amplification drives proliferation and predicts trastuzumab response."
     },
     {
       "question": "A jaw tumor in a child with t(8;14) and starry-sky histology is Burkitt lymphoma driven by:",
       "options": [
         "BCL2 overexpression",
-        "MYC overexpression",
         "RB loss",
-        "APC loss"
+        "APC loss",
+        "MYC overexpression"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "MYC translocated to the immunoglobulin heavy-chain locus drives Burkitt lymphoma."
     },
     {
       "question": "Loss of RB promotes cancer by releasing which transcription factor to drive S phase?",
       "options": [
-        "MYC",
-        "Beta-catenin",
         "E2F",
-        "HIF-1alpha"
+        "HIF-1alpha",
+        "Beta-catenin",
+        "MYC"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "RB normally sequesters E2F; its loss frees E2F to activate DNA synthesis genes."
     },
     {
       "question": "Germline p53 mutation causing early breast cancer, sarcomas, and brain tumors is:",
       "options": [
-        "Lynch syndrome",
-        "Familial adenomatous polyposis",
+        "Li-Fraumeni syndrome",
         "Von Hippel-Lindau disease",
-        "Li-Fraumeni syndrome"
+        "Lynch syndrome",
+        "Familial adenomatous polyposis"
       ],
-      "answer": 3,
+      "answer": 0,
       "explanation": "Li-Fraumeni reflects loss of p53 checkpoint and apoptosis functions."
     },
     {
       "question": "Hundreds of colonic adenomas in a teenager due to APC mutation result from excess:",
       "options": [
         "Beta-catenin/Wnt signaling",
-        "RAS signaling",
+        "Estrogen signaling",
         "HIF signaling",
-        "Estrogen signaling"
+        "RAS signaling"
       ],
       "answer": 0,
       "explanation": "APC loss stabilizes beta-catenin, initiating colorectal adenomas."
@@ -1254,67 +1254,67 @@
     {
       "question": "BRCA1/2 mutations predispose to breast and ovarian cancer by impairing:",
       "options": [
+        "Base excision repair",
         "Mismatch repair",
         "Homologous recombination repair of double-strand breaks",
-        "Nucleotide excision repair",
-        "Base excision repair"
+        "Nucleotide excision repair"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Defective homologous recombination causes genomic instability in breast/ovarian tissue."
     },
     {
       "question": "Cafe-au-lait spots and neurofibromas in NF1 result from loss of neurofibromin, a:",
       "options": [
-        "DNA repair enzyme",
         "Growth factor receptor",
         "RAS GTPase-activating protein",
-        "Cyclin"
+        "Cyclin",
+        "DNA repair enzyme"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "Without its GAP activity, RAS signaling stays on in Schwann cells and other tissues."
     },
     {
       "question": "Clear cell renal carcinoma with hemangioblastomas in VHL disease results from stabilization of:",
       "options": [
-        "E2F",
         "Beta-catenin",
-        "p53",
-        "Hypoxia-inducible factor (HIF)"
+        "Hypoxia-inducible factor (HIF)",
+        "E2F",
+        "p53"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "VHL loss prevents HIF degradation, raising VEGF and angiogenesis."
     },
     {
       "question": "Colorectal and endometrial cancers with microsatellite instability in Lynch syndrome result from defective:",
       "options": [
+        "Telomere maintenance",
         "DNA mismatch repair",
         "Homologous recombination",
-        "Nucleotide excision repair",
-        "Telomere maintenance"
+        "Nucleotide excision repair"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "MLH1/MSH2-type mutations let replication errors persist as microsatellite instability."
     },
     {
       "question": "High-risk HPV E6 protein promotes cervical cancer by degrading:",
       "options": [
-        "RB",
-        "p53",
         "APC",
-        "BRCA1"
+        "BRCA1",
+        "RB",
+        "p53"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "E6 targets p53 for degradation, disabling apoptosis and checkpoints."
     },
     {
       "question": "High-risk HPV E7 protein promotes cervical cancer by inactivating:",
       "options": [
-        "p53, blocking apoptosis",
         "NF1, activating RAS",
-        "RB, releasing E2F",
-        "VHL, stabilizing HIF"
+        "VHL, stabilizing HIF",
+        "p53, blocking apoptosis",
+        "RB, releasing E2F"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "E7 binds RB and frees E2F, forcing S-phase entry."
     },
     {
@@ -1322,50 +1322,50 @@
       "options": [
         "HPV-16",
         "HTLV-1",
-        "Hepatitis B virus",
-        "Epstein-Barr virus"
+        "Epstein-Barr virus",
+        "Hepatitis B virus"
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "EBV is linked to nasopharyngeal carcinoma, Burkitt lymphoma, and some Hodgkin lymphoma."
     },
     {
       "question": "Adult T-cell leukemia/lymphoma with flower cells is caused by:",
       "options": [
+        "HPV",
         "HTLV-1",
         "EBV",
-        "HPV",
         "HIV alone"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "HTLV-1 Tax protein drives T-cell proliferation in endemic regions."
     },
     {
       "question": "Gastric MALT lymphoma may regress after antibiotic eradication of:",
       "options": [
-        "EBV",
         "Helicobacter pylori",
-        "HTLV-1",
-        "Hepatitis C virus"
+        "EBV",
+        "Hepatitis C virus",
+        "HTLV-1"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Chronic H. pylori antigen stimulation drives MALT lymphoma; eradication can cure early cases."
     },
     {
       "question": "Aflatoxin B1 from Aspergillus-contaminated food is a potent cause of:",
       "options": [
-        "Bladder carcinoma",
-        "Mesothelioma",
+        "Nasopharyngeal carcinoma",
         "Hepatocellular carcinoma",
-        "Nasopharyngeal carcinoma"
+        "Bladder carcinoma",
+        "Mesothelioma"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "Aflatoxin causes a characteristic p53 codon 249 mutation in HCC."
     },
     {
       "question": "Hepatic angiosarcoma in a vinyl chloride factory worker illustrates chemical carcinogenesis by:",
       "options": [
-        "Aflatoxin",
         "Asbestos",
+        "Aflatoxin",
         "Aromatic amines",
         "Vinyl chloride"
       ],
@@ -1375,42 +1375,42 @@
     {
       "question": "Bladder urothelial carcinoma in dye-industry workers is linked to exposure to:",
       "options": [
-        "Aromatic amines (aniline dyes)",
         "Vinyl chloride",
         "Asbestos fibers",
-        "Aflatoxin"
+        "Aflatoxin",
+        "Aromatic amines (aniline dyes)"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Aromatic amines are concentrated in urine and carcinogenic to urothelium."
     },
     {
       "question": "Pleural mesothelioma in a shipyard insulator is most strongly linked to:",
       "options": [
         "Silica dust",
+        "Beryllium",
         "Asbestos exposure",
-        "Coal dust",
-        "Beryllium"
+        "Coal dust"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Asbestos causes pleural plaques, mesothelioma, and lung carcinoma."
     },
     {
       "question": "Ultraviolet radiation causes skin cancer mainly by forming:",
       "options": [
-        "Double-strand breaks only",
-        "Aflatoxin adducts",
+        "Microsatellite instability",
         "Pyrimidine dimers in DNA",
-        "Microsatellite instability"
+        "Aflatoxin adducts",
+        "Double-strand breaks only"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "UV-induced pyrimidine dimers, if unrepaired, mutate genes such as p53 in skin."
     },
     {
       "question": "Follicular lymphoma with t(14;18) overexpresses BCL2, which promotes cancer by:",
       "options": [
         "Activating RAS",
-        "Degrading RB",
         "Increasing angiogenesis",
+        "Degrading RB",
         "Inhibiting apoptosis"
       ],
       "answer": 3,
@@ -1419,74 +1419,74 @@
     {
       "question": "Mantle cell lymphoma with t(11;14) overexpresses cyclin D1, which drives:",
       "options": [
-        "G1-to-S cell-cycle progression via CDK4/6",
         "Apoptosis",
-        "DNA repair",
-        "Telomere shortening"
+        "G1-to-S cell-cycle progression via CDK4/6",
+        "Telomere shortening",
+        "DNA repair"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "Cyclin D1-CDK4/6 phosphorylates RB, releasing E2F."
     },
     {
       "question": "Cancer cells fermenting glucose to lactate even with oxygen present is the:",
       "options": [
-        "Pasteur effect",
         "Warburg effect",
         "Crabtree effect only",
-        "Reverse Warburg in neurons"
+        "Reverse Warburg in neurons",
+        "Pasteur effect"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Aerobic glycolysis supplies biosynthetic intermediates for rapid growth."
     },
     {
       "question": "Tumors evade T-cell killing by expressing PD-L1, which:",
       "options": [
         "Activates complement",
-        "Blocks angiogenesis",
         "Inhibits PD-1-positive cytotoxic T cells",
+        "Blocks angiogenesis",
         "Restores p53"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "PD-L1/PD-1 checkpoint signaling is targeted by immunotherapy antibodies."
     },
     {
       "question": "The strongest predictor of cancer prognosis in most solid tumors is:",
       "options": [
-        "Grade alone",
+        "Stage (TNM extent)",
         "Patient age alone",
-        "Tumor marker level alone",
-        "Stage (TNM extent)"
+        "Grade alone",
+        "Tumor marker level alone"
       ],
-      "answer": 3,
+      "answer": 0,
       "explanation": "Anatomic extent, especially metastasis, outweighs grade for prognosis."
     },
     {
       "question": "Tumor grade is determined histologically by:",
       "options": [
-        "Degree of differentiation and mitotic activity",
-        "Tumor size and nodal spread",
         "Presence of distant metastasis",
+        "Tumor size and nodal spread",
+        "Degree of differentiation and mitotic activity",
         "Serum marker elevation"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Grade reflects how closely tumor cells resemble their tissue of origin."
     },
     {
       "question": "Markedly elevated alpha-fetoprotein in an adult with a liver mass most suggests:",
       "options": [
+        "Hepatic adenoma",
         "Colorectal metastasis",
         "Hepatocellular carcinoma",
-        "Cholangiocarcinoma",
-        "Hepatic adenoma"
+        "Cholangiocarcinoma"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "AFP is a marker for HCC and yolk sac tumors, though not perfectly specific."
     },
     {
       "question": "Hypercalcemia with low PTH in squamous cell lung carcinoma is due to secretion of:",
       "options": [
-        "Parathyroid hormone",
         "Calcitonin",
+        "Parathyroid hormone",
         "PTH-related protein (PTHrP)",
         "Vitamin D by tumor"
       ],
@@ -1496,9 +1496,9 @@
     {
       "question": "Hyponatremia from SIADH in a patient with a lung mass most suggests:",
       "options": [
-        "Squamous cell carcinoma",
-        "Adenocarcinoma",
         "Mesothelioma",
+        "Adenocarcinoma",
+        "Squamous cell carcinoma",
         "Small cell lung carcinoma"
       ],
       "answer": 3,

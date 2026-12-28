@@ -1,1508 +1,1508 @@
 {
- "subject": "Physiology",
- "topic": "Endocrine physiology",
- "flashcards": [
-  {
-   "front": "How do hypothalamic releasing hormones reach the anterior pituitary?",
-   "back": "Through the hypophyseal portal veins, delivering them at high concentration directly to anterior pituitary cells."
-  },
-  {
-   "front": "What does TRH stimulate?",
-   "back": "TSH release from thyrotrophs; it can also stimulate prolactin release."
-  },
-  {
-   "front": "What does CRH stimulate?",
-   "back": "ACTH release from corticotrophs, driving adrenal cortisol secretion."
-  },
-  {
-   "front": "Why must GnRH be pulsatile?",
-   "back": "Pulses maintain gonadotroph responsiveness and stimulate LH/FSH; continuous GnRH desensitises the receptor and suppresses them."
-  },
-  {
-   "front": "Which hypothalamic hormones regulate GH?",
-   "back": "GHRH stimulates GH release, while somatostatin inhibits it."
-  },
-  {
-   "front": "What is the main hypothalamic control of prolactin?",
-   "back": "Tonic inhibition by dopamine acting on D2 receptors on lactotrophs."
-  },
-  {
-   "front": "Where are ADH and oxytocin made and released?",
-   "back": "Made in hypothalamic magnocellular neurones (supraoptic/paraventricular nuclei), transported down axons and released from the posterior pituitary."
-  },
-  {
-   "front": "Which receptor and second messenger mediate ADH action in the kidney?",
-   "back": "The V2 receptor, a Gs-coupled receptor that raises cAMP in collecting-duct principal cells."
-  },
-  {
-   "front": "What are the two main actions of oxytocin?",
-   "back": "Milk ejection by contracting mammary myoepithelial cells, and uterine contraction during labour."
-  },
-  {
-   "front": "What is negative feedback in an endocrine axis?",
-   "back": "The target hormone inhibits upstream hypothalamic and pituitary secretion, stabilising hormone levels."
-  },
-  {
-   "front": "Long-loop vs short-loop feedback?",
-   "back": "Long loop: target-gland hormone feeds back on hypothalamus/pituitary. Short loop: pituitary hormone feeds back on the hypothalamus."
-  },
-  {
-   "front": "Effect of pituitary stalk compression on pituitary hormones?",
-   "back": "Most anterior pituitary hormones fall, but prolactin rises because inhibitory dopamine can no longer reach lactotrophs."
-  },
-  {
-   "front": "From what precursor is ACTH cleaved, and what else comes from it?",
-   "back": "Pro-opiomelanocortin (POMC), which also yields MSH and beta-endorphin."
-  },
-  {
-   "front": "What is special about the alpha subunit of TSH, LH, FSH and hCG?",
-   "back": "It is common to all four glycoprotein hormones; the beta subunit confers biological specificity."
-  },
-  {
-   "front": "When do CRH, ACTH and cortisol normally peak?",
-   "back": "In the early morning, just before/around waking, with a nadir around midnight."
-  },
-  {
-   "front": "How does GH promote growth of long bones?",
-   "back": "Mainly indirectly: it stimulates hepatic (and local) IGF-1, which drives chondrocyte proliferation at the growth plate."
-  },
-  {
-   "front": "Direct metabolic actions of GH?",
-   "back": "Lipolysis, protein synthesis, and antagonism of insulin (raising blood glucose)."
-  },
-  {
-   "front": "What stimulates and inhibits GH secretion?",
-   "back": "Stimulated by sleep (slow-wave), exercise, hypoglycaemia and arginine; inhibited by hyperglycaemia, somatostatin and IGF-1 feedback."
-  },
-  {
-   "front": "Gigantism vs acromegaly?",
-   "back": "GH excess before epiphyseal fusion causes gigantism; after fusion it causes acromegaly with enlarged jaw, hands and organs."
-  },
-  {
-   "front": "Consequences of GH deficiency in a child vs an adult?",
-   "back": "Child: proportionate short stature. Adult: increased adiposity, reduced muscle/bone mass and low energy."
-  },
-  {
-   "front": "What does prolactin do in the breast?",
-   "back": "Promotes mammary development and milk production (lactogenesis) by alveolar cells."
-  },
-  {
-   "front": "How does suckling affect prolactin and oxytocin?",
-   "back": "Suckling afferents increase prolactin (milk production) and trigger oxytocin release (milk ejection)."
-  },
-  {
-   "front": "Clinical effects of hyperprolactinaemia?",
-   "back": "Galactorrhoea, infertility and hypogonadism (it suppresses GnRH), causing amenorrhoea or erectile dysfunction."
-  },
-  {
-   "front": "How is a prolactinoma usually treated medically?",
-   "back": "With a dopamine agonist such as cabergoline, which lowers prolactin and shrinks the tumour."
-  },
-  {
-   "front": "What type of receptor is the GH receptor and its signalling?",
-   "back": "A cytokine-family receptor signalling via JAK2-STAT5 (and MAPK/PI3K pathways)."
-  },
-  {
-   "front": "How does IGF-1 feed back on the GH axis?",
-   "back": "It inhibits pituitary GH release and stimulates hypothalamic somatostatin, forming negative feedback."
-  },
-  {
-   "front": "What signalling does the prolactin receptor use?",
-   "back": "JAK2-STAT5 signalling, similar to the GH receptor."
-  },
-  {
-   "front": "From what are T3 and T4 built?",
-   "back": "Iodinated tyrosine residues within thyroglobulin in the thyroid follicle lumen."
-  },
-  {
-   "front": "Roles of the sodium-iodide symporter and thyroid peroxidase?",
-   "back": "NIS traps iodide into follicular cells; thyroid peroxidase oxidises it, organifies it onto thyroglobulin and couples residues to form T4/T3."
-  },
-  {
-   "front": "T4 vs T3: which is the main secreted and which the active hormone?",
-   "back": "T4 is secreted in larger amount and acts largely as a prohormone; peripheral deiodinases convert it to the more active T3 (reverse T3 is inactive)."
-  },
-  {
-   "front": "Why is most circulating thyroid hormone inactive?",
-   "back": "Over 99% is bound to plasma proteins, mainly thyroxine-binding globulin; only the free fraction enters cells and acts."
-  },
-  {
-   "front": "What type of receptor do thyroid hormones use?",
-   "back": "Intracellular nuclear receptors that alter gene transcription."
-  },
-  {
-   "front": "How do thyroid hormones raise basal metabolic rate?",
-   "back": "They increase Na+/K+-ATPase activity, mitochondrial activity and substrate turnover, generating heat and raising oxygen consumption."
-  },
-  {
-   "front": "Cardiovascular effects of thyroid hormone?",
-   "back": "Increased heart rate, contractility and sensitivity to catecholamines (more beta-1 receptors), with reduced systemic vascular resistance."
-  },
-  {
-   "front": "Why is thyroid hormone essential in fetal/neonatal life?",
-   "back": "It is required for normal brain development and skeletal growth; untreated congenital deficiency causes intellectual disability and short stature."
-  },
-  {
-   "front": "Typical features of hyperthyroidism?",
-   "back": "Weight loss despite good appetite, heat intolerance, tremor, palpitations/tachycardia, anxiety and frequent stools."
-  },
-  {
-   "front": "Typical features of hypothyroidism?",
-   "back": "Weight gain, cold intolerance, bradycardia, constipation, dry skin, fatigue and delayed relaxation of reflexes."
-  },
-  {
-   "front": "What causes Graves disease and its eye signs?",
-   "back": "Autoantibodies stimulate the TSH receptor, causing hyperthyroidism; orbital inflammation causes exophthalmos."
-  },
-  {
-   "front": "What causes Hashimoto thyroiditis?",
-   "back": "Autoimmune destruction of the thyroid, commonly with anti-thyroid peroxidase antibodies, leading to hypothyroidism."
-  },
-  {
-   "front": "Lab pattern in primary hypothyroidism?",
-   "back": "Low free T4 with high TSH, because loss of negative feedback drives the pituitary."
-  },
-  {
-   "front": "Lab pattern in primary hyperthyroidism?",
-   "back": "High free T4/T3 with suppressed (low) TSH."
-  },
-  {
-   "front": "What is the Wolff-Chaikoff effect?",
-   "back": "A transient inhibition of thyroid hormone organification/synthesis after a large iodine load, protecting against excess hormone production."
-  },
-  {
-   "front": "What is the main stimulus for PTH secretion and its sensor?",
-   "back": "A fall in ionised calcium, sensed by the calcium-sensing receptor (CaSR) on parathyroid chief cells."
-  },
-  {
-   "front": "How does PTH raise calcium from bone?",
-   "back": "It acts on osteoblasts/osteocytes to increase RANKL, activating osteoclasts and bone resorption, releasing calcium and phosphate."
-  },
-  {
-   "front": "Renal actions of PTH?",
-   "back": "Increases distal tubular calcium reabsorption, decreases proximal phosphate reabsorption (phosphaturia), and activates 1-alpha-hydroxylase."
-  },
-  {
-   "front": "What does calcitriol do in the gut?",
-   "back": "It increases intestinal absorption of calcium and phosphate, partly by inducing calbindin and calcium channels."
-  },
-  {
-   "front": "Steps of vitamin D activation?",
-   "back": "Skin/diet vitamin D is 25-hydroxylated in the liver, then 1-alpha-hydroxylated in the kidney to calcitriol, the active form."
-  },
-  {
-   "front": "What is calcitonin and its physiological importance?",
-   "back": "From thyroid parafollicular C cells; it inhibits osteoclasts and lowers calcium, but its role in adult human calcium control is minor."
-  },
-  {
-   "front": "Features and labs of primary hyperparathyroidism?",
-   "back": "High calcium, low phosphate, high PTH; 'stones, bones, groans and moans' - renal stones, bone pain, abdominal symptoms and low mood."
-  },
-  {
-   "front": "Features and labs of hypoparathyroidism?",
-   "back": "Low calcium, high phosphate, low PTH, with tetany, Chvostek and Trousseau signs from increased neuromuscular excitability."
-  },
-  {
-   "front": "What happens with loss-of-function CaSR mutations?",
-   "back": "Familial hypocalciuric hypercalcaemia: the parathyroid/kidney sense calcium as lower than it is, so PTH is not suppressed and urinary calcium is low."
-  },
-  {
-   "front": "How does alkalosis affect ionised calcium?",
-   "back": "Alkalosis increases calcium binding to albumin, lowering ionised (free) calcium and potentially causing tingling/tetany despite normal total calcium."
-  },
-  {
-   "front": "How can malignancy cause hypercalcaemia without bone metastases?",
-   "back": "Some tumours secrete PTH-related peptide (PTHrP), which mimics PTH actions on bone and kidney."
-  },
-  {
-   "front": "Effects of vitamin D deficiency?",
-   "back": "Poor mineralisation: rickets in children, osteomalacia in adults, with secondary hyperparathyroidism."
-  },
-  {
-   "front": "Name the adrenal cortex zones and their main products (GFR).",
-   "back": "Zona glomerulosa: aldosterone. Zona fasciculata: cortisol. Zona reticularis: adrenal androgens (e.g. DHEA)."
-  },
-  {
-   "front": "What is the rate-limiting step in steroid hormone synthesis?",
-   "back": "Transport of cholesterol into mitochondria by StAR protein, then conversion to pregnenolone by CYP11A1; ACTH stimulates this in the fasciculata."
-  },
-  {
-   "front": "Main metabolic actions of cortisol?",
-   "back": "Gluconeogenesis, proteolysis, lipolysis, and permissive support of catecholamine vascular action; it raises blood glucose."
-  },
-  {
-   "front": "Anti-inflammatory/immune actions of cortisol?",
-   "back": "It suppresses cytokine production, leukocyte migration and prostaglandin/leukotriene synthesis, and causes lymphopenia/eosinopenia."
-  },
-  {
-   "front": "What are the two main regulators of aldosterone?",
-   "back": "Angiotensin II and raised plasma potassium; ACTH has only a minor, transient effect."
-  },
-  {
-   "front": "Which cells does aldosterone act on, and through what receptor type?",
-   "back": "Principal cells of the collecting duct, via an intracellular mineralocorticoid receptor that changes gene expression."
-  },
-  {
-   "front": "What triggers renin release from juxtaglomerular cells?",
-   "back": "Reduced renal perfusion pressure, reduced NaCl delivery to the macula densa, and sympathetic beta-1 stimulation."
-  },
-  {
-   "front": "Main actions of angiotensin II?",
-   "back": "Vasoconstriction, aldosterone release, ADH release, thirst, and increased proximal tubular sodium reabsorption."
-  },
-  {
-   "front": "Features of Cushing syndrome?",
-   "back": "Central obesity, moon face, purple striae, proximal muscle weakness, hypertension, hyperglycaemia, easy bruising and osteoporosis."
-  },
-  {
-   "front": "Cushing disease vs Cushing syndrome?",
-   "back": "Cushing syndrome is cortisol excess from any cause; Cushing disease is specifically due to an ACTH-secreting pituitary adenoma."
-  },
-  {
-   "front": "Features of primary adrenal insufficiency (Addison disease)?",
-   "back": "Low cortisol and aldosterone: fatigue, weight loss, hyperpigmentation, hypotension, hyponatraemia, hyperkalaemia and hypoglycaemia."
-  },
-  {
-   "front": "How does secondary adrenal insufficiency differ from Addison disease?",
-   "back": "ACTH is low so there is no hyperpigmentation, and aldosterone (RAAS-controlled) is largely preserved, so potassium is usually normal."
-  },
-  {
-   "front": "Labs/features of primary hyperaldosteronism (Conn syndrome)?",
-   "back": "Hypertension with hypokalaemia and metabolic alkalosis, high aldosterone and suppressed renin."
-  },
-  {
-   "front": "What does the adrenal medulla secrete and what induces adrenaline synthesis?",
-   "back": "Chromaffin cells secrete adrenaline (mainly) and noradrenaline; cortisol from the cortex induces PNMT, the enzyme making adrenaline."
-  },
-  {
-   "front": "Phaeochromocytoma: features, test and pre-op principle?",
-   "back": "Episodic hypertension, headache, sweating and palpitations; raised plasma/urine metanephrines; alpha-blockade must precede beta-blockade."
-  },
-  {
-   "front": "Name the pancreatic islet cell types and their hormones.",
-   "back": "Beta: insulin. Alpha: glucagon. Delta: somatostatin. PP cells: pancreatic polypeptide."
-  },
-  {
-   "front": "How does glucose trigger insulin secretion?",
-   "back": "Glucose enters via GLUT2, glucokinase metabolism raises ATP, closing K-ATP channels; depolarisation opens calcium channels and insulin granules are released."
-  },
-  {
-   "front": "Insulin receptor type and key signalling pathway?",
-   "back": "A receptor tyrosine kinase; IRS-PI3K-Akt signalling moves GLUT4 to the membrane in muscle and adipose tissue."
-  },
-  {
-   "front": "Main actions of insulin?",
-   "back": "Anabolic: glycogenesis, lipogenesis and protein synthesis, glucose uptake in muscle/fat, and suppression of hepatic glucose output and lipolysis."
-  },
-  {
-   "front": "Main actions of glucagon?",
-   "back": "Hepatic glycogenolysis, gluconeogenesis and ketogenesis via cAMP; it raises blood glucose during fasting."
-  },
-  {
-   "front": "Name the counter-regulatory hormones opposing insulin.",
-   "back": "Glucagon, adrenaline, cortisol and growth hormone."
-  },
-  {
-   "front": "Pathophysiology of type 1 diabetes?",
-   "back": "Autoimmune destruction of pancreatic beta cells causing absolute insulin deficiency and proneness to ketoacidosis."
-  },
-  {
-   "front": "Pathophysiology of type 2 diabetes?",
-   "back": "Insulin resistance in muscle/liver/adipose tissue with relative insulin deficiency from progressive beta-cell dysfunction."
-  },
-  {
-   "front": "Diabetic ketoacidosis: mechanism and key features?",
-   "back": "Absolute insulin lack drives lipolysis and ketone production: hyperglycaemia, metabolic acidosis, dehydration and Kussmaul breathing; total body potassium is depleted even if serum K+ is normal/high."
-  },
-  {
-   "front": "Hyperosmolar hyperglycaemic state vs DKA?",
-   "back": "HHS (usually type 2) has extreme hyperglycaemia and dehydration with minimal ketosis/acidosis, because enough insulin remains to suppress lipolysis."
-  },
-  {
-   "front": "What does HbA1c reflect?",
-   "back": "Average blood glucose over roughly the preceding 2-3 months, the lifespan of red blood cells."
-  },
-  {
-   "front": "What is the incretin effect and GLP-1 action?",
-   "back": "Oral glucose stimulates more insulin than IV glucose; GLP-1 enhances glucose-dependent insulin release, suppresses glucagon and slows gastric emptying."
-  },
-  {
-   "front": "What does somatostatin inhibit?",
-   "back": "Insulin, glucagon, GH and many gastrointestinal hormones and secretions."
-  },
-  {
-   "front": "How does GnRH pulse frequency influence LH vs FSH?",
-   "back": "Faster pulses favour LH secretion; slower pulses favour FSH secretion."
-  },
-  {
-   "front": "Two-cell model of ovarian oestrogen synthesis?",
-   "back": "LH stimulates theca cells to make androgens; FSH induces granulosa-cell aromatase, converting androgens to oestrogen."
-  },
-  {
-   "front": "Actions of oestrogen on the endometrium and feedback?",
-   "back": "It proliferates the endometrium; at sustained high levels it switches to positive feedback, triggering the LH surge."
-  },
-  {
-   "front": "What triggers ovulation and when?",
-   "back": "The mid-cycle LH surge triggers ovulation roughly 24-36 hours after the surge begins."
-  },
-  {
-   "front": "What does the corpus luteum secrete and its effects?",
-   "back": "Mainly progesterone (plus oestrogen), making the endometrium secretory and raising basal body temperature."
-  },
-  {
-   "front": "Why does menstruation occur if pregnancy does not?",
-   "back": "The corpus luteum regresses, oestrogen and progesterone fall, and the endometrial lining is shed."
-  },
-  {
-   "front": "Role of hCG in early pregnancy?",
-   "back": "It maintains the corpus luteum and its progesterone production until the placenta takes over."
-  },
-  {
-   "front": "Testicular hormone control: LH and FSH actions?",
-   "back": "LH stimulates Leydig cells to make testosterone; FSH acts on Sertoli cells to support spermatogenesis and inhibin secretion."
-  },
-  {
-   "front": "What does inhibin do?",
-   "back": "Selectively suppresses pituitary FSH secretion (negative feedback from gonads)."
-  },
-  {
-   "front": "Hormonal pattern and features of menopause?",
-   "back": "Ovarian failure: low oestrogen with high FSH/LH, causing hot flushes, vaginal dryness and accelerated bone loss."
-  },
-  {
-   "front": "Gs, Gi and Gq signalling in brief?",
-   "back": "Gs raises cAMP, Gi lowers cAMP, and Gq activates phospholipase C producing IP3 and DAG, raising intracellular calcium."
-  },
-  {
-   "front": "Peptide vs steroid/thyroid hormone receptors?",
-   "back": "Peptide hormones use cell-surface receptors with rapid second-messenger effects; steroid/thyroid hormones use intracellular/nuclear receptors altering transcription, slower but longer-lasting."
-  },
-  {
-   "front": "Central vs nephrogenic diabetes insipidus?",
-   "back": "Central: ADH deficiency. Nephrogenic: kidney resistance to ADH. Both cause polyuria of dilute urine and risk hypernatraemia."
-  },
-  {
-   "front": "What urine and plasma findings point to SIADH?",
-   "back": "Low plasma osmolality with inappropriately concentrated urine and urine sodium above 30 mmol/L in a euvolaemic patient."
-  },
-  {
-   "front": "Give an example of a permissive hormone effect.",
-   "back": "Cortisol is required for catecholamines to exert their full vasoconstrictor effect on blood vessels."
-  },
-  {
-   "front": "Up-regulation vs down-regulation of receptors?",
-   "back": "Chronic low hormone exposure increases receptor number/sensitivity; chronic high exposure decreases it, reducing responsiveness."
-  },
-  {
-   "front": "List common second messengers.",
-   "back": "cAMP, cGMP, IP3, DAG and intracellular calcium."
-  },
-  {
-   "front": "Give two examples of positive feedback in endocrinology.",
-   "back": "The oestrogen-induced LH surge before ovulation, and oxytocin release during labour/milk ejection."
-  }
- ],
- "mcqs": [
-  {
-   "question": "A patient has a pituitary stalk lesion. Which hormone is most likely to be elevated?",
-   "options": [
-    "Prolactin",
-    "Growth hormone",
-    "TSH",
-    "ACTH"
-   ],
-   "answer": 0,
-   "explanation": "Stalk damage blocks dopamine inhibition of lactotrophs, so prolactin rises while other anterior pituitary hormones fall."
-  },
-  {
-   "question": "Continuous (non-pulsatile) GnRH administration will:",
-   "options": [
-    "Increase LH only",
-    "Suppress LH and FSH secretion",
-    "Increase FSH only",
-    "Have no effect on gonadotrophins"
-   ],
-   "answer": 1,
-   "explanation": "Continuous GnRH desensitises gonadotroph receptors, which is exploited therapeutically to suppress sex hormones."
-  },
-  {
-   "question": "Which hormone is released from the posterior pituitary but synthesised in the hypothalamus?",
-   "options": [
-    "ACTH",
-    "Prolactin",
-    "Vasopressin (ADH)",
-    "TSH"
-   ],
-   "answer": 2,
-   "explanation": "ADH is made in hypothalamic neurones and released from posterior pituitary nerve terminals."
-  },
-  {
-   "question": "The hypophyseal portal system primarily allows:",
-   "options": [
-    "Pituitary hormones to bypass the liver",
-    "Blood to drain directly to the jugular vein",
-    "CSF to enter the pituitary",
-    "Hypothalamic hormones to reach the anterior pituitary at high concentration"
-   ],
-   "answer": 3,
-   "explanation": "Portal veins carry releasing/inhibiting hormones directly from hypothalamus to anterior pituitary."
-  },
-  {
-   "question": "ACTH is derived from which precursor protein?",
-   "options": [
-    "Pro-opiomelanocortin (POMC)",
-    "Thyroglobulin",
-    "Proinsulin",
-    "Angiotensinogen"
-   ],
-   "answer": 0,
-   "explanation": "POMC cleavage yields ACTH, MSH and beta-endorphin."
-  },
-  {
-   "question": "Which pair shares a common alpha subunit?",
-   "options": [
-    "ACTH and GH",
-    "TSH and LH",
-    "Prolactin and oxytocin",
-    "Insulin and glucagon"
-   ],
-   "answer": 1,
-   "explanation": "TSH, LH, FSH and hCG share an alpha subunit; beta subunits differ."
-  },
-  {
-   "question": "Cortisol secretion is normally highest:",
-   "options": [
-    "At midnight",
-    "Immediately after meals",
-    "In the early morning",
-    "During deep sleep only"
-   ],
-   "answer": 2,
-   "explanation": "The HPA axis has a circadian rhythm with a morning peak and midnight nadir."
-  },
-  {
-   "question": "TRH administration would most directly increase:",
-   "options": [
-    "ACTH",
-    "GH",
-    "LH",
-    "TSH"
-   ],
-   "answer": 3,
-   "explanation": "TRH stimulates thyrotrophs to release TSH (and can raise prolactin)."
-  },
-  {
-   "question": "Somatostatin from the hypothalamus inhibits release of:",
-   "options": [
-    "Growth hormone",
-    "Prolactin only",
-    "Oxytocin",
-    "ADH only"
-   ],
-   "answer": 0,
-   "explanation": "Hypothalamic somatostatin is the main inhibitor of GH secretion."
-  },
-  {
-   "question": "Dopamine agonist drugs lower prolactin by acting on:",
-   "options": [
-    "V2 receptors in kidney",
-    "D2 receptors on lactotrophs",
-    "Beta-1 receptors in heart",
-    "TSH receptors in thyroid"
-   ],
-   "answer": 1,
-   "explanation": "Dopamine tonically inhibits prolactin via lactotroph D2 receptors."
-  },
-  {
-   "question": "Oxytocin causes milk ejection by:",
-   "options": [
-    "Stimulating milk synthesis in alveoli",
-    "Increasing prolactin synthesis",
-    "Contracting mammary myoepithelial cells",
-    "Dilating milk ducts passively"
-   ],
-   "answer": 2,
-   "explanation": "Oxytocin contracts myoepithelial cells; prolactin is responsible for milk production."
-  },
-  {
-   "question": "Which aquaporin is stored in intracellular vesicles and inserted into the apical membrane under ADH control?",
-   "options": [
-    "Aquaporin-1",
-    "Aquaporin-2",
-    "Aquaporin-3",
-    "Aquaporin-4"
-   ],
-   "answer": 1,
-   "explanation": "Aquaporin-2 is the ADH-regulated channel; aquaporins 3 and 4 sit permanently in the basolateral membrane."
-  },
-  {
-   "question": "Negative feedback of cortisol occurs mainly at:",
-   "options": [
-    "Hypothalamus and anterior pituitary",
-    "Adrenal medulla",
-    "Kidney only",
-    "Liver only"
-   ],
-   "answer": 0,
-   "explanation": "Cortisol suppresses CRH and ACTH secretion."
-  },
-  {
-   "question": "Which is an example of short-loop feedback?",
-   "options": [
-    "Cortisol inhibiting CRH",
-    "ACTH inhibiting CRH release",
-    "T4 inhibiting TRH",
-    "Testosterone inhibiting GnRH"
-   ],
-   "answer": 1,
-   "explanation": "Short-loop feedback is a pituitary hormone acting back on the hypothalamus."
-  },
-  {
-   "question": "CRH stimulates pituitary release of:",
-   "options": [
-    "TSH",
-    "FSH",
-    "ACTH",
-    "Prolactin"
-   ],
-   "answer": 2,
-   "explanation": "CRH acts on corticotrophs to release ACTH."
-  },
-  {
-   "question": "Most growth-promoting effects of GH are mediated by:",
-   "options": [
-    "Cortisol",
-    "Insulin",
-    "Thyroxine",
-    "IGF-1"
-   ],
-   "answer": 3,
-   "explanation": "GH stimulates IGF-1 production, chiefly in liver, which drives growth plate activity."
-  },
-  {
-   "question": "GH excess after epiphyseal fusion causes:",
-   "options": [
-    "Acromegaly",
-    "Gigantism",
-    "Dwarfism",
-    "Cushing syndrome"
-   ],
-   "answer": 0,
-   "explanation": "With fused growth plates, GH excess enlarges jaw, hands, feet and organs."
-  },
-  {
-   "question": "Which stimulus increases GH secretion?",
-   "options": [
-    "Hyperglycaemia",
-    "Hypoglycaemia",
-    "High IGF-1",
-    "Somatostatin infusion"
-   ],
-   "answer": 1,
-   "explanation": "Hypoglycaemia, exercise, sleep and arginine stimulate GH release."
-  },
-  {
-   "question": "The GH receptor signals mainly via:",
-   "options": [
-    "Gs-cAMP only",
-    "Nuclear transcription directly",
-    "JAK2-STAT5",
-    "IP3-DAG only"
-   ],
-   "answer": 2,
-   "explanation": "GH and prolactin receptors are cytokine-family receptors using JAK-STAT signalling."
-  },
-  {
-   "question": "A prolactinoma is usually first treated with:",
-   "options": [
-    "Levothyroxine",
-    "Hydrocortisone",
-    "Desmopressin",
-    "Cabergoline"
-   ],
-   "answer": 3,
-   "explanation": "Dopamine agonists such as cabergoline lower prolactin and shrink most prolactinomas."
-  },
-  {
-   "question": "Hyperprolactinaemia commonly causes infertility by:",
-   "options": [
-    "Suppressing GnRH pulsatility",
-    "Destroying ovarian follicles",
-    "Blocking LH receptors",
-    "Increasing testosterone clearance"
-   ],
-   "answer": 0,
-   "explanation": "Raised prolactin suppresses GnRH, causing hypogonadotropic hypogonadism."
-  },
-  {
-   "question": "Suckling stimulates milk production mainly by increasing:",
-   "options": [
-    "Oxytocin only",
-    "Prolactin",
-    "GH",
-    "ACTH"
-   ],
-   "answer": 1,
-   "explanation": "Suckling raises prolactin for milk production and oxytocin for milk ejection."
-  },
-  {
-   "question": "Direct metabolic action of GH includes:",
-   "options": [
-    "Glycogenesis in liver",
-    "Suppression of lipolysis",
-    "Lipolysis and insulin antagonism",
-    "Increased glucose uptake in fat"
-   ],
-   "answer": 2,
-   "explanation": "GH mobilises fat and opposes insulin, raising blood glucose."
-  },
-  {
-   "question": "GH deficiency in a child typically causes:",
-   "options": [
-    "Disproportionate limb shortening",
-    "Precocious puberty",
-    "Goitre",
-    "Proportionate short stature"
-   ],
-   "answer": 3,
-   "explanation": "Lack of GH/IGF-1 slows growth plate activity, causing short stature."
-  },
-  {
-   "question": "IGF-1 feedback on the GH axis involves:",
-   "options": [
-    "Stimulating somatostatin and inhibiting pituitary GH",
-    "Stimulating GHRH",
-    "Blocking dopamine",
-    "Increasing ACTH"
-   ],
-   "answer": 0,
-   "explanation": "IGF-1 provides negative feedback at pituitary and hypothalamus."
-  },
-  {
-   "question": "Which test supports acromegaly when GH fails to suppress?",
-   "options": [
-    "Dexamethasone suppression test",
-    "Oral glucose tolerance test",
-    "Water deprivation test",
-    "Synacthen test"
-   ],
-   "answer": 1,
-   "explanation": "In acromegaly, glucose fails to suppress GH; IGF-1 is also raised."
-  },
-  {
-   "question": "Prolactin secretion is uniquely controlled mainly by:",
-   "options": [
-    "Positive feedback",
-    "Circadian rhythm only",
-    "Tonic inhibition",
-    "Target-gland feedback"
-   ],
-   "answer": 2,
-   "explanation": "Unlike other anterior pituitary hormones, prolactin is under dominant inhibitory (dopamine) control."
-  },
-  {
-   "question": "The active thyroid hormone at most target tissues is:",
-   "options": [
-    "T4",
-    "Reverse T3",
-    "Thyroglobulin",
-    "T3"
-   ],
-   "answer": 3,
-   "explanation": "T4 is converted peripherally to T3, which binds nuclear receptors more avidly."
-  },
-  {
-   "question": "Iodide is trapped into thyroid follicular cells by:",
-   "options": [
-    "Sodium-iodide symporter",
-    "Na+/K+-ATPase alone",
-    "Aquaporin-2",
-    "GLUT2"
-   ],
-   "answer": 0,
-   "explanation": "NIS concentrates iodide against its gradient using the sodium gradient."
-  },
-  {
-   "question": "Thyroid peroxidase is required for:",
-   "options": [
-    "Iodide trapping",
-    "Oxidation, organification and coupling of iodotyrosines",
-    "T4 binding to TBG",
-    "Conversion of T4 to rT3 in liver"
-   ],
-   "answer": 1,
-   "explanation": "TPO catalyses iodination of thyroglobulin and coupling to form T4/T3."
-  },
-  {
-   "question": "Most circulating T4 is:",
-   "options": [
-    "Free and active",
-    "Bound to albumin only",
-    "Bound to thyroxine-binding globulin",
-    "Inside red cells"
-   ],
-   "answer": 2,
-   "explanation": "Over 99% is protein-bound; the small free fraction is biologically active."
-  },
-  {
-   "question": "Graves disease is caused by:",
-   "options": [
-    "Anti-TPO destruction of follicles",
-    "Iodine deficiency",
-    "Pituitary adenoma",
-    "Stimulating antibodies to the TSH receptor"
-   ],
-   "answer": 3,
-   "explanation": "TSH-receptor stimulating immunoglobulins drive excess thyroid hormone production."
-  },
-  {
-   "question": "Primary hypothyroidism shows:",
-   "options": [
-    "Low free T4, high TSH",
-    "Low free T4, low TSH",
-    "High free T4, low TSH",
-    "High free T4, high TSH"
-   ],
-   "answer": 0,
-   "explanation": "Loss of T4 feedback raises TSH in primary thyroid failure."
-  },
-  {
-   "question": "Hashimoto thyroiditis is most associated with:",
-   "options": [
-    "TSH receptor stimulating antibodies",
-    "Anti-thyroid peroxidase antibodies",
-    "Anti-insulin antibodies",
-    "Anti-acetylcholine receptor antibodies"
-   ],
-   "answer": 1,
-   "explanation": "Hashimoto is autoimmune thyroid destruction, commonly anti-TPO positive."
-  },
-  {
-   "question": "A patient with heat intolerance, tremor, weight loss and palpitations most likely has:",
-   "options": [
-    "Hypothyroidism",
-    "Addison disease",
-    "Hyperthyroidism",
-    "Hypoparathyroidism"
-   ],
-   "answer": 2,
-   "explanation": "Excess thyroid hormone raises metabolic rate and adrenergic sensitivity."
-  },
-  {
-   "question": "Delayed relaxation of tendon reflexes suggests:",
-   "options": [
-    "Hyperthyroidism",
-    "Acromegaly",
-    "Cushing syndrome",
-    "Hypothyroidism"
-   ],
-   "answer": 3,
-   "explanation": "Hypothyroidism slows muscle relaxation, a classic sign."
-  },
-  {
-   "question": "Untreated congenital hypothyroidism risks:",
-   "options": [
-    "Intellectual disability and impaired growth",
-    "Gigantism",
-    "Precocious puberty",
-    "Hypercalcaemia"
-   ],
-   "answer": 0,
-   "explanation": "Thyroid hormone is essential for early brain and skeletal development."
-  },
-  {
-   "question": "Thyroid hormone increases heart rate partly by:",
-   "options": [
-    "Blocking vagus nerve permanently",
-    "Increasing beta-1 adrenergic receptor expression",
-    "Raising serum calcium",
-    "Stimulating renin directly"
-   ],
-   "answer": 1,
-   "explanation": "Thyroid hormone up-regulates beta receptors, enhancing catecholamine effects."
-  },
-  {
-   "question": "The Wolff-Chaikoff effect is:",
-   "options": [
-    "Stimulation of TSH by iodine",
-    "Autoimmune thyroid destruction",
-    "Transient inhibition of thyroid synthesis by excess iodine",
-    "Increased TBG in pregnancy"
-   ],
-   "answer": 2,
-   "explanation": "A large iodine load temporarily blocks organification."
-  },
-  {
-   "question": "Secondary hypothyroidism (pituitary failure) shows:",
-   "options": [
-    "Low free T4, very high TSH",
-    "High free T4, low TSH",
-    "Normal free T4, high TSH",
-    "Low free T4 with low/inappropriately normal TSH"
-   ],
-   "answer": 3,
-   "explanation": "Without pituitary TSH drive, T4 falls and TSH is not raised."
-  },
-  {
-   "question": "Thyroid hormones act mainly through:",
-   "options": [
-    "Nuclear receptors altering transcription",
-    "Gs-coupled membrane receptors",
-    "Receptor tyrosine kinases",
-    "Ion channels"
-   ],
-   "answer": 0,
-   "explanation": "T3 binds nuclear thyroid hormone receptors."
-  },
-  {
-   "question": "Exophthalmos in Graves disease is due to:",
-   "options": [
-    "High T4 directly pushing the eye",
-    "Autoimmune orbital inflammation and tissue expansion",
-    "Fluid retention from hypothyroidism",
-    "Pituitary tumour pressure"
-   ],
-   "answer": 1,
-   "explanation": "Orbital fibroblast activation and glycosaminoglycan deposition protrude the eye."
-  },
-  {
-   "question": "PTH secretion is stimulated by:",
-   "options": [
-    "High ionised calcium",
-    "High phosphate alone",
-    "Low ionised calcium",
-    "Low potassium"
-   ],
-   "answer": 2,
-   "explanation": "Chief cells sense ionised calcium via the calcium-sensing receptor."
-  },
-  {
-   "question": "PTH raises serum calcium but lowers serum phosphate mainly by:",
-   "options": [
-    "Increasing gut phosphate absorption",
-    "Blocking bone resorption",
-    "Reducing calcitriol synthesis",
-    "Increasing renal phosphate excretion"
-   ],
-   "answer": 3,
-   "explanation": "PTH causes phosphaturia while retaining calcium and activating vitamin D."
-  },
-  {
-   "question": "Calcitriol's main action is to:",
-   "options": [
-    "Increase intestinal calcium and phosphate absorption",
-    "Decrease gut calcium absorption",
-    "Directly suppress PTH gene only",
-    "Increase urinary calcium loss"
-   ],
-   "answer": 0,
-   "explanation": "Calcitriol induces intestinal calcium transport proteins."
-  },
-  {
-   "question": "Vitamin D is converted to 25-hydroxyvitamin D in the:",
-   "options": [
-    "Kidney",
-    "Liver",
-    "Skin",
-    "Parathyroid"
-   ],
-   "answer": 1,
-   "explanation": "Hepatic 25-hydroxylation precedes renal 1-alpha-hydroxylation."
-  },
-  {
-   "question": "Renal 1-alpha-hydroxylase is stimulated by:",
-   "options": [
-    "High calcium",
-    "Calcitonin",
-    "PTH",
-    "Aldosterone"
-   ],
-   "answer": 2,
-   "explanation": "PTH activates calcitriol production in the kidney."
-  },
-  {
-   "question": "Primary hyperparathyroidism typically shows:",
-   "options": [
-    "Low calcium, high phosphate, low PTH",
-    "High calcium, high PTH suppressed",
-    "Low calcium, low phosphate",
-    "High calcium, low phosphate, high PTH"
-   ],
-   "answer": 3,
-   "explanation": "Autonomous PTH excess raises calcium and wastes phosphate."
-  },
-  {
-   "question": "Tetany with Chvostek sign, low calcium and high phosphate suggests:",
-   "options": [
-    "Hypoparathyroidism",
-    "Hyperparathyroidism",
-    "Vitamin D excess",
-    "Conn syndrome"
-   ],
-   "answer": 0,
-   "explanation": "PTH deficiency causes hypocalcaemia with increased neuromuscular excitability."
-  },
-  {
-   "question": "PTH increases bone resorption by acting first on:",
-   "options": [
-    "Osteoclast PTH receptors only",
-    "Osteoblasts/osteocytes to raise RANKL",
-    "Chondrocytes",
-    "Marrow stem cells"
-   ],
-   "answer": 1,
-   "explanation": "PTH signalling in osteoblast lineage cells activates osteoclasts via RANKL."
-  },
-  {
-   "question": "Humoral hypercalcaemia of malignancy is often mediated by:",
-   "options": [
-    "Calcitonin",
-    "Excess calcitriol always",
-    "PTH-related peptide",
-    "Aldosterone"
-   ],
-   "answer": 2,
-   "explanation": "PTHrP mimics PTH on bone and kidney."
-  },
-  {
-   "question": "Acute alkalosis can cause tingling because it:",
-   "options": [
-    "Raises total calcium",
-    "Blocks PTH receptors",
-    "Increases urinary calcium",
-    "Lowers ionised calcium by increasing albumin binding"
-   ],
-   "answer": 3,
-   "explanation": "More calcium binds albumin at high pH, reducing free calcium."
-  },
-  {
-   "question": "Vitamin D deficiency in an adult causes:",
-   "options": [
-    "Osteomalacia",
-    "Acromegaly",
-    "Osteopetrosis",
-    "Paget disease"
-   ],
-   "answer": 0,
-   "explanation": "Poor mineralisation softens adult bone; in children it causes rickets."
-  },
-  {
-   "question": "Calcitonin is secreted by:",
-   "options": [
-    "Parathyroid chief cells",
-    "Thyroid parafollicular C cells",
-    "Adrenal medulla",
-    "Pancreatic beta cells"
-   ],
-   "answer": 1,
-   "explanation": "C cells release calcitonin, a minor calcium-lowering hormone in adults."
-  },
-  {
-   "question": "Aldosterone is produced in the:",
-   "options": [
-    "Zona fasciculata",
-    "Zona reticularis",
-    "Zona glomerulosa",
-    "Adrenal medulla"
-   ],
-   "answer": 2,
-   "explanation": "GFR: glomerulosa-aldosterone, fasciculata-cortisol, reticularis-androgens."
-  },
-  {
-   "question": "Cortisol is produced mainly in the:",
-   "options": [
-    "Zona glomerulosa",
-    "Adrenal medulla",
-    "Zona reticularis only",
-    "Zona fasciculata"
-   ],
-   "answer": 3,
-   "explanation": "ACTH stimulates cortisol synthesis in the zona fasciculata."
-  },
-  {
-   "question": "The rate-limiting step in adrenal steroid synthesis is:",
-   "options": [
-    "Cholesterol transport by StAR into mitochondria",
-    "Iodide organification",
-    "Renin release",
-    "PNMT induction"
-   ],
-   "answer": 0,
-   "explanation": "StAR-mediated cholesterol delivery limits pregnenolone formation."
-  },
-  {
-   "question": "Which two factors most strongly regulate aldosterone?",
-   "options": [
-    "ACTH and cortisol",
-    "Angiotensin II and plasma potassium",
-    "ADH and oxytocin",
-    "Insulin and glucagon"
-   ],
-   "answer": 1,
-   "explanation": "RAAS and hyperkalaemia are the dominant aldosterone stimuli."
-  },
-  {
-   "question": "Aldosterone increases sodium reabsorption by increasing:",
-   "options": [
-    "Aquaporin-2",
-    "GLUT4",
-    "ENaC channels in principal cells",
-    "NIS"
-   ],
-   "answer": 2,
-   "explanation": "Aldosterone up-regulates ENaC and Na+/K+-ATPase in the collecting duct."
-  },
-  {
-   "question": "Renin is released in response to:",
-   "options": [
-    "High blood pressure",
-    "Hyperkalaemia alone",
-    "High cortisol",
-    "Reduced renal perfusion and reduced macula densa NaCl"
-   ],
-   "answer": 3,
-   "explanation": "Low perfusion, low NaCl delivery and sympathetic beta-1 drive renin release."
-  },
-  {
-   "question": "Angiotensin II directly causes:",
-   "options": [
-    "Vasoconstriction and aldosterone release",
-    "Bronchodilation",
-    "Insulin release",
-    "TSH suppression"
-   ],
-   "answer": 0,
-   "explanation": "Angiotensin II is a potent vasoconstrictor and aldosterone secretagogue."
-  },
-  {
-   "question": "Cushing syndrome features include:",
-   "options": [
-    "Weight loss and hyperpigmentation",
-    "Central obesity, purple striae and proximal weakness",
-    "Cold intolerance and bradycardia",
-    "Tetany and Chvostek sign"
-   ],
-   "answer": 1,
-   "explanation": "Cortisol excess redistributes fat, wastes protein and raises glucose/BP."
-  },
-  {
-   "question": "Cushing disease refers specifically to:",
-   "options": [
-    "Adrenal cortisol adenoma",
-    "Exogenous steroid use",
-    "ACTH-secreting pituitary adenoma",
-    "Ectopic ACTH from lung tumour"
-   ],
-   "answer": 2,
-   "explanation": "Cushing disease is the pituitary cause of Cushing syndrome."
-  },
-  {
-   "question": "Addison disease typically shows:",
-   "options": [
-    "Hypertension and hypokalaemia",
-    "High cortisol and striae",
-    "Low ACTH and pale skin",
-    "Hyponatraemia, hyperkalaemia and hyperpigmentation"
-   ],
-   "answer": 3,
-   "explanation": "Primary adrenal failure loses cortisol/aldosterone and raises ACTH/MSH."
-  },
-  {
-   "question": "Secondary adrenal insufficiency usually spares:",
-   "options": [
-    "Aldosterone secretion",
-    "Cortisol secretion",
-    "ACTH secretion",
-    "Stress response"
-   ],
-   "answer": 0,
-   "explanation": "Aldosterone is mainly RAAS-controlled, so it persists when ACTH is low."
-  },
-  {
-   "question": "Primary hyperaldosteronism shows:",
-   "options": [
-    "Low aldosterone, high renin",
-    "High aldosterone, low renin, hypokalaemia",
-    "High cortisol, low ACTH",
-    "Low sodium, high potassium"
-   ],
-   "answer": 1,
-   "explanation": "Autonomous aldosterone suppresses renin and wastes potassium."
-  },
-  {
-   "question": "Adrenaline synthesis in the medulla requires induction of PNMT by:",
-   "options": [
-    "Aldosterone",
-    "Insulin",
-    "Cortisol",
-    "Thyroxine"
-   ],
-   "answer": 2,
-   "explanation": "High local cortisol from cortex induces PNMT, converting noradrenaline to adrenaline."
-  },
-  {
-   "question": "Before surgery for phaeochromocytoma, which blockade must come first?",
-   "options": [
-    "Beta blockade",
-    "Calcium channel blockade only",
-    "ACE inhibition",
-    "Alpha blockade"
-   ],
-   "answer": 3,
-   "explanation": "Beta blockade first risks unopposed alpha vasoconstriction and hypertensive crisis."
-  },
-  {
-   "question": "Cortisol's permissive effect means it:",
-   "options": [
-    "Allows catecholamines to exert full vascular action",
-    "Directly constricts all vessels alone",
-    "Blocks adrenaline receptors",
-    "Replaces aldosterone"
-   ],
-   "answer": 0,
-   "explanation": "Without cortisol, vascular responsiveness to catecholamines is impaired."
-  },
-  {
-   "question": "Insulin is secreted by pancreatic:",
-   "options": [
-    "Alpha cells",
-    "Beta cells",
-    "Delta cells",
-    "Acinar cells"
-   ],
-   "answer": 1,
-   "explanation": "Beta cells secrete insulin; alpha cells secrete glucagon."
-  },
-  {
-   "question": "Glucose-stimulated insulin secretion requires closure of:",
-   "options": [
-    "Calcium channels",
-    "ENaC channels",
-    "ATP-sensitive potassium channels",
-    "Chloride channels"
-   ],
-   "answer": 2,
-   "explanation": "Rising ATP closes K-ATP channels, depolarising the beta cell."
-  },
-  {
-   "question": "Insulin moves GLUT4 to the membrane in:",
-   "options": [
-    "Brain only",
-    "Red blood cells",
-    "Liver only",
-    "Skeletal muscle and adipose tissue"
-   ],
-   "answer": 3,
-   "explanation": "Insulin-stimulated GLUT4 translocation occurs in muscle and fat."
-  },
-  {
-   "question": "Glucagon's main target organ is the:",
-   "options": [
-    "Liver",
-    "Skeletal muscle",
-    "Adipose only",
-    "Kidney"
-   ],
-   "answer": 0,
-   "explanation": "Glucagon raises glucose via hepatic glycogenolysis and gluconeogenesis."
-  },
-  {
-   "question": "Which hormone is NOT counter-regulatory to insulin?",
-   "options": [
-    "Glucagon",
-    "Somatostatin",
-    "Adrenaline",
-    "Cortisol"
-   ],
-   "answer": 1,
-   "explanation": "Glucagon, adrenaline, cortisol and GH oppose insulin; somatostatin inhibits both insulin and glucagon."
-  },
-  {
-   "question": "Type 1 diabetes results from:",
-   "options": [
-    "Peripheral insulin resistance alone",
-    "Excess glucagon secretion only",
-    "Autoimmune beta-cell destruction",
-    "GLUT4 mutation"
-   ],
-   "answer": 2,
-   "explanation": "Absolute insulin deficiency follows autoimmune beta-cell loss."
-  },
-  {
-   "question": "Type 2 diabetes is characterised by:",
-   "options": [
-    "Absolute insulin absence from onset",
-    "Autoimmune adrenal failure",
-    "Excess ADH",
-    "Insulin resistance with relative insulin deficiency"
-   ],
-   "answer": 3,
-   "explanation": "Resistance plus progressive beta-cell dysfunction define type 2 diabetes."
-  },
-  {
-   "question": "In DKA, serum potassium may be normal/high despite total body depletion because:",
-   "options": [
-    "Acidosis and insulin lack shift K+ out of cells",
-    "Kidneys retain all potassium",
-    "Aldosterone is absent",
-    "Ketones contain potassium"
-   ],
-   "answer": 0,
-   "explanation": "Extracellular shift masks total body potassium loss in DKA."
-  },
-  {
-   "question": "HHS differs from DKA in having:",
-   "options": [
-    "Severe metabolic acidosis",
-    "Minimal ketosis despite severe hyperglycaemia",
-    "Low blood glucose",
-    "Absolute insulin excess"
-   ],
-   "answer": 1,
-   "explanation": "Residual insulin in type 2 diabetes suppresses ketogenesis in HHS."
-  },
-  {
-   "question": "HbA1c reflects glycaemia over approximately:",
-   "options": [
-    "24 hours",
-    "1 week",
-    "2-3 months",
-    "2 years"
-   ],
-   "answer": 2,
-   "explanation": "Glycated haemoglobin accumulates over red cell lifespan."
-  },
-  {
-   "question": "GLP-1 enhances insulin secretion in a manner that is:",
-   "options": [
-    "Independent of glucose",
-    "Via K-ATP opening",
-    "Only during fasting",
-    "Glucose-dependent"
-   ],
-   "answer": 3,
-   "explanation": "Incretins augment insulin only when glucose is raised, lowering hypoglycaemia risk."
-  },
-  {
-   "question": "The insulin receptor is a:",
-   "options": [
-    "Receptor tyrosine kinase",
-    "G-protein coupled receptor",
-    "Nuclear receptor",
-    "Ligand-gated ion channel"
-   ],
-   "answer": 0,
-   "explanation": "Insulin receptor autophosphorylation activates IRS-PI3K-Akt signalling."
-  },
-  {
-   "question": "During fasting, hepatic glucose output is maintained first mainly by:",
-   "options": [
-    "Lipogenesis",
-    "Glycogenolysis, then gluconeogenesis",
-    "Protein synthesis",
-    "GLUT4 uptake"
-   ],
-   "answer": 1,
-   "explanation": "Early fasting uses glycogen; prolonged fasting relies on gluconeogenesis."
-  },
-  {
-   "question": "The mid-cycle LH surge is triggered by:",
-   "options": [
-    "Progesterone negative feedback",
-    "Falling GnRH",
-    "Sustained high oestrogen positive feedback",
-    "Inhibin surge"
-   ],
-   "answer": 2,
-   "explanation": "High oestrogen switches feedback to positive, causing the LH surge."
-  },
-  {
-   "question": "Ovulation occurs approximately how long after the LH surge begins?",
-   "options": [
-    "1 hour",
-    "7 days",
-    "Immediately at menses",
-    "24-36 hours"
-   ],
-   "answer": 3,
-   "explanation": "The LH surge triggers follicle rupture about a day to a day and a half later."
-  },
-  {
-   "question": "Progesterone is secreted mainly by the:",
-   "options": [
-    "Corpus luteum",
-    "Theca cells only",
-    "Anterior pituitary",
-    "Adrenal medulla"
-   ],
-   "answer": 0,
-   "explanation": "After ovulation the corpus luteum secretes progesterone."
-  },
-  {
-   "question": "Menstruation is triggered by:",
-   "options": [
-    "LH surge",
-    "Withdrawal of oestrogen and progesterone",
-    "Rising hCG",
-    "Rising progesterone"
-   ],
-   "answer": 1,
-   "explanation": "Corpus luteum regression removes steroid support for the endometrium."
-  },
-  {
-   "question": "hCG maintains early pregnancy by supporting the:",
-   "options": [
-    "Placental aromatase only",
-    "Anterior pituitary",
-    "Corpus luteum",
-    "Myometrium directly"
-   ],
-   "answer": 2,
-   "explanation": "hCG acts like LH on the corpus luteum to sustain progesterone."
-  },
-  {
-   "question": "In the ovary, aromatase in granulosa cells is induced by:",
-   "options": [
-    "LH only",
-    "Prolactin",
-    "ACTH",
-    "FSH"
-   ],
-   "answer": 3,
-   "explanation": "FSH-induced aromatase converts theca androgens to oestrogen."
-  },
-  {
-   "question": "LH acts on testicular Leydig cells to produce:",
-   "options": [
-    "Testosterone",
-    "Inhibin",
-    "Oestrogen only",
-    "FSH"
-   ],
-   "answer": 0,
-   "explanation": "LH stimulates Leydig cell testosterone synthesis."
-  },
-  {
-   "question": "Inhibin selectively suppresses:",
-   "options": [
-    "LH",
-    "FSH",
-    "GnRH only",
-    "Prolactin"
-   ],
-   "answer": 1,
-   "explanation": "Gonadal inhibin provides negative feedback mainly on FSH."
-  },
-  {
-   "question": "Menopause is characterised by:",
-   "options": [
-    "High oestrogen and low FSH",
-    "Low FSH and low LH",
-    "Low oestrogen and high FSH",
-    "High progesterone"
-   ],
-   "answer": 2,
-   "explanation": "Ovarian failure removes feedback, raising gonadotrophins."
-  },
-  {
-   "question": "Progesterone's effect on the endometrium is to make it:",
-   "options": [
-    "Proliferative",
-    "Atrophic immediately",
-    "Decidual only in absence of oestrogen",
-    "Secretory"
-   ],
-   "answer": 3,
-   "explanation": "Progesterone converts oestrogen-primed endometrium to a secretory state."
-  },
-  {
-   "question": "Gs-coupled receptors act by:",
-   "options": [
-    "Increasing cAMP",
-    "Decreasing cAMP",
-    "Opening calcium channels directly",
-    "Activating tyrosine kinase"
-   ],
-   "answer": 0,
-   "explanation": "Gs stimulates adenylyl cyclase, raising cAMP."
-  },
-  {
-   "question": "Gq-coupled receptors generate:",
-   "options": [
-    "cAMP only",
-    "IP3 and DAG",
-    "cGMP only",
-    "Tyrosine phosphorylation"
-   ],
-   "answer": 1,
-   "explanation": "Gq activates phospholipase C, producing IP3 and DAG."
-  },
-  {
-   "question": "Steroid hormones act mainly via:",
-   "options": [
-    "Gs receptors",
-    "Ion channels",
-    "Intracellular/nuclear receptors altering transcription",
-    "Receptor tyrosine kinases"
-   ],
-   "answer": 2,
-   "explanation": "Lipophilic steroids cross membranes to nuclear receptors."
-  },
-  {
-   "question": "Central diabetes insipidus is due to:",
-   "options": [
-    "ADH excess",
-    "Kidney ADH resistance",
-    "Excess aldosterone",
-    "ADH deficiency"
-   ],
-   "answer": 3,
-   "explanation": "Lack of ADH causes dilute polyuria; desmopressin helps."
-  },
-  {
-   "question": "Nephrogenic diabetes insipidus will NOT respond well to:",
-   "options": [
-    "Desmopressin",
-    "Thiazide diuretics",
-    "Low salt diet",
-    "Fluid replacement"
-   ],
-   "answer": 0,
-   "explanation": "The kidney is resistant to ADH/desmopressin in nephrogenic DI."
-  },
-  {
-   "question": "SIADH typically causes:",
-   "options": [
-    "Hypernatraemia with dilute urine",
-    "Hyponatraemia with concentrated urine",
-    "Hyperkalaemia with hypertension",
-    "Hypocalcaemia with tetany"
-   ],
-   "answer": 1,
-   "explanation": "Excess ADH retains water, diluting sodium while urine stays concentrated."
-  },
-  {
-   "question": "Chronic high hormone exposure often causes receptor:",
-   "options": [
-    "Up-regulation",
-    "Mutation to Gs",
-    "Down-regulation",
-    "Conversion to nuclear receptor"
-   ],
-   "answer": 2,
-   "explanation": "Down-regulation reduces responsiveness during prolonged stimulation."
-  },
-  {
-   "question": "Which is a second messenger?",
-   "options": [
-    "Insulin",
-    "Cortisol",
-    "Thyroxine",
-    "Cyclic AMP"
-   ],
-   "answer": 3,
-   "explanation": "cAMP, IP3, DAG, cGMP and calcium are intracellular second messengers."
-  }
- ]
+  "subject": "Physiology",
+  "topic": "Endocrine physiology",
+  "flashcards": [
+    {
+      "front": "How do hypothalamic releasing hormones reach the anterior pituitary?",
+      "back": "Through the hypophyseal portal veins, delivering them at high concentration directly to anterior pituitary cells."
+    },
+    {
+      "front": "What does TRH stimulate?",
+      "back": "TSH release from thyrotrophs; it can also stimulate prolactin release."
+    },
+    {
+      "front": "What does CRH stimulate?",
+      "back": "ACTH release from corticotrophs, driving adrenal cortisol secretion."
+    },
+    {
+      "front": "Why must GnRH be pulsatile?",
+      "back": "Pulses maintain gonadotroph responsiveness and stimulate LH/FSH; continuous GnRH desensitises the receptor and suppresses them."
+    },
+    {
+      "front": "Which hypothalamic hormones regulate GH?",
+      "back": "GHRH stimulates GH release, while somatostatin inhibits it."
+    },
+    {
+      "front": "What is the main hypothalamic control of prolactin?",
+      "back": "Tonic inhibition by dopamine acting on D2 receptors on lactotrophs."
+    },
+    {
+      "front": "Where are ADH and oxytocin made and released?",
+      "back": "Made in hypothalamic magnocellular neurones (supraoptic/paraventricular nuclei), transported down axons and released from the posterior pituitary."
+    },
+    {
+      "front": "Which receptor and second messenger mediate ADH action in the kidney?",
+      "back": "The V2 receptor, a Gs-coupled receptor that raises cAMP in collecting-duct principal cells."
+    },
+    {
+      "front": "What are the two main actions of oxytocin?",
+      "back": "Milk ejection by contracting mammary myoepithelial cells, and uterine contraction during labour."
+    },
+    {
+      "front": "What is negative feedback in an endocrine axis?",
+      "back": "The target hormone inhibits upstream hypothalamic and pituitary secretion, stabilising hormone levels."
+    },
+    {
+      "front": "Long-loop vs short-loop feedback?",
+      "back": "Long loop: target-gland hormone feeds back on hypothalamus/pituitary. Short loop: pituitary hormone feeds back on the hypothalamus."
+    },
+    {
+      "front": "Effect of pituitary stalk compression on pituitary hormones?",
+      "back": "Most anterior pituitary hormones fall, but prolactin rises because inhibitory dopamine can no longer reach lactotrophs."
+    },
+    {
+      "front": "From what precursor is ACTH cleaved, and what else comes from it?",
+      "back": "Pro-opiomelanocortin (POMC), which also yields MSH and beta-endorphin."
+    },
+    {
+      "front": "What is special about the alpha subunit of TSH, LH, FSH and hCG?",
+      "back": "It is common to all four glycoprotein hormones; the beta subunit confers biological specificity."
+    },
+    {
+      "front": "When do CRH, ACTH and cortisol normally peak?",
+      "back": "In the early morning, just before/around waking, with a nadir around midnight."
+    },
+    {
+      "front": "How does GH promote growth of long bones?",
+      "back": "Mainly indirectly: it stimulates hepatic (and local) IGF-1, which drives chondrocyte proliferation at the growth plate."
+    },
+    {
+      "front": "Direct metabolic actions of GH?",
+      "back": "Lipolysis, protein synthesis, and antagonism of insulin (raising blood glucose)."
+    },
+    {
+      "front": "What stimulates and inhibits GH secretion?",
+      "back": "Stimulated by sleep (slow-wave), exercise, hypoglycaemia and arginine; inhibited by hyperglycaemia, somatostatin and IGF-1 feedback."
+    },
+    {
+      "front": "Gigantism vs acromegaly?",
+      "back": "GH excess before epiphyseal fusion causes gigantism; after fusion it causes acromegaly with enlarged jaw, hands and organs."
+    },
+    {
+      "front": "Consequences of GH deficiency in a child vs an adult?",
+      "back": "Child: proportionate short stature. Adult: increased adiposity, reduced muscle/bone mass and low energy."
+    },
+    {
+      "front": "What does prolactin do in the breast?",
+      "back": "Promotes mammary development and milk production (lactogenesis) by alveolar cells."
+    },
+    {
+      "front": "How does suckling affect prolactin and oxytocin?",
+      "back": "Suckling afferents increase prolactin (milk production) and trigger oxytocin release (milk ejection)."
+    },
+    {
+      "front": "Clinical effects of hyperprolactinaemia?",
+      "back": "Galactorrhoea, infertility and hypogonadism (it suppresses GnRH), causing amenorrhoea or erectile dysfunction."
+    },
+    {
+      "front": "How is a prolactinoma usually treated medically?",
+      "back": "With a dopamine agonist such as cabergoline, which lowers prolactin and shrinks the tumour."
+    },
+    {
+      "front": "What type of receptor is the GH receptor and its signalling?",
+      "back": "A cytokine-family receptor signalling via JAK2-STAT5 (and MAPK/PI3K pathways)."
+    },
+    {
+      "front": "How does IGF-1 feed back on the GH axis?",
+      "back": "It inhibits pituitary GH release and stimulates hypothalamic somatostatin, forming negative feedback."
+    },
+    {
+      "front": "What signalling does the prolactin receptor use?",
+      "back": "JAK2-STAT5 signalling, similar to the GH receptor."
+    },
+    {
+      "front": "From what are T3 and T4 built?",
+      "back": "Iodinated tyrosine residues within thyroglobulin in the thyroid follicle lumen."
+    },
+    {
+      "front": "Roles of the sodium-iodide symporter and thyroid peroxidase?",
+      "back": "NIS traps iodide into follicular cells; thyroid peroxidase oxidises it, organifies it onto thyroglobulin and couples residues to form T4/T3."
+    },
+    {
+      "front": "T4 vs T3: which is the main secreted and which the active hormone?",
+      "back": "T4 is secreted in larger amount and acts largely as a prohormone; peripheral deiodinases convert it to the more active T3 (reverse T3 is inactive)."
+    },
+    {
+      "front": "Why is most circulating thyroid hormone inactive?",
+      "back": "Over 99% is bound to plasma proteins, mainly thyroxine-binding globulin; only the free fraction enters cells and acts."
+    },
+    {
+      "front": "What type of receptor do thyroid hormones use?",
+      "back": "Intracellular nuclear receptors that alter gene transcription."
+    },
+    {
+      "front": "How do thyroid hormones raise basal metabolic rate?",
+      "back": "They increase Na+/K+-ATPase activity, mitochondrial activity and substrate turnover, generating heat and raising oxygen consumption."
+    },
+    {
+      "front": "Cardiovascular effects of thyroid hormone?",
+      "back": "Increased heart rate, contractility and sensitivity to catecholamines (more beta-1 receptors), with reduced systemic vascular resistance."
+    },
+    {
+      "front": "Why is thyroid hormone essential in fetal/neonatal life?",
+      "back": "It is required for normal brain development and skeletal growth; untreated congenital deficiency causes intellectual disability and short stature."
+    },
+    {
+      "front": "Typical features of hyperthyroidism?",
+      "back": "Weight loss despite good appetite, heat intolerance, tremor, palpitations/tachycardia, anxiety and frequent stools."
+    },
+    {
+      "front": "Typical features of hypothyroidism?",
+      "back": "Weight gain, cold intolerance, bradycardia, constipation, dry skin, fatigue and delayed relaxation of reflexes."
+    },
+    {
+      "front": "What causes Graves disease and its eye signs?",
+      "back": "Autoantibodies stimulate the TSH receptor, causing hyperthyroidism; orbital inflammation causes exophthalmos."
+    },
+    {
+      "front": "What causes Hashimoto thyroiditis?",
+      "back": "Autoimmune destruction of the thyroid, commonly with anti-thyroid peroxidase antibodies, leading to hypothyroidism."
+    },
+    {
+      "front": "Lab pattern in primary hypothyroidism?",
+      "back": "Low free T4 with high TSH, because loss of negative feedback drives the pituitary."
+    },
+    {
+      "front": "Lab pattern in primary hyperthyroidism?",
+      "back": "High free T4/T3 with suppressed (low) TSH."
+    },
+    {
+      "front": "What is the Wolff-Chaikoff effect?",
+      "back": "A transient inhibition of thyroid hormone organification/synthesis after a large iodine load, protecting against excess hormone production."
+    },
+    {
+      "front": "What is the main stimulus for PTH secretion and its sensor?",
+      "back": "A fall in ionised calcium, sensed by the calcium-sensing receptor (CaSR) on parathyroid chief cells."
+    },
+    {
+      "front": "How does PTH raise calcium from bone?",
+      "back": "It acts on osteoblasts/osteocytes to increase RANKL, activating osteoclasts and bone resorption, releasing calcium and phosphate."
+    },
+    {
+      "front": "Renal actions of PTH?",
+      "back": "Increases distal tubular calcium reabsorption, decreases proximal phosphate reabsorption (phosphaturia), and activates 1-alpha-hydroxylase."
+    },
+    {
+      "front": "What does calcitriol do in the gut?",
+      "back": "It increases intestinal absorption of calcium and phosphate, partly by inducing calbindin and calcium channels."
+    },
+    {
+      "front": "Steps of vitamin D activation?",
+      "back": "Skin/diet vitamin D is 25-hydroxylated in the liver, then 1-alpha-hydroxylated in the kidney to calcitriol, the active form."
+    },
+    {
+      "front": "What is calcitonin and its physiological importance?",
+      "back": "From thyroid parafollicular C cells; it inhibits osteoclasts and lowers calcium, but its role in adult human calcium control is minor."
+    },
+    {
+      "front": "Features and labs of primary hyperparathyroidism?",
+      "back": "High calcium, low phosphate, high PTH; 'stones, bones, groans and moans' - renal stones, bone pain, abdominal symptoms and low mood."
+    },
+    {
+      "front": "Features and labs of hypoparathyroidism?",
+      "back": "Low calcium, high phosphate, low PTH, with tetany, Chvostek and Trousseau signs from increased neuromuscular excitability."
+    },
+    {
+      "front": "What happens with loss-of-function CaSR mutations?",
+      "back": "Familial hypocalciuric hypercalcaemia: the parathyroid/kidney sense calcium as lower than it is, so PTH is not suppressed and urinary calcium is low."
+    },
+    {
+      "front": "How does alkalosis affect ionised calcium?",
+      "back": "Alkalosis increases calcium binding to albumin, lowering ionised (free) calcium and potentially causing tingling/tetany despite normal total calcium."
+    },
+    {
+      "front": "How can malignancy cause hypercalcaemia without bone metastases?",
+      "back": "Some tumours secrete PTH-related peptide (PTHrP), which mimics PTH actions on bone and kidney."
+    },
+    {
+      "front": "Effects of vitamin D deficiency?",
+      "back": "Poor mineralisation: rickets in children, osteomalacia in adults, with secondary hyperparathyroidism."
+    },
+    {
+      "front": "Name the adrenal cortex zones and their main products (GFR).",
+      "back": "Zona glomerulosa: aldosterone. Zona fasciculata: cortisol. Zona reticularis: adrenal androgens (e.g. DHEA)."
+    },
+    {
+      "front": "What is the rate-limiting step in steroid hormone synthesis?",
+      "back": "Transport of cholesterol into mitochondria by StAR protein, then conversion to pregnenolone by CYP11A1; ACTH stimulates this in the fasciculata."
+    },
+    {
+      "front": "Main metabolic actions of cortisol?",
+      "back": "Gluconeogenesis, proteolysis, lipolysis, and permissive support of catecholamine vascular action; it raises blood glucose."
+    },
+    {
+      "front": "Anti-inflammatory/immune actions of cortisol?",
+      "back": "It suppresses cytokine production, leukocyte migration and prostaglandin/leukotriene synthesis, and causes lymphopenia/eosinopenia."
+    },
+    {
+      "front": "What are the two main regulators of aldosterone?",
+      "back": "Angiotensin II and raised plasma potassium; ACTH has only a minor, transient effect."
+    },
+    {
+      "front": "Which cells does aldosterone act on, and through what receptor type?",
+      "back": "Principal cells of the collecting duct, via an intracellular mineralocorticoid receptor that changes gene expression."
+    },
+    {
+      "front": "What triggers renin release from juxtaglomerular cells?",
+      "back": "Reduced renal perfusion pressure, reduced NaCl delivery to the macula densa, and sympathetic beta-1 stimulation."
+    },
+    {
+      "front": "Main actions of angiotensin II?",
+      "back": "Vasoconstriction, aldosterone release, ADH release, thirst, and increased proximal tubular sodium reabsorption."
+    },
+    {
+      "front": "Features of Cushing syndrome?",
+      "back": "Central obesity, moon face, purple striae, proximal muscle weakness, hypertension, hyperglycaemia, easy bruising and osteoporosis."
+    },
+    {
+      "front": "Cushing disease vs Cushing syndrome?",
+      "back": "Cushing syndrome is cortisol excess from any cause; Cushing disease is specifically due to an ACTH-secreting pituitary adenoma."
+    },
+    {
+      "front": "Features of primary adrenal insufficiency (Addison disease)?",
+      "back": "Low cortisol and aldosterone: fatigue, weight loss, hyperpigmentation, hypotension, hyponatraemia, hyperkalaemia and hypoglycaemia."
+    },
+    {
+      "front": "How does secondary adrenal insufficiency differ from Addison disease?",
+      "back": "ACTH is low so there is no hyperpigmentation, and aldosterone (RAAS-controlled) is largely preserved, so potassium is usually normal."
+    },
+    {
+      "front": "Labs/features of primary hyperaldosteronism (Conn syndrome)?",
+      "back": "Hypertension with hypokalaemia and metabolic alkalosis, high aldosterone and suppressed renin."
+    },
+    {
+      "front": "What does the adrenal medulla secrete and what induces adrenaline synthesis?",
+      "back": "Chromaffin cells secrete adrenaline (mainly) and noradrenaline; cortisol from the cortex induces PNMT, the enzyme making adrenaline."
+    },
+    {
+      "front": "Phaeochromocytoma: features, test and pre-op principle?",
+      "back": "Episodic hypertension, headache, sweating and palpitations; raised plasma/urine metanephrines; alpha-blockade must precede beta-blockade."
+    },
+    {
+      "front": "Name the pancreatic islet cell types and their hormones.",
+      "back": "Beta: insulin. Alpha: glucagon. Delta: somatostatin. PP cells: pancreatic polypeptide."
+    },
+    {
+      "front": "How does glucose trigger insulin secretion?",
+      "back": "Glucose enters via GLUT2, glucokinase metabolism raises ATP, closing K-ATP channels; depolarisation opens calcium channels and insulin granules are released."
+    },
+    {
+      "front": "Insulin receptor type and key signalling pathway?",
+      "back": "A receptor tyrosine kinase; IRS-PI3K-Akt signalling moves GLUT4 to the membrane in muscle and adipose tissue."
+    },
+    {
+      "front": "Main actions of insulin?",
+      "back": "Anabolic: glycogenesis, lipogenesis and protein synthesis, glucose uptake in muscle/fat, and suppression of hepatic glucose output and lipolysis."
+    },
+    {
+      "front": "Main actions of glucagon?",
+      "back": "Hepatic glycogenolysis, gluconeogenesis and ketogenesis via cAMP; it raises blood glucose during fasting."
+    },
+    {
+      "front": "Name the counter-regulatory hormones opposing insulin.",
+      "back": "Glucagon, adrenaline, cortisol and growth hormone."
+    },
+    {
+      "front": "Pathophysiology of type 1 diabetes?",
+      "back": "Autoimmune destruction of pancreatic beta cells causing absolute insulin deficiency and proneness to ketoacidosis."
+    },
+    {
+      "front": "Pathophysiology of type 2 diabetes?",
+      "back": "Insulin resistance in muscle/liver/adipose tissue with relative insulin deficiency from progressive beta-cell dysfunction."
+    },
+    {
+      "front": "Diabetic ketoacidosis: mechanism and key features?",
+      "back": "Absolute insulin lack drives lipolysis and ketone production: hyperglycaemia, metabolic acidosis, dehydration and Kussmaul breathing; total body potassium is depleted even if serum K+ is normal/high."
+    },
+    {
+      "front": "Hyperosmolar hyperglycaemic state vs DKA?",
+      "back": "HHS (usually type 2) has extreme hyperglycaemia and dehydration with minimal ketosis/acidosis, because enough insulin remains to suppress lipolysis."
+    },
+    {
+      "front": "What does HbA1c reflect?",
+      "back": "Average blood glucose over roughly the preceding 2-3 months, the lifespan of red blood cells."
+    },
+    {
+      "front": "What is the incretin effect and GLP-1 action?",
+      "back": "Oral glucose stimulates more insulin than IV glucose; GLP-1 enhances glucose-dependent insulin release, suppresses glucagon and slows gastric emptying."
+    },
+    {
+      "front": "What does somatostatin inhibit?",
+      "back": "Insulin, glucagon, GH and many gastrointestinal hormones and secretions."
+    },
+    {
+      "front": "How does GnRH pulse frequency influence LH vs FSH?",
+      "back": "Faster pulses favour LH secretion; slower pulses favour FSH secretion."
+    },
+    {
+      "front": "Two-cell model of ovarian oestrogen synthesis?",
+      "back": "LH stimulates theca cells to make androgens; FSH induces granulosa-cell aromatase, converting androgens to oestrogen."
+    },
+    {
+      "front": "Actions of oestrogen on the endometrium and feedback?",
+      "back": "It proliferates the endometrium; at sustained high levels it switches to positive feedback, triggering the LH surge."
+    },
+    {
+      "front": "What triggers ovulation and when?",
+      "back": "The mid-cycle LH surge triggers ovulation roughly 24-36 hours after the surge begins."
+    },
+    {
+      "front": "What does the corpus luteum secrete and its effects?",
+      "back": "Mainly progesterone (plus oestrogen), making the endometrium secretory and raising basal body temperature."
+    },
+    {
+      "front": "Why does menstruation occur if pregnancy does not?",
+      "back": "The corpus luteum regresses, oestrogen and progesterone fall, and the endometrial lining is shed."
+    },
+    {
+      "front": "Role of hCG in early pregnancy?",
+      "back": "It maintains the corpus luteum and its progesterone production until the placenta takes over."
+    },
+    {
+      "front": "Testicular hormone control: LH and FSH actions?",
+      "back": "LH stimulates Leydig cells to make testosterone; FSH acts on Sertoli cells to support spermatogenesis and inhibin secretion."
+    },
+    {
+      "front": "What does inhibin do?",
+      "back": "Selectively suppresses pituitary FSH secretion (negative feedback from gonads)."
+    },
+    {
+      "front": "Hormonal pattern and features of menopause?",
+      "back": "Ovarian failure: low oestrogen with high FSH/LH, causing hot flushes, vaginal dryness and accelerated bone loss."
+    },
+    {
+      "front": "Gs, Gi and Gq signalling in brief?",
+      "back": "Gs raises cAMP, Gi lowers cAMP, and Gq activates phospholipase C producing IP3 and DAG, raising intracellular calcium."
+    },
+    {
+      "front": "Peptide vs steroid/thyroid hormone receptors?",
+      "back": "Peptide hormones use cell-surface receptors with rapid second-messenger effects; steroid/thyroid hormones use intracellular/nuclear receptors altering transcription, slower but longer-lasting."
+    },
+    {
+      "front": "Central vs nephrogenic diabetes insipidus?",
+      "back": "Central: ADH deficiency. Nephrogenic: kidney resistance to ADH. Both cause polyuria of dilute urine and risk hypernatraemia."
+    },
+    {
+      "front": "What urine and plasma findings point to SIADH?",
+      "back": "Low plasma osmolality with inappropriately concentrated urine and urine sodium above 30 mmol/L in a euvolaemic patient."
+    },
+    {
+      "front": "Give an example of a permissive hormone effect.",
+      "back": "Cortisol is required for catecholamines to exert their full vasoconstrictor effect on blood vessels."
+    },
+    {
+      "front": "Up-regulation vs down-regulation of receptors?",
+      "back": "Chronic low hormone exposure increases receptor number/sensitivity; chronic high exposure decreases it, reducing responsiveness."
+    },
+    {
+      "front": "List common second messengers.",
+      "back": "cAMP, cGMP, IP3, DAG and intracellular calcium."
+    },
+    {
+      "front": "Give two examples of positive feedback in endocrinology.",
+      "back": "The oestrogen-induced LH surge before ovulation, and oxytocin release during labour/milk ejection."
+    }
+  ],
+  "mcqs": [
+    {
+      "question": "A patient has a pituitary stalk lesion. Which hormone is most likely to be elevated?",
+      "options": [
+        "Prolactin",
+        "Growth hormone",
+        "TSH",
+        "ACTH"
+      ],
+      "answer": 0,
+      "explanation": "Stalk damage blocks dopamine inhibition of lactotrophs, so prolactin rises while other anterior pituitary hormones fall."
+    },
+    {
+      "question": "Continuous (non-pulsatile) GnRH administration will:",
+      "options": [
+        "Increase FSH only",
+        "Increase LH only",
+        "Have no effect on gonadotrophins",
+        "Suppress LH and FSH secretion"
+      ],
+      "answer": 3,
+      "explanation": "Continuous GnRH desensitises gonadotroph receptors, which is exploited therapeutically to suppress sex hormones."
+    },
+    {
+      "question": "Which hormone is released from the posterior pituitary but synthesised in the hypothalamus?",
+      "options": [
+        "Vasopressin (ADH)",
+        "ACTH",
+        "Prolactin",
+        "TSH"
+      ],
+      "answer": 0,
+      "explanation": "ADH is made in hypothalamic neurones and released from posterior pituitary nerve terminals."
+    },
+    {
+      "question": "The hypophyseal portal system primarily allows:",
+      "options": [
+        "Pituitary hormones to bypass the liver",
+        "Hypothalamic hormones to reach the anterior pituitary at high concentration",
+        "CSF to enter the pituitary",
+        "Blood to drain directly to the jugular vein"
+      ],
+      "answer": 1,
+      "explanation": "Portal veins carry releasing/inhibiting hormones directly from hypothalamus to anterior pituitary."
+    },
+    {
+      "question": "ACTH is derived from which precursor protein?",
+      "options": [
+        "Proinsulin",
+        "Pro-opiomelanocortin (POMC)",
+        "Angiotensinogen",
+        "Thyroglobulin"
+      ],
+      "answer": 1,
+      "explanation": "POMC cleavage yields ACTH, MSH and beta-endorphin."
+    },
+    {
+      "question": "Which pair shares a common alpha subunit?",
+      "options": [
+        "ACTH and GH",
+        "TSH and LH",
+        "Prolactin and oxytocin",
+        "Insulin and glucagon"
+      ],
+      "answer": 1,
+      "explanation": "TSH, LH, FSH and hCG share an alpha subunit; beta subunits differ."
+    },
+    {
+      "question": "Cortisol secretion is normally highest:",
+      "options": [
+        "During deep sleep only",
+        "Immediately after meals",
+        "In the early morning",
+        "At midnight"
+      ],
+      "answer": 2,
+      "explanation": "The HPA axis has a circadian rhythm with a morning peak and midnight nadir."
+    },
+    {
+      "question": "TRH administration would most directly increase:",
+      "options": [
+        "TSH",
+        "GH",
+        "LH",
+        "ACTH"
+      ],
+      "answer": 0,
+      "explanation": "TRH stimulates thyrotrophs to release TSH (and can raise prolactin)."
+    },
+    {
+      "question": "Somatostatin from the hypothalamus inhibits release of:",
+      "options": [
+        "Growth hormone",
+        "Oxytocin",
+        "ADH only",
+        "Prolactin only"
+      ],
+      "answer": 0,
+      "explanation": "Hypothalamic somatostatin is the main inhibitor of GH secretion."
+    },
+    {
+      "question": "Dopamine agonist drugs lower prolactin by acting on:",
+      "options": [
+        "V2 receptors in kidney",
+        "TSH receptors in thyroid",
+        "D2 receptors on lactotrophs",
+        "Beta-1 receptors in heart"
+      ],
+      "answer": 2,
+      "explanation": "Dopamine tonically inhibits prolactin via lactotroph D2 receptors."
+    },
+    {
+      "question": "Oxytocin causes milk ejection by:",
+      "options": [
+        "Stimulating milk synthesis in alveoli",
+        "Contracting mammary myoepithelial cells",
+        "Increasing prolactin synthesis",
+        "Dilating milk ducts passively"
+      ],
+      "answer": 1,
+      "explanation": "Oxytocin contracts myoepithelial cells; prolactin is responsible for milk production."
+    },
+    {
+      "question": "Which aquaporin is stored in intracellular vesicles and inserted into the apical membrane under ADH control?",
+      "options": [
+        "Aquaporin-4",
+        "Aquaporin-3",
+        "Aquaporin-2",
+        "Aquaporin-1"
+      ],
+      "answer": 2,
+      "explanation": "Aquaporin-2 is the ADH-regulated channel; aquaporins 3 and 4 sit permanently in the basolateral membrane."
+    },
+    {
+      "question": "Negative feedback of cortisol occurs mainly at:",
+      "options": [
+        "Hypothalamus and anterior pituitary",
+        "Adrenal medulla",
+        "Kidney only",
+        "Liver only"
+      ],
+      "answer": 0,
+      "explanation": "Cortisol suppresses CRH and ACTH secretion."
+    },
+    {
+      "question": "Which is an example of short-loop feedback?",
+      "options": [
+        "ACTH inhibiting CRH release",
+        "Cortisol inhibiting CRH",
+        "Testosterone inhibiting GnRH",
+        "T4 inhibiting TRH"
+      ],
+      "answer": 0,
+      "explanation": "Short-loop feedback is a pituitary hormone acting back on the hypothalamus."
+    },
+    {
+      "question": "CRH stimulates pituitary release of:",
+      "options": [
+        "TSH",
+        "ACTH",
+        "Prolactin",
+        "FSH"
+      ],
+      "answer": 1,
+      "explanation": "CRH acts on corticotrophs to release ACTH."
+    },
+    {
+      "question": "Most growth-promoting effects of GH are mediated by:",
+      "options": [
+        "Insulin",
+        "Thyroxine",
+        "Cortisol",
+        "IGF-1"
+      ],
+      "answer": 3,
+      "explanation": "GH stimulates IGF-1 production, chiefly in liver, which drives growth plate activity."
+    },
+    {
+      "question": "GH excess after epiphyseal fusion causes:",
+      "options": [
+        "Cushing syndrome",
+        "Dwarfism",
+        "Gigantism",
+        "Acromegaly"
+      ],
+      "answer": 3,
+      "explanation": "With fused growth plates, GH excess enlarges jaw, hands, feet and organs."
+    },
+    {
+      "question": "Which stimulus increases GH secretion?",
+      "options": [
+        "High IGF-1",
+        "Hypoglycaemia",
+        "Somatostatin infusion",
+        "Hyperglycaemia"
+      ],
+      "answer": 1,
+      "explanation": "Hypoglycaemia, exercise, sleep and arginine stimulate GH release."
+    },
+    {
+      "question": "The GH receptor signals mainly via:",
+      "options": [
+        "Gs-cAMP only",
+        "JAK2-STAT5",
+        "IP3-DAG only",
+        "Nuclear transcription directly"
+      ],
+      "answer": 1,
+      "explanation": "GH and prolactin receptors are cytokine-family receptors using JAK-STAT signalling."
+    },
+    {
+      "question": "A prolactinoma is usually first treated with:",
+      "options": [
+        "Levothyroxine",
+        "Desmopressin",
+        "Cabergoline",
+        "Hydrocortisone"
+      ],
+      "answer": 2,
+      "explanation": "Dopamine agonists such as cabergoline lower prolactin and shrink most prolactinomas."
+    },
+    {
+      "question": "Hyperprolactinaemia commonly causes infertility by:",
+      "options": [
+        "Increasing testosterone clearance",
+        "Suppressing GnRH pulsatility",
+        "Blocking LH receptors",
+        "Destroying ovarian follicles"
+      ],
+      "answer": 1,
+      "explanation": "Raised prolactin suppresses GnRH, causing hypogonadotropic hypogonadism."
+    },
+    {
+      "question": "Suckling stimulates milk production mainly by increasing:",
+      "options": [
+        "Oxytocin only",
+        "ACTH",
+        "Prolactin",
+        "GH"
+      ],
+      "answer": 2,
+      "explanation": "Suckling raises prolactin for milk production and oxytocin for milk ejection."
+    },
+    {
+      "question": "Direct metabolic action of GH includes:",
+      "options": [
+        "Suppression of lipolysis",
+        "Increased glucose uptake in fat",
+        "Glycogenesis in liver",
+        "Lipolysis and insulin antagonism"
+      ],
+      "answer": 3,
+      "explanation": "GH mobilises fat and opposes insulin, raising blood glucose."
+    },
+    {
+      "question": "GH deficiency in a child typically causes:",
+      "options": [
+        "Proportionate short stature",
+        "Precocious puberty",
+        "Disproportionate limb shortening",
+        "Goitre"
+      ],
+      "answer": 0,
+      "explanation": "Lack of GH/IGF-1 slows growth plate activity, causing short stature."
+    },
+    {
+      "question": "IGF-1 feedback on the GH axis involves:",
+      "options": [
+        "Increasing ACTH",
+        "Stimulating GHRH",
+        "Stimulating somatostatin and inhibiting pituitary GH",
+        "Blocking dopamine"
+      ],
+      "answer": 2,
+      "explanation": "IGF-1 provides negative feedback at pituitary and hypothalamus."
+    },
+    {
+      "question": "Which test supports acromegaly when GH fails to suppress?",
+      "options": [
+        "Synacthen test",
+        "Water deprivation test",
+        "Oral glucose tolerance test",
+        "Dexamethasone suppression test"
+      ],
+      "answer": 2,
+      "explanation": "In acromegaly, glucose fails to suppress GH; IGF-1 is also raised."
+    },
+    {
+      "question": "Prolactin secretion is uniquely controlled mainly by:",
+      "options": [
+        "Circadian rhythm only",
+        "Target-gland feedback",
+        "Tonic inhibition",
+        "Positive feedback"
+      ],
+      "answer": 2,
+      "explanation": "Unlike other anterior pituitary hormones, prolactin is under dominant inhibitory (dopamine) control."
+    },
+    {
+      "question": "The active thyroid hormone at most target tissues is:",
+      "options": [
+        "T3",
+        "Thyroglobulin",
+        "T4",
+        "Reverse T3"
+      ],
+      "answer": 0,
+      "explanation": "T4 is converted peripherally to T3, which binds nuclear receptors more avidly."
+    },
+    {
+      "question": "Iodide is trapped into thyroid follicular cells by:",
+      "options": [
+        "GLUT2",
+        "Na+/K+-ATPase alone",
+        "Aquaporin-2",
+        "Sodium-iodide symporter"
+      ],
+      "answer": 3,
+      "explanation": "NIS concentrates iodide against its gradient using the sodium gradient."
+    },
+    {
+      "question": "Thyroid peroxidase is required for:",
+      "options": [
+        "T4 binding to TBG",
+        "Conversion of T4 to rT3 in liver",
+        "Iodide trapping",
+        "Oxidation, organification and coupling of iodotyrosines"
+      ],
+      "answer": 3,
+      "explanation": "TPO catalyses iodination of thyroglobulin and coupling to form T4/T3."
+    },
+    {
+      "question": "Most circulating T4 is:",
+      "options": [
+        "Bound to thyroxine-binding globulin",
+        "Bound to albumin only",
+        "Inside red cells",
+        "Free and active"
+      ],
+      "answer": 0,
+      "explanation": "Over 99% is protein-bound; the small free fraction is biologically active."
+    },
+    {
+      "question": "Graves disease is caused by:",
+      "options": [
+        "Pituitary adenoma",
+        "Anti-TPO destruction of follicles",
+        "Stimulating antibodies to the TSH receptor",
+        "Iodine deficiency"
+      ],
+      "answer": 2,
+      "explanation": "TSH-receptor stimulating immunoglobulins drive excess thyroid hormone production."
+    },
+    {
+      "question": "Primary hypothyroidism shows:",
+      "options": [
+        "High free T4, high TSH",
+        "Low free T4, high TSH",
+        "Low free T4, low TSH",
+        "High free T4, low TSH"
+      ],
+      "answer": 1,
+      "explanation": "Loss of T4 feedback raises TSH in primary thyroid failure."
+    },
+    {
+      "question": "Hashimoto thyroiditis is most associated with:",
+      "options": [
+        "TSH receptor stimulating antibodies",
+        "Anti-thyroid peroxidase antibodies",
+        "Anti-insulin antibodies",
+        "Anti-acetylcholine receptor antibodies"
+      ],
+      "answer": 1,
+      "explanation": "Hashimoto is autoimmune thyroid destruction, commonly anti-TPO positive."
+    },
+    {
+      "question": "A patient with heat intolerance, tremor, weight loss and palpitations most likely has:",
+      "options": [
+        "Hyperthyroidism",
+        "Addison disease",
+        "Hypothyroidism",
+        "Hypoparathyroidism"
+      ],
+      "answer": 0,
+      "explanation": "Excess thyroid hormone raises metabolic rate and adrenergic sensitivity."
+    },
+    {
+      "question": "Delayed relaxation of tendon reflexes suggests:",
+      "options": [
+        "Cushing syndrome",
+        "Hypothyroidism",
+        "Acromegaly",
+        "Hyperthyroidism"
+      ],
+      "answer": 1,
+      "explanation": "Hypothyroidism slows muscle relaxation, a classic sign."
+    },
+    {
+      "question": "Untreated congenital hypothyroidism risks:",
+      "options": [
+        "Precocious puberty",
+        "Gigantism",
+        "Intellectual disability and impaired growth",
+        "Hypercalcaemia"
+      ],
+      "answer": 2,
+      "explanation": "Thyroid hormone is essential for early brain and skeletal development."
+    },
+    {
+      "question": "Thyroid hormone increases heart rate partly by:",
+      "options": [
+        "Stimulating renin directly",
+        "Increasing beta-1 adrenergic receptor expression",
+        "Raising serum calcium",
+        "Blocking vagus nerve permanently"
+      ],
+      "answer": 1,
+      "explanation": "Thyroid hormone up-regulates beta receptors, enhancing catecholamine effects."
+    },
+    {
+      "question": "The Wolff-Chaikoff effect is:",
+      "options": [
+        "Autoimmune thyroid destruction",
+        "Transient inhibition of thyroid synthesis by excess iodine",
+        "Stimulation of TSH by iodine",
+        "Increased TBG in pregnancy"
+      ],
+      "answer": 1,
+      "explanation": "A large iodine load temporarily blocks organification."
+    },
+    {
+      "question": "Secondary hypothyroidism (pituitary failure) shows:",
+      "options": [
+        "Normal free T4, high TSH",
+        "Low free T4, very high TSH",
+        "High free T4, low TSH",
+        "Low free T4 with low/inappropriately normal TSH"
+      ],
+      "answer": 3,
+      "explanation": "Without pituitary TSH drive, T4 falls and TSH is not raised."
+    },
+    {
+      "question": "Thyroid hormones act mainly through:",
+      "options": [
+        "Receptor tyrosine kinases",
+        "Gs-coupled membrane receptors",
+        "Ion channels",
+        "Nuclear receptors altering transcription"
+      ],
+      "answer": 3,
+      "explanation": "T3 binds nuclear thyroid hormone receptors."
+    },
+    {
+      "question": "Exophthalmos in Graves disease is due to:",
+      "options": [
+        "Autoimmune orbital inflammation and tissue expansion",
+        "High T4 directly pushing the eye",
+        "Pituitary tumour pressure",
+        "Fluid retention from hypothyroidism"
+      ],
+      "answer": 0,
+      "explanation": "Orbital fibroblast activation and glycosaminoglycan deposition protrude the eye."
+    },
+    {
+      "question": "PTH secretion is stimulated by:",
+      "options": [
+        "High phosphate alone",
+        "Low ionised calcium",
+        "Low potassium",
+        "High ionised calcium"
+      ],
+      "answer": 1,
+      "explanation": "Chief cells sense ionised calcium via the calcium-sensing receptor."
+    },
+    {
+      "question": "PTH raises serum calcium but lowers serum phosphate mainly by:",
+      "options": [
+        "Blocking bone resorption",
+        "Reducing calcitriol synthesis",
+        "Increasing gut phosphate absorption",
+        "Increasing renal phosphate excretion"
+      ],
+      "answer": 3,
+      "explanation": "PTH causes phosphaturia while retaining calcium and activating vitamin D."
+    },
+    {
+      "question": "Calcitriol's main action is to:",
+      "options": [
+        "Increase intestinal calcium and phosphate absorption",
+        "Decrease gut calcium absorption",
+        "Increase urinary calcium loss",
+        "Directly suppress PTH gene only"
+      ],
+      "answer": 0,
+      "explanation": "Calcitriol induces intestinal calcium transport proteins."
+    },
+    {
+      "question": "Vitamin D is converted to 25-hydroxyvitamin D in the:",
+      "options": [
+        "Skin",
+        "Parathyroid",
+        "Kidney",
+        "Liver"
+      ],
+      "answer": 3,
+      "explanation": "Hepatic 25-hydroxylation precedes renal 1-alpha-hydroxylation."
+    },
+    {
+      "question": "Renal 1-alpha-hydroxylase is stimulated by:",
+      "options": [
+        "PTH",
+        "Aldosterone",
+        "Calcitonin",
+        "High calcium"
+      ],
+      "answer": 0,
+      "explanation": "PTH activates calcitriol production in the kidney."
+    },
+    {
+      "question": "Primary hyperparathyroidism typically shows:",
+      "options": [
+        "High calcium, high PTH suppressed",
+        "High calcium, low phosphate, high PTH",
+        "Low calcium, low phosphate",
+        "Low calcium, high phosphate, low PTH"
+      ],
+      "answer": 1,
+      "explanation": "Autonomous PTH excess raises calcium and wastes phosphate."
+    },
+    {
+      "question": "Tetany with Chvostek sign, low calcium and high phosphate suggests:",
+      "options": [
+        "Conn syndrome",
+        "Hyperparathyroidism",
+        "Hypoparathyroidism",
+        "Vitamin D excess"
+      ],
+      "answer": 2,
+      "explanation": "PTH deficiency causes hypocalcaemia with increased neuromuscular excitability."
+    },
+    {
+      "question": "PTH increases bone resorption by acting first on:",
+      "options": [
+        "Osteoblasts/osteocytes to raise RANKL",
+        "Osteoclast PTH receptors only",
+        "Chondrocytes",
+        "Marrow stem cells"
+      ],
+      "answer": 0,
+      "explanation": "PTH signalling in osteoblast lineage cells activates osteoclasts via RANKL."
+    },
+    {
+      "question": "Humoral hypercalcaemia of malignancy is often mediated by:",
+      "options": [
+        "Excess calcitriol always",
+        "PTH-related peptide",
+        "Aldosterone",
+        "Calcitonin"
+      ],
+      "answer": 1,
+      "explanation": "PTHrP mimics PTH on bone and kidney."
+    },
+    {
+      "question": "Acute alkalosis can cause tingling because it:",
+      "options": [
+        "Lowers ionised calcium by increasing albumin binding",
+        "Increases urinary calcium",
+        "Blocks PTH receptors",
+        "Raises total calcium"
+      ],
+      "answer": 0,
+      "explanation": "More calcium binds albumin at high pH, reducing free calcium."
+    },
+    {
+      "question": "Vitamin D deficiency in an adult causes:",
+      "options": [
+        "Osteopetrosis",
+        "Osteomalacia",
+        "Paget disease",
+        "Acromegaly"
+      ],
+      "answer": 1,
+      "explanation": "Poor mineralisation softens adult bone; in children it causes rickets."
+    },
+    {
+      "question": "Calcitonin is secreted by:",
+      "options": [
+        "Thyroid parafollicular C cells",
+        "Parathyroid chief cells",
+        "Pancreatic beta cells",
+        "Adrenal medulla"
+      ],
+      "answer": 0,
+      "explanation": "C cells release calcitonin, a minor calcium-lowering hormone in adults."
+    },
+    {
+      "question": "Aldosterone is produced in the:",
+      "options": [
+        "Adrenal medulla",
+        "Zona reticularis",
+        "Zona fasciculata",
+        "Zona glomerulosa"
+      ],
+      "answer": 3,
+      "explanation": "GFR: glomerulosa-aldosterone, fasciculata-cortisol, reticularis-androgens."
+    },
+    {
+      "question": "Cortisol is produced mainly in the:",
+      "options": [
+        "Zona glomerulosa",
+        "Zona reticularis only",
+        "Zona fasciculata",
+        "Adrenal medulla"
+      ],
+      "answer": 2,
+      "explanation": "ACTH stimulates cortisol synthesis in the zona fasciculata."
+    },
+    {
+      "question": "The rate-limiting step in adrenal steroid synthesis is:",
+      "options": [
+        "Iodide organification",
+        "PNMT induction",
+        "Renin release",
+        "Cholesterol transport by StAR into mitochondria"
+      ],
+      "answer": 3,
+      "explanation": "StAR-mediated cholesterol delivery limits pregnenolone formation."
+    },
+    {
+      "question": "Which two factors most strongly regulate aldosterone?",
+      "options": [
+        "ACTH and cortisol",
+        "Insulin and glucagon",
+        "Angiotensin II and plasma potassium",
+        "ADH and oxytocin"
+      ],
+      "answer": 2,
+      "explanation": "RAAS and hyperkalaemia are the dominant aldosterone stimuli."
+    },
+    {
+      "question": "Aldosterone increases sodium reabsorption by increasing:",
+      "options": [
+        "Aquaporin-2",
+        "ENaC channels in principal cells",
+        "NIS",
+        "GLUT4"
+      ],
+      "answer": 1,
+      "explanation": "Aldosterone up-regulates ENaC and Na+/K+-ATPase in the collecting duct."
+    },
+    {
+      "question": "Renin is released in response to:",
+      "options": [
+        "High cortisol",
+        "High blood pressure",
+        "Reduced renal perfusion and reduced macula densa NaCl",
+        "Hyperkalaemia alone"
+      ],
+      "answer": 2,
+      "explanation": "Low perfusion, low NaCl delivery and sympathetic beta-1 drive renin release."
+    },
+    {
+      "question": "Angiotensin II directly causes:",
+      "options": [
+        "TSH suppression",
+        "Vasoconstriction and aldosterone release",
+        "Bronchodilation",
+        "Insulin release"
+      ],
+      "answer": 1,
+      "explanation": "Angiotensin II is a potent vasoconstrictor and aldosterone secretagogue."
+    },
+    {
+      "question": "Cushing syndrome features include:",
+      "options": [
+        "Central obesity, purple striae and proximal weakness",
+        "Weight loss and hyperpigmentation",
+        "Cold intolerance and bradycardia",
+        "Tetany and Chvostek sign"
+      ],
+      "answer": 0,
+      "explanation": "Cortisol excess redistributes fat, wastes protein and raises glucose/BP."
+    },
+    {
+      "question": "Cushing disease refers specifically to:",
+      "options": [
+        "ACTH-secreting pituitary adenoma",
+        "Exogenous steroid use",
+        "Adrenal cortisol adenoma",
+        "Ectopic ACTH from lung tumour"
+      ],
+      "answer": 0,
+      "explanation": "Cushing disease is the pituitary cause of Cushing syndrome."
+    },
+    {
+      "question": "Addison disease typically shows:",
+      "options": [
+        "Hypertension and hypokalaemia",
+        "Low ACTH and pale skin",
+        "High cortisol and striae",
+        "Hyponatraemia, hyperkalaemia and hyperpigmentation"
+      ],
+      "answer": 3,
+      "explanation": "Primary adrenal failure loses cortisol/aldosterone and raises ACTH/MSH."
+    },
+    {
+      "question": "Secondary adrenal insufficiency usually spares:",
+      "options": [
+        "Cortisol secretion",
+        "ACTH secretion",
+        "Stress response",
+        "Aldosterone secretion"
+      ],
+      "answer": 3,
+      "explanation": "Aldosterone is mainly RAAS-controlled, so it persists when ACTH is low."
+    },
+    {
+      "question": "Primary hyperaldosteronism shows:",
+      "options": [
+        "Low aldosterone, high renin",
+        "High aldosterone, low renin, hypokalaemia",
+        "Low sodium, high potassium",
+        "High cortisol, low ACTH"
+      ],
+      "answer": 1,
+      "explanation": "Autonomous aldosterone suppresses renin and wastes potassium."
+    },
+    {
+      "question": "Adrenaline synthesis in the medulla requires induction of PNMT by:",
+      "options": [
+        "Thyroxine",
+        "Cortisol",
+        "Insulin",
+        "Aldosterone"
+      ],
+      "answer": 1,
+      "explanation": "High local cortisol from cortex induces PNMT, converting noradrenaline to adrenaline."
+    },
+    {
+      "question": "Before surgery for phaeochromocytoma, which blockade must come first?",
+      "options": [
+        "Alpha blockade",
+        "Beta blockade",
+        "Calcium channel blockade only",
+        "ACE inhibition"
+      ],
+      "answer": 0,
+      "explanation": "Beta blockade first risks unopposed alpha vasoconstriction and hypertensive crisis."
+    },
+    {
+      "question": "Cortisol's permissive effect means it:",
+      "options": [
+        "Directly constricts all vessels alone",
+        "Allows catecholamines to exert full vascular action",
+        "Blocks adrenaline receptors",
+        "Replaces aldosterone"
+      ],
+      "answer": 1,
+      "explanation": "Without cortisol, vascular responsiveness to catecholamines is impaired."
+    },
+    {
+      "question": "Insulin is secreted by pancreatic:",
+      "options": [
+        "Alpha cells",
+        "Acinar cells",
+        "Beta cells",
+        "Delta cells"
+      ],
+      "answer": 2,
+      "explanation": "Beta cells secrete insulin; alpha cells secrete glucagon."
+    },
+    {
+      "question": "Glucose-stimulated insulin secretion requires closure of:",
+      "options": [
+        "ENaC channels",
+        "Chloride channels",
+        "ATP-sensitive potassium channels",
+        "Calcium channels"
+      ],
+      "answer": 2,
+      "explanation": "Rising ATP closes K-ATP channels, depolarising the beta cell."
+    },
+    {
+      "question": "Insulin moves GLUT4 to the membrane in:",
+      "options": [
+        "Skeletal muscle and adipose tissue",
+        "Red blood cells",
+        "Liver only",
+        "Brain only"
+      ],
+      "answer": 0,
+      "explanation": "Insulin-stimulated GLUT4 translocation occurs in muscle and fat."
+    },
+    {
+      "question": "Glucagon's main target organ is the:",
+      "options": [
+        "Liver",
+        "Skeletal muscle",
+        "Kidney",
+        "Adipose only"
+      ],
+      "answer": 0,
+      "explanation": "Glucagon raises glucose via hepatic glycogenolysis and gluconeogenesis."
+    },
+    {
+      "question": "Which hormone is NOT counter-regulatory to insulin?",
+      "options": [
+        "Cortisol",
+        "Glucagon",
+        "Adrenaline",
+        "Somatostatin"
+      ],
+      "answer": 3,
+      "explanation": "Glucagon, adrenaline, cortisol and GH oppose insulin; somatostatin inhibits both insulin and glucagon."
+    },
+    {
+      "question": "Type 1 diabetes results from:",
+      "options": [
+        "Excess glucagon secretion only",
+        "Peripheral insulin resistance alone",
+        "Autoimmune beta-cell destruction",
+        "GLUT4 mutation"
+      ],
+      "answer": 2,
+      "explanation": "Absolute insulin deficiency follows autoimmune beta-cell loss."
+    },
+    {
+      "question": "Type 2 diabetes is characterised by:",
+      "options": [
+        "Excess ADH",
+        "Absolute insulin absence from onset",
+        "Insulin resistance with relative insulin deficiency",
+        "Autoimmune adrenal failure"
+      ],
+      "answer": 2,
+      "explanation": "Resistance plus progressive beta-cell dysfunction define type 2 diabetes."
+    },
+    {
+      "question": "In DKA, serum potassium may be normal/high despite total body depletion because:",
+      "options": [
+        "Ketones contain potassium",
+        "Kidneys retain all potassium",
+        "Aldosterone is absent",
+        "Acidosis and insulin lack shift K+ out of cells"
+      ],
+      "answer": 3,
+      "explanation": "Extracellular shift masks total body potassium loss in DKA."
+    },
+    {
+      "question": "HHS differs from DKA in having:",
+      "options": [
+        "Minimal ketosis despite severe hyperglycaemia",
+        "Absolute insulin excess",
+        "Severe metabolic acidosis",
+        "Low blood glucose"
+      ],
+      "answer": 0,
+      "explanation": "Residual insulin in type 2 diabetes suppresses ketogenesis in HHS."
+    },
+    {
+      "question": "HbA1c reflects glycaemia over approximately:",
+      "options": [
+        "2 years",
+        "2-3 months",
+        "24 hours",
+        "1 week"
+      ],
+      "answer": 1,
+      "explanation": "Glycated haemoglobin accumulates over red cell lifespan."
+    },
+    {
+      "question": "GLP-1 enhances insulin secretion in a manner that is:",
+      "options": [
+        "Via K-ATP opening",
+        "Independent of glucose",
+        "Glucose-dependent",
+        "Only during fasting"
+      ],
+      "answer": 2,
+      "explanation": "Incretins augment insulin only when glucose is raised, lowering hypoglycaemia risk."
+    },
+    {
+      "question": "The insulin receptor is a:",
+      "options": [
+        "Nuclear receptor",
+        "G-protein coupled receptor",
+        "Ligand-gated ion channel",
+        "Receptor tyrosine kinase"
+      ],
+      "answer": 3,
+      "explanation": "Insulin receptor autophosphorylation activates IRS-PI3K-Akt signalling."
+    },
+    {
+      "question": "During fasting, hepatic glucose output is maintained first mainly by:",
+      "options": [
+        "GLUT4 uptake",
+        "Lipogenesis",
+        "Glycogenolysis, then gluconeogenesis",
+        "Protein synthesis"
+      ],
+      "answer": 2,
+      "explanation": "Early fasting uses glycogen; prolonged fasting relies on gluconeogenesis."
+    },
+    {
+      "question": "The mid-cycle LH surge is triggered by:",
+      "options": [
+        "Inhibin surge",
+        "Progesterone negative feedback",
+        "Sustained high oestrogen positive feedback",
+        "Falling GnRH"
+      ],
+      "answer": 2,
+      "explanation": "High oestrogen switches feedback to positive, causing the LH surge."
+    },
+    {
+      "question": "Ovulation occurs approximately how long after the LH surge begins?",
+      "options": [
+        "7 days",
+        "Immediately at menses",
+        "1 hour",
+        "24-36 hours"
+      ],
+      "answer": 3,
+      "explanation": "The LH surge triggers follicle rupture about a day to a day and a half later."
+    },
+    {
+      "question": "Progesterone is secreted mainly by the:",
+      "options": [
+        "Corpus luteum",
+        "Anterior pituitary",
+        "Adrenal medulla",
+        "Theca cells only"
+      ],
+      "answer": 0,
+      "explanation": "After ovulation the corpus luteum secretes progesterone."
+    },
+    {
+      "question": "Menstruation is triggered by:",
+      "options": [
+        "Withdrawal of oestrogen and progesterone",
+        "Rising progesterone",
+        "LH surge",
+        "Rising hCG"
+      ],
+      "answer": 0,
+      "explanation": "Corpus luteum regression removes steroid support for the endometrium."
+    },
+    {
+      "question": "hCG maintains early pregnancy by supporting the:",
+      "options": [
+        "Myometrium directly",
+        "Anterior pituitary",
+        "Placental aromatase only",
+        "Corpus luteum"
+      ],
+      "answer": 3,
+      "explanation": "hCG acts like LH on the corpus luteum to sustain progesterone."
+    },
+    {
+      "question": "In the ovary, aromatase in granulosa cells is induced by:",
+      "options": [
+        "ACTH",
+        "Prolactin",
+        "LH only",
+        "FSH"
+      ],
+      "answer": 3,
+      "explanation": "FSH-induced aromatase converts theca androgens to oestrogen."
+    },
+    {
+      "question": "LH acts on testicular Leydig cells to produce:",
+      "options": [
+        "Inhibin",
+        "Oestrogen only",
+        "Testosterone",
+        "FSH"
+      ],
+      "answer": 2,
+      "explanation": "LH stimulates Leydig cell testosterone synthesis."
+    },
+    {
+      "question": "Inhibin selectively suppresses:",
+      "options": [
+        "Prolactin",
+        "GnRH only",
+        "FSH",
+        "LH"
+      ],
+      "answer": 2,
+      "explanation": "Gonadal inhibin provides negative feedback mainly on FSH."
+    },
+    {
+      "question": "Menopause is characterised by:",
+      "options": [
+        "High progesterone",
+        "Low FSH and low LH",
+        "High oestrogen and low FSH",
+        "Low oestrogen and high FSH"
+      ],
+      "answer": 3,
+      "explanation": "Ovarian failure removes feedback, raising gonadotrophins."
+    },
+    {
+      "question": "Progesterone's effect on the endometrium is to make it:",
+      "options": [
+        "Atrophic immediately",
+        "Proliferative",
+        "Secretory",
+        "Decidual only in absence of oestrogen"
+      ],
+      "answer": 2,
+      "explanation": "Progesterone converts oestrogen-primed endometrium to a secretory state."
+    },
+    {
+      "question": "Gs-coupled receptors act by:",
+      "options": [
+        "Activating tyrosine kinase",
+        "Increasing cAMP",
+        "Opening calcium channels directly",
+        "Decreasing cAMP"
+      ],
+      "answer": 1,
+      "explanation": "Gs stimulates adenylyl cyclase, raising cAMP."
+    },
+    {
+      "question": "Gq-coupled receptors generate:",
+      "options": [
+        "cAMP only",
+        "cGMP only",
+        "Tyrosine phosphorylation",
+        "IP3 and DAG"
+      ],
+      "answer": 3,
+      "explanation": "Gq activates phospholipase C, producing IP3 and DAG."
+    },
+    {
+      "question": "Steroid hormones act mainly via:",
+      "options": [
+        "Ion channels",
+        "Receptor tyrosine kinases",
+        "Intracellular/nuclear receptors altering transcription",
+        "Gs receptors"
+      ],
+      "answer": 2,
+      "explanation": "Lipophilic steroids cross membranes to nuclear receptors."
+    },
+    {
+      "question": "Central diabetes insipidus is due to:",
+      "options": [
+        "Kidney ADH resistance",
+        "ADH deficiency",
+        "Excess aldosterone",
+        "ADH excess"
+      ],
+      "answer": 1,
+      "explanation": "Lack of ADH causes dilute polyuria; desmopressin helps."
+    },
+    {
+      "question": "Nephrogenic diabetes insipidus will NOT respond well to:",
+      "options": [
+        "Fluid replacement",
+        "Thiazide diuretics",
+        "Low salt diet",
+        "Desmopressin"
+      ],
+      "answer": 3,
+      "explanation": "The kidney is resistant to ADH/desmopressin in nephrogenic DI."
+    },
+    {
+      "question": "SIADH typically causes:",
+      "options": [
+        "Hyperkalaemia with hypertension",
+        "Hypocalcaemia with tetany",
+        "Hypernatraemia with dilute urine",
+        "Hyponatraemia with concentrated urine"
+      ],
+      "answer": 3,
+      "explanation": "Excess ADH retains water, diluting sodium while urine stays concentrated."
+    },
+    {
+      "question": "Chronic high hormone exposure often causes receptor:",
+      "options": [
+        "Down-regulation",
+        "Mutation to Gs",
+        "Conversion to nuclear receptor",
+        "Up-regulation"
+      ],
+      "answer": 0,
+      "explanation": "Down-regulation reduces responsiveness during prolonged stimulation."
+    },
+    {
+      "question": "Which is a second messenger?",
+      "options": [
+        "Thyroxine",
+        "Insulin",
+        "Cortisol",
+        "Cyclic AMP"
+      ],
+      "answer": 3,
+      "explanation": "cAMP, IP3, DAG, cGMP and calcium are intracellular second messengers."
+    }
+  ]
 }

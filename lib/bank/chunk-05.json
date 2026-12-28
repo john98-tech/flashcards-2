@@ -407,133 +407,133 @@
     {
       "question": "The mitral valve closes when:",
       "options": [
-        "Left atrial pressure exceeds left ventricular pressure",
-        "Left ventricular pressure exceeds left atrial pressure",
         "Aortic pressure exceeds left ventricular pressure",
-        "Left ventricular pressure falls below aortic pressure"
+        "Left atrial pressure exceeds left ventricular pressure",
+        "Left ventricular pressure falls below aortic pressure",
+        "Left ventricular pressure exceeds left atrial pressure"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Rising ventricular pressure during early systole pushes the mitral leaflets shut, producing S1."
     },
     {
       "question": "A phase with all valves closed, constant ventricular volume and rapidly rising pressure is:",
       "options": [
+        "Isovolumetric contraction",
         "Rapid ejection",
         "Isovolumetric relaxation",
-        "Diastasis",
-        "Isovolumetric contraction"
+        "Diastasis"
       ],
-      "answer": 3,
+      "answer": 0,
       "explanation": "Before the aortic valve opens, the ventricle contracts without changing volume."
     },
     {
       "question": "The aortic valve opens when:",
       "options": [
+        "Ventricular volume reaches its minimum",
         "Left ventricular pressure exceeds aortic pressure",
-        "Left atrial pressure exceeds left ventricular pressure",
         "Aortic pressure exceeds left ventricular pressure",
-        "Ventricular volume reaches its minimum"
+        "Left atrial pressure exceeds left ventricular pressure"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "Ejection begins once ventricular pressure overcomes aortic diastolic pressure."
     },
     {
       "question": "Rapid ventricular filling begins immediately after:",
       "options": [
-        "The aortic valve closes",
+        "The tricuspid valve closes",
         "Atrial systole ends",
-        "The mitral valve opens following isovolumetric relaxation",
-        "The tricuspid valve closes"
+        "The aortic valve closes",
+        "The mitral valve opens following isovolumetric relaxation"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "When ventricular pressure falls below atrial pressure, the mitral valve opens and blood rushes in."
     },
     {
       "question": "Atrial systole contributes most importantly to filling when:",
       "options": [
-        "Heart rate is very slow",
-        "The mitral valve is widely open throughout diastole",
         "The ventricle is stiff and relaxes poorly",
-        "Venous return is absent"
+        "Heart rate is very slow",
+        "Venous return is absent",
+        "The mitral valve is widely open throughout diastole"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "A stiff ventricle depends more on the atrial kick to achieve adequate end-diastolic volume."
     },
     {
       "question": "If end-diastolic volume is 120 mL and end-systolic volume is 50 mL, stroke volume is:",
       "options": [
-        "70 mL",
-        "50 mL",
+        "170 mL",
         "120 mL",
-        "170 mL"
+        "50 mL",
+        "70 mL"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Stroke volume is end-diastolic volume minus end-systolic volume: 120 minus 50 equals 70 mL."
     },
     {
       "question": "The width of a ventricular pressure-volume loop represents:",
       "options": [
         "End-diastolic pressure",
-        "Heart rate",
         "Total peripheral resistance",
-        "Stroke volume"
+        "Stroke volume",
+        "Heart rate"
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "The horizontal distance between end-diastolic and end-systolic volumes is the volume ejected."
     },
     {
       "question": "The dicrotic notch on an aortic pressure tracing marks:",
       "options": [
-        "Mitral valve opening",
         "Aortic valve closure",
         "Peak atrial contraction",
-        "Start of ventricular depolarization"
+        "Start of ventricular depolarization",
+        "Mitral valve opening"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "A brief pressure bump occurs as the aortic valve closes at the end of ejection."
     },
     {
       "question": "At rest, the slow-filling period of mid-diastole is called:",
       "options": [
+        "Atrial systole",
         "Diastasis",
         "Isovolumetric contraction",
-        "Reduced ejection",
-        "Atrial systole"
+        "Reduced ejection"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "During diastasis atrial and ventricular pressures are nearly equal, so flow is slow."
     },
     {
       "question": "S1 is produced mainly by closure of the:",
       "options": [
-        "Aortic and pulmonary valves",
-        "Mitral and tricuspid valves",
+        "Tricuspid and pulmonary valves",
         "Mitral and aortic valves",
-        "Tricuspid and pulmonary valves"
+        "Mitral and tricuspid valves",
+        "Aortic and pulmonary valves"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Atrioventricular valve closure at the start of systole generates S1."
     },
     {
       "question": "Physiological splitting of S2 widens during inspiration because:",
       "options": [
-        "Aortic valve closure is greatly delayed",
-        "Mitral valve closure is delayed",
         "Left ventricular ejection is prolonged",
-        "Pulmonary valve closure is delayed by increased right-sided filling"
+        "Mitral valve closure is delayed",
+        "Pulmonary valve closure is delayed by increased right-sided filling",
+        "Aortic valve closure is greatly delayed"
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "Greater right ventricular volume prolongs right ejection, delaying the pulmonary component."
     },
     {
       "question": "An S3 gallop in an older adult most often indicates:",
       "options": [
+        "A dilated ventricle with systolic dysfunction and volume overload",
         "A stiff hypertrophied ventricle",
         "Severe aortic stenosis",
-        "A dilated ventricle with systolic dysfunction and volume overload",
         "Complete heart block"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "Rapid filling into a dilated failing ventricle produces the early diastolic S3."
     },
     {
@@ -541,8 +541,8 @@
       "options": [
         "Atrial fibrillation",
         "Organized atrial contraction into a stiff ventricle",
-        "A dilated flaccid ventricle",
-        "Pulmonary valve stenosis"
+        "Pulmonary valve stenosis",
+        "A dilated flaccid ventricle"
       ],
       "answer": 1,
       "explanation": "The S4 is generated by atrial systole against reduced ventricular compliance."
@@ -551,9 +551,9 @@
       "question": "A pansystolic murmur radiating to the axilla is typical of:",
       "options": [
         "Aortic stenosis",
-        "Mitral stenosis",
+        "Aortic regurgitation",
         "Mitral regurgitation",
-        "Aortic regurgitation"
+        "Mitral stenosis"
       ],
       "answer": 2,
       "explanation": "Mitral regurgitation produces a holosystolic murmur loudest at the apex radiating to the axilla."
@@ -561,54 +561,54 @@
     {
       "question": "An early diastolic decrescendo murmur at the left sternal edge suggests:",
       "options": [
-        "Aortic regurgitation",
         "Mitral regurgitation",
+        "Tricuspid stenosis",
         "Aortic stenosis",
-        "Tricuspid stenosis"
+        "Aortic regurgitation"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Blood leaking back through the aortic valve in diastole causes a decrescendo murmur."
     },
     {
       "question": "The P wave represents:",
       "options": [
-        "Atrial repolarization",
         "Ventricular depolarization",
         "Ventricular repolarization",
-        "Atrial depolarization"
+        "Atrial depolarization",
+        "Atrial repolarization"
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "The P wave is the surface record of depolarization spreading across the atria."
     },
     {
       "question": "A PR interval longer than 200 ms indicates:",
       "options": [
-        "Complete heart block",
-        "Bundle branch block",
         "Sinus tachycardia",
-        "First-degree atrioventricular block"
+        "First-degree atrioventricular block",
+        "Bundle branch block",
+        "Complete heart block"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "Prolonged PR with every P conducted defines first-degree AV block."
     },
     {
       "question": "A QRS duration greater than 120 ms suggests:",
       "options": [
-        "Normal atrial conduction",
         "Abnormal ventricular conduction, such as bundle branch block or a ventricular rhythm",
         "Prolonged repolarization only",
+        "Normal atrial conduction",
         "Sinus bradycardia"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Wide QRS means ventricular activation is slow or bypasses the normal conduction system."
     },
     {
       "question": "ST-segment elevation in contiguous leads most concerningly indicates:",
       "options": [
-        "Hypokalemia",
         "First-degree AV block",
+        "Normal early repolarization in all cases",
         "Transmural myocardial injury from acute coronary occlusion",
-        "Normal early repolarization in all cases"
+        "Hypokalemia"
       ],
       "answer": 2,
       "explanation": "Acute transmural ischemia produces ST elevation and requires urgent evaluation."
@@ -616,21 +616,21 @@
     {
       "question": "Tall peaked T waves are a classic sign of:",
       "options": [
+        "Hypercalcemia",
         "Hyperkalemia",
         "Hypokalemia",
-        "Hypocalcemia",
-        "Hypercalcemia"
+        "Hypocalcemia"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "Raised extracellular potassium accelerates repolarization and produces narrow peaked T waves."
     },
     {
       "question": "Drug-induced QT prolongation predisposes to:",
       "options": [
-        "Atrial flutter only",
+        "Complete heart block only",
         "Torsades de pointes",
         "Sinus arrest only",
-        "Complete heart block only"
+        "Atrial flutter only"
       ],
       "answer": 1,
       "explanation": "Delayed repolarization allows early afterdepolarizations that trigger torsades de pointes."
@@ -638,20 +638,20 @@
     {
       "question": "A prominent U wave is most associated with:",
       "options": [
+        "Hypokalemia",
         "Hyperkalemia",
-        "Hypercalcemia",
         "Hyponatremia",
-        "Hypokalemia"
+        "Hypercalcemia"
       ],
-      "answer": 3,
+      "answer": 0,
       "explanation": "Low potassium delays late repolarization and makes the U wave conspicuous."
     },
     {
       "question": "If consecutive R waves are separated by 4 large squares, heart rate is about:",
       "options": [
         "75 beats per minute",
-        "60 beats per minute",
         "100 beats per minute",
+        "60 beats per minute",
         "150 beats per minute"
       ],
       "answer": 0,
@@ -660,21 +660,21 @@
     {
       "question": "Leads II, III and aVF view which cardiac wall?",
       "options": [
-        "Anterior wall",
-        "Lateral wall",
+        "Septal wall",
         "Inferior wall",
-        "Septal wall"
+        "Lateral wall",
+        "Anterior wall"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "The inferior leads face the diaphragmatic surface of the left ventricle."
     },
     {
       "question": "QRS complexes upright in both lead I and aVF indicate:",
       "options": [
-        "Extreme axis deviation",
         "Left axis deviation",
+        "Right axis deviation",
         "A normal electrical axis",
-        "Right axis deviation"
+        "Extreme axis deviation"
       ],
       "answer": 2,
       "explanation": "Positive deflections in I and aVF place the axis in the normal quadrant."
@@ -682,20 +682,20 @@
     {
       "question": "An irregularly irregular rhythm with no discrete P waves indicates:",
       "options": [
-        "Atrial fibrillation",
-        "Atrial flutter",
         "Sinus arrhythmia",
-        "Ventricular tachycardia"
+        "Ventricular tachycardia",
+        "Atrial fibrillation",
+        "Atrial flutter"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Chaotic atrial activity with variable AV conduction produces an irregularly irregular pulse."
     },
     {
       "question": "The normal dominant pacemaker of the heart is the:",
       "options": [
-        "Atrioventricular node",
         "Bundle of His",
         "Purkinje fibers",
+        "Atrioventricular node",
         "Sinoatrial node"
       ],
       "answer": 3,
@@ -704,107 +704,107 @@
     {
       "question": "The delay at the atrioventricular node serves to:",
       "options": [
-        "Prevent atrial depolarization",
         "Allow atrial contraction to complete ventricular filling before ventricular systole",
         "Increase ventricular refractory period",
+        "Prevent atrial depolarization",
         "Slow Purkinje conduction"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "AV nodal delay sequences atrial before ventricular contraction."
     },
     {
       "question": "A junctional escape rhythm typically has a rate of:",
       "options": [
-        "40-60 beats per minute",
-        "20-40 beats per minute",
         "60-100 beats per minute",
-        "100-150 beats per minute"
+        "100-150 beats per minute",
+        "40-60 beats per minute",
+        "20-40 beats per minute"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "AV nodal tissue escapes at an intermediate rate when higher pacemakers fail."
     },
     {
       "question": "The fastest conduction in the heart occurs in the:",
       "options": [
+        "Atrial muscle",
         "Sinoatrial node",
-        "Purkinje fibers",
         "Atrioventricular node",
-        "Atrial muscle"
+        "Purkinje fibers"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Purkinje fibers rapidly distribute the impulse for near-synchronous ventricular contraction."
     },
     {
       "question": "Vagal stimulation slows heart rate mainly by:",
       "options": [
         "Blocking ventricular sodium channels",
-        "Increasing funny current",
         "Shortening the PR interval",
-        "Reducing phase 4 slope in sinoatrial nodal cells"
+        "Reducing phase 4 slope in sinoatrial nodal cells",
+        "Increasing funny current"
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "Acetylcholine reduces funny and calcium currents and increases potassium efflux in nodal cells."
     },
     {
       "question": "Beta-1 stimulation increases pacemaker rate by:",
       "options": [
-        "Blocking L-type calcium channels",
-        "Increasing vagal tone",
         "Increasing funny current and calcium entry",
-        "Reducing cyclic AMP"
+        "Reducing cyclic AMP",
+        "Blocking L-type calcium channels",
+        "Increasing vagal tone"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "Beta-1 signaling raises cyclic AMP, steepening nodal phase 4 depolarization."
     },
     {
       "question": "The left bundle branch divides into:",
       "options": [
-        "Right and left fascicles",
-        "Anterior and posterior fascicles",
         "Superior and inferior venae cavae",
-        "Atrial and ventricular branches"
+        "Atrial and ventricular branches",
+        "Right and left fascicles",
+        "Anterior and posterior fascicles"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "The left bundle splits into anterosuperior and posteroinferior fascicles."
     },
     {
       "question": "Latent pacemakers fail to fire under normal conditions mainly because of:",
       "options": [
-        "Absence of gap junctions",
         "Permanent hyperpolarization",
-        "Overdrive suppression by the faster sinoatrial node",
-        "Lack of calcium channels"
+        "Lack of calcium channels",
+        "Absence of gap junctions",
+        "Overdrive suppression by the faster sinoatrial node"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "The faster SA node repeatedly depolarizes slower pacemakers before they reach threshold."
     },
     {
       "question": "Phase 0 of the ventricular action potential is caused by influx of:",
       "options": [
-        "Sodium",
-        "Potassium",
         "Calcium only",
-        "Chloride"
+        "Potassium",
+        "Chloride",
+        "Sodium"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Fast sodium channels open and produce the steep ventricular upstroke."
     },
     {
       "question": "The plateau of the ventricular action potential is maintained mainly by:",
       "options": [
-        "Inward sodium current alone",
         "Sodium-potassium pump failure",
+        "Inward L-type calcium current balancing potassium efflux",
         "Chloride influx",
-        "Inward L-type calcium current balancing potassium efflux"
+        "Inward sodium current alone"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "Calcium entry during phase 2 sustains depolarization and triggers contraction."
     },
     {
       "question": "Phase 3 repolarization of ventricular myocytes results from:",
       "options": [
-        "Sodium influx",
         "Funny current activation",
+        "Sodium influx",
         "Calcium influx through T-type channels",
         "Increased potassium efflux as calcium channels close"
       ],
@@ -816,8 +816,8 @@
       "options": [
         "Fast sodium influx",
         "L-type calcium influx",
-        "Potassium efflux",
-        "Chloride influx"
+        "Chloride influx",
+        "Potassium efflux"
       ],
       "answer": 1,
       "explanation": "Nodal cells lack a fast sodium upstroke and rely on calcium current."
@@ -836,21 +836,21 @@
     {
       "question": "The ventricular resting potential is closest to the equilibrium potential for:",
       "options": [
-        "Potassium",
+        "Chloride",
         "Sodium",
         "Calcium",
-        "Chloride"
+        "Potassium"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Resting membrane permeability is dominated by potassium channels."
     },
     {
       "question": "The absolute refractory period of ventricular muscle lasts through most of:",
       "options": [
-        "Late diastole only",
+        "The period after full repolarization",
         "The plateau phase",
         "Atrial systole only",
-        "The period after full repolarization"
+        "Late diastole only"
       ],
       "answer": 1,
       "explanation": "Inactivated sodium channels cannot reopen until repolarization is well advanced."
@@ -858,76 +858,76 @@
     {
       "question": "Calcium channel blockers such as verapamil slow atrioventricular conduction because AV nodal upstroke depends on:",
       "options": [
-        "Fast sodium current",
         "Funny current only",
-        "Potassium efflux",
-        "L-type calcium current"
+        "Fast sodium current",
+        "L-type calcium current",
+        "Potassium efflux"
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "Blocking L-type calcium channels depresses nodal conduction and rate."
     },
     {
       "question": "Severe hyperkalemia slows cardiac conduction mainly by:",
       "options": [
-        "Depolarizing resting membrane and inactivating sodium channels",
         "Hyperpolarizing myocytes",
+        "Depolarizing resting membrane and inactivating sodium channels",
         "Increasing sodium channel availability",
         "Blocking potassium channels completely"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "A less negative resting potential leaves fewer sodium channels available for phase 0."
     },
     {
       "question": "With heart rate 70/min and stroke volume 70 mL, cardiac output is about:",
       "options": [
-        "1.0 L/min",
-        "7.0 L/min",
         "4.9 L/min",
+        "7.0 L/min",
+        "1.0 L/min",
         "14 L/min"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "70 times 70 mL equals 4900 mL/min, or 4.9 L/min."
     },
     {
       "question": "With stroke volume 70 mL and end-diastolic volume 120 mL, ejection fraction is about:",
       "options": [
-        "42%",
-        "70%",
         "58%",
+        "70%",
+        "42%",
         "83%"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "Ejection fraction is 70 divided by 120, about 58%."
     },
     {
       "question": "Increasing preload within physiological limits increases stroke volume through:",
       "options": [
-        "The Frank-Starling mechanism",
         "Reduced contractility",
+        "Shortened diastole",
         "Increased afterload",
-        "Shortened diastole"
+        "The Frank-Starling mechanism"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Greater end-diastolic stretch produces a more forceful contraction."
     },
     {
       "question": "An acute rise in afterload, with contractility unchanged, will:",
       "options": [
-        "Increase stroke volume and decrease end-systolic volume",
-        "Increase ejection fraction markedly",
         "Decrease end-diastolic volume immediately",
-        "Decrease stroke volume and increase end-systolic volume"
+        "Decrease stroke volume and increase end-systolic volume",
+        "Increase ejection fraction markedly",
+        "Increase stroke volume and decrease end-systolic volume"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "Ejection stops earlier against higher arterial pressure, leaving more blood behind."
     },
     {
       "question": "Increased contractility characteristically:",
       "options": [
-        "Increases end-systolic volume",
+        "Requires higher preload to eject the same volume",
         "Decreases end-systolic volume and raises ejection fraction",
-        "Lowers ejection fraction",
-        "Requires higher preload to eject the same volume"
+        "Increases end-systolic volume",
+        "Lowers ejection fraction"
       ],
       "answer": 1,
       "explanation": "A stronger ventricle empties more completely at any given load."
@@ -935,56 +935,56 @@
     {
       "question": "Beta-1 stimulation increases contractility by:",
       "options": [
-        "Raising cyclic AMP and calcium availability to myofilaments",
         "Blocking calcium channels",
         "Reducing sarcoplasmic reticulum calcium",
-        "Increasing vagal acetylcholine"
+        "Increasing vagal acetylcholine",
+        "Raising cyclic AMP and calcium availability to myofilaments"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Phosphorylation of calcium-handling proteins increases calcium transient amplitude."
     },
     {
       "question": "Digoxin increases contractility by:",
       "options": [
-        "Blocking beta receptors",
-        "Inhibiting the sodium-potassium ATPase, indirectly raising intracellular calcium",
         "Opening potassium channels",
-        "Inhibiting phosphodiesterase"
+        "Inhibiting phosphodiesterase",
+        "Blocking beta receptors",
+        "Inhibiting the sodium-potassium ATPase, indirectly raising intracellular calcium"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Raised intracellular sodium reduces calcium extrusion by sodium-calcium exchange."
     },
     {
       "question": "During vigorous exercise, further rises in cardiac output at high workloads depend mainly on:",
       "options": [
-        "Falling heart rate",
+        "Increased heart rate, as stroke volume plateaus",
         "Reduced venous return",
-        "Increased vagal tone",
-        "Increased heart rate, as stroke volume plateaus"
+        "Falling heart rate",
+        "Increased vagal tone"
       ],
-      "answer": 3,
+      "answer": 0,
       "explanation": "Stroke volume levels off, so heart rate drives additional output."
     },
     {
       "question": "A trained athlete at rest typically has:",
       "options": [
-        "Tachycardia with small stroke volume",
         "Very high resting cardiac output",
-        "Bradycardia with large stroke volume and normal cardiac output",
-        "Low ejection fraction"
+        "Low ejection fraction",
+        "Tachycardia with small stroke volume",
+        "Bradycardia with large stroke volume and normal cardiac output"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "Athletic remodeling raises stroke volume, so fewer beats maintain resting output."
     },
     {
       "question": "Excessive tachycardia can reduce cardiac output because:",
       "options": [
-        "Systole becomes too long",
-        "Diastolic filling time becomes too short, reducing stroke volume",
+        "Afterload disappears",
         "Preload rises excessively",
-        "Afterload disappears"
+        "Diastolic filling time becomes too short, reducing stroke volume",
+        "Systole becomes too long"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Shortened diastole limits ventricular filling despite more beats per minute."
     },
     {
@@ -992,74 +992,74 @@
       "options": [
         "Blood pressure divided by heart rate",
         "Stroke volume divided by ejection fraction",
-        "Oxygen consumption divided by arteriovenous oxygen difference",
-        "Venous pressure divided by resistance"
+        "Venous pressure divided by resistance",
+        "Oxygen consumption divided by arteriovenous oxygen difference"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "Conservation of oxygen mass links flow to oxygen uptake and extraction."
     },
     {
       "question": "By the law of Laplace, ventricular wall stress increases with:",
       "options": [
+        "Smaller chamber radius",
         "Higher pressure and larger chamber radius",
         "Greater wall thickness",
-        "Smaller chamber radius",
         "Lower pressure"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "Wall stress is proportional to pressure times radius divided by wall thickness."
     },
     {
       "question": "Increased contractility shifts the end-systolic pressure-volume relationship:",
       "options": [
-        "Downward and to the right",
-        "Without any change in slope or position",
+        "Upward and to the left, with a steeper slope",
         "Only by changing end-diastolic volume",
-        "Upward and to the left, with a steeper slope"
+        "Downward and to the right",
+        "Without any change in slope or position"
       ],
-      "answer": 3,
+      "answer": 0,
       "explanation": "A more contractile ventricle generates higher pressure at a smaller end-systolic volume."
     },
     {
       "question": "For blood pressure 120/80 mmHg, mean arterial pressure is about:",
       "options": [
-        "100 mmHg",
+        "93 mmHg",
         "80 mmHg",
-        "120 mmHg",
-        "93 mmHg"
+        "100 mmHg",
+        "120 mmHg"
       ],
-      "answer": 3,
+      "answer": 0,
       "explanation": "MAP equals 80 plus one-third of the 40 mmHg pulse pressure, about 93 mmHg."
     },
     {
       "question": "Mean arterial pressure is determined mainly by:",
       "options": [
-        "Heart rate alone",
         "Cardiac output and total peripheral resistance",
+        "Heart rate alone",
         "Blood volume alone",
         "Venous compliance alone"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Arterial pressure reflects flow generated by the heart against arteriolar resistance."
     },
     {
       "question": "Wide pulse pressure in an older adult is commonly due to:",
       "options": [
+        "Severe mitral stenosis",
         "Increased arterial compliance",
         "Very low stroke volume",
-        "Reduced large-artery compliance from stiffening",
-        "Severe mitral stenosis"
+        "Reduced large-artery compliance from stiffening"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "Stiff arteries expand less in systole and recoil less in diastole, widening pulse pressure."
     },
     {
       "question": "A narrow pulse pressure suggests:",
       "options": [
         "Low stroke volume, as in hypovolemia or severe aortic stenosis",
+        "High cardiac output state",
         "Aortic regurgitation",
-        "Very compliant arteries",
-        "High cardiac output state"
+        "Very compliant arteries"
       ],
       "answer": 0,
       "explanation": "Less blood ejected per beat produces a smaller systolic rise."
@@ -1069,8 +1069,8 @@
       "options": [
         "Pulse pressure only",
         "Diastolic blood pressure",
-        "Heart rate only",
-        "Venous return only"
+        "Venous return only",
+        "Heart rate only"
       ],
       "answer": 1,
       "explanation": "Greater arteriolar resistance slows diastolic runoff, sustaining diastolic pressure."
@@ -1078,142 +1078,142 @@
     {
       "question": "The myogenic component of autoregulation means that increased transmural pressure causes:",
       "options": [
-        "Arterioles to dilate passively without limit",
         "Capillary permeability to rise",
-        "Venous valves to close",
-        "Arteriolar smooth muscle to constrict"
+        "Arterioles to dilate passively without limit",
+        "Arteriolar smooth muscle to constrict",
+        "Venous valves to close"
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "Stretch-sensitive vascular smooth muscle contracts to protect downstream flow."
     },
     {
       "question": "Long-term arterial pressure is regulated chiefly by:",
       "options": [
-        "Renal control of sodium and extracellular fluid volume",
         "Baroreceptors alone",
-        "Atrial natriuretic peptide alone",
-        "Chemoreceptors alone"
+        "Chemoreceptors alone",
+        "Renal control of sodium and extracellular fluid volume",
+        "Atrial natriuretic peptide alone"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Pressure natriuresis links arterial pressure to volume excretion over days."
     },
     {
       "question": "Carotid sinus baroreceptor afferents travel in which nerve?",
       "options": [
         "Vagus nerve (X) only",
-        "Trigeminal nerve (V)",
         "Glossopharyngeal nerve (IX)",
+        "Trigeminal nerve (V)",
         "Facial nerve (VII)"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "Carotid sinus signals reach the medulla via the glossopharyngeal nerve."
     },
     {
       "question": "On standing, the immediate baroreceptor-mediated response includes:",
       "options": [
         "Increased vagal tone and bradycardia",
-        "Arteriolar vasodilation",
         "Increased sympathetic outflow and reduced vagal tone",
-        "Reduced venomotor tone"
+        "Reduced venomotor tone",
+        "Arteriolar vasodilation"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "Venous pooling lowers pressure, triggering compensatory tachycardia and vasoconstriction."
     },
     {
       "question": "Carotid sinus massage can slow heart rate because it:",
       "options": [
+        "Directly blocks AV nodal calcium channels",
         "Increases baroreceptor stretch, mimicking high pressure",
         "Blocks the vagus nerve",
-        "Directly blocks AV nodal calcium channels",
         "Reduces carotid blood flow to zero"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "External pressure increases wall stretch and vagal outflow."
     },
     {
       "question": "In chronic hypertension, baroreceptors:",
       "options": [
-        "Stop firing permanently",
         "Become chemoreceptors",
+        "Reset to operate around the higher pressure",
         "Lower the long-term set point to normal",
-        "Reset to operate around the higher pressure"
+        "Stop firing permanently"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "Resetting explains why baroreflexes buffer acute changes but do not cure chronic hypertension."
     },
     {
       "question": "Aortic arch baroreceptor afferents travel mainly in the:",
       "options": [
-        "Glossopharyngeal nerve (IX)",
         "Vagus nerve (X)",
-        "Phrenic nerve",
-        "Accessory nerve (XI)"
+        "Accessory nerve (XI)",
+        "Glossopharyngeal nerve (IX)",
+        "Phrenic nerve"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Aortic arch stretch signals reach the nucleus tractus solitarius through the vagus."
     },
     {
       "question": "Renin is released from juxtaglomerular cells in response to:",
       "options": [
-        "Reduced afferent arteriolar pressure",
-        "Increased renal perfusion pressure",
         "High sodium chloride at the macula densa",
-        "Beta-blocker therapy"
+        "Beta-blocker therapy",
+        "Reduced afferent arteriolar pressure",
+        "Increased renal perfusion pressure"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Low renal perfusion is sensed as low effective circulating volume."
     },
     {
       "question": "Angiotensin-converting enzyme converts:",
       "options": [
+        "Aldosterone to cortisol",
         "Angiotensinogen to angiotensin I",
         "Angiotensin I to angiotensin II",
-        "Aldosterone to cortisol",
         "Bradykinin to angiotensin II"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "ACE produces the active vasoconstrictor angiotensin II and degrades bradykinin."
     },
     {
       "question": "Angiotensin II acting at AT1 receptors causes:",
       "options": [
-        "Vasodilation and natriuresis",
-        "Bronchodilation only",
+        "Vasoconstriction and aldosterone release",
         "Reduced thirst",
-        "Vasoconstriction and aldosterone release"
+        "Bronchodilation only",
+        "Vasodilation and natriuresis"
       ],
-      "answer": 3,
+      "answer": 0,
       "explanation": "AT1 signaling raises vascular resistance and promotes sodium retention."
     },
     {
       "question": "Excess aldosterone typically causes:",
       "options": [
+        "Metabolic acidosis from hydrogen retention",
         "Potassium retention and hyperkalemia",
         "Sodium wasting and hypotension",
-        "Sodium retention with potassium wasting and hypokalemia",
-        "Metabolic acidosis from hydrogen retention"
+        "Sodium retention with potassium wasting and hypokalemia"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "Aldosterone increases sodium reabsorption in exchange for potassium and hydrogen excretion."
     },
     {
       "question": "The dry cough from ACE inhibitors is attributed to:",
       "options": [
-        "Excess angiotensin II",
         "Accumulation of bradykinin",
-        "Aldosterone deficiency alone",
-        "Potassium depletion"
+        "Excess angiotensin II",
+        "Potassium depletion",
+        "Aldosterone deficiency alone"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "ACE normally inactivates bradykinin, so inhibition raises its levels in airways."
     },
     {
       "question": "Low sodium chloride delivery to the macula densa causes:",
       "options": [
-        "Decreased renin release",
+        "Suppression of aldosterone",
         "Afferent arteriolar constriction only",
         "Increased renin release",
-        "Suppression of aldosterone"
+        "Decreased renin release"
       ],
       "answer": 2,
       "explanation": "The macula densa signals low distal delivery as a need to retain sodium."
@@ -1221,31 +1221,31 @@
     {
       "question": "Edema in right heart failure is mainly due to increased:",
       "options": [
+        "Interstitial hydrostatic pressure",
         "Capillary hydrostatic pressure",
         "Plasma oncotic pressure",
-        "Interstitial hydrostatic pressure",
         "Lymphatic drainage"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "Raised venous pressure transmits to capillaries and favors filtration."
     },
     {
       "question": "Edema from severe hypoalbuminemia results from decreased:",
       "options": [
-        "Capillary hydrostatic pressure",
-        "Capillary permeability",
         "Interstitial oncotic pressure",
-        "Plasma oncotic pressure"
+        "Capillary hydrostatic pressure",
+        "Plasma oncotic pressure",
+        "Capillary permeability"
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "Less albumin lowers the oncotic force retaining fluid intravascularly."
     },
     {
       "question": "Lymphatics are essential in capillary exchange because they:",
       "options": [
-        "Generate plasma oncotic pressure",
-        "Pump blood into arteries",
         "Filter red blood cells",
+        "Pump blood into arteries",
+        "Generate plasma oncotic pressure",
         "Return filtered fluid and escaped protein to the blood"
       ],
       "answer": 3,
@@ -1254,76 +1254,76 @@
     {
       "question": "Histamine causes local edema mainly by increasing:",
       "options": [
-        "Plasma oncotic pressure",
         "Capillary permeability",
-        "Arteriolar resistance",
-        "Lymph flow to zero"
+        "Lymph flow to zero",
+        "Plasma oncotic pressure",
+        "Arteriolar resistance"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Permeability rises and protein-rich fluid leaks into tissue."
     },
     {
       "question": "If capillary hydrostatic pressure is 30, interstitial hydrostatic 0, plasma oncotic 25 and interstitial oncotic 5 mmHg, net pressure is:",
       "options": [
-        "10 mmHg favoring reabsorption",
-        "0 mmHg",
         "10 mmHg favoring filtration",
-        "20 mmHg favoring reabsorption"
+        "0 mmHg",
+        "20 mmHg favoring reabsorption",
+        "10 mmHg favoring reabsorption"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "Net pressure equals (30-0) minus (25-5), which is +10 mmHg filtration."
     },
     {
       "question": "An important safety factor against edema is:",
       "options": [
+        "Venous valve failure",
         "Increased lymph flow as interstitial fluid rises",
-        "Falling interstitial pressure without limit",
         "Rising plasma protein leakage",
-        "Venous valve failure"
+        "Falling interstitial pressure without limit"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "Lymph drainage can increase many-fold to remove excess filtrate."
     },
     {
       "question": "Inspiration increases venous return to the right heart because intrathoracic pressure:",
       "options": [
+        "Equals abdominal pressure",
         "Rises sharply",
         "Falls, increasing the pressure gradient into the thorax",
-        "Equals abdominal pressure",
         "Compresses the vena cava shut"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Negative intrathoracic pressure draws blood toward the right atrium."
     },
     {
       "question": "Venous valves are important for the muscle pump because they:",
       "options": [
-        "Generate venous pressure themselves",
         "Filter venous blood",
         "Control arteriolar resistance",
-        "Prevent backflow during muscle relaxation"
+        "Prevent backflow during muscle relaxation",
+        "Generate venous pressure themselves"
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "Valves ensure compressed venous blood moves toward the heart."
     },
     {
       "question": "Venodilator drugs such as nitrates reduce preload by:",
       "options": [
-        "Increasing venous capacitance and pooling blood in veins",
-        "Increasing arterial resistance",
         "Directly slowing the SA node",
-        "Increasing blood volume"
+        "Increasing blood volume",
+        "Increasing arterial resistance",
+        "Increasing venous capacitance and pooling blood in veins"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Venodilation lowers mean systemic filling pressure and ventricular filling."
     },
     {
       "question": "If mean systemic filling pressure is unchanged, raising right atrial pressure will:",
       "options": [
         "Increase venous return",
-        "Have no effect on venous return",
+        "Increase stroke volume directly",
         "Reduce venous return",
-        "Increase stroke volume directly"
+        "Have no effect on venous return"
       ],
       "answer": 2,
       "explanation": "Venous return depends on the gradient between filling pressure and right atrial pressure."
@@ -1331,111 +1331,111 @@
     {
       "question": "Acute hemorrhage reduces venous return mainly by lowering:",
       "options": [
-        "Right atrial pressure to below zero",
-        "Venous valve competence",
         "Mean systemic filling pressure",
-        "Arterial compliance"
+        "Arterial compliance",
+        "Right atrial pressure to below zero",
+        "Venous valve competence"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "Loss of stressed volume reduces the pressure driving blood back to the heart."
     },
     {
       "question": "Most left coronary perfusion occurs during diastole because systole:",
       "options": [
-        "Compresses intramural coronary vessels",
         "Opens coronary arteries maximally",
-        "Lowers myocardial oxygen demand",
-        "Raises aortic pressure above all tissue pressure"
+        "Compresses intramural coronary vessels",
+        "Raises aortic pressure above all tissue pressure",
+        "Lowers myocardial oxygen demand"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "Contracting myocardium squeezes its own vessels, especially subendocardially."
     },
     {
       "question": "Coronary vasodilation during increased myocardial work is mediated importantly by:",
       "options": [
-        "Vagal acetylcholine alone",
-        "Falling carbon dioxide",
+        "Local metabolic factors such as adenosine",
         "Reduced hydrogen ion concentration",
-        "Local metabolic factors such as adenosine"
+        "Falling carbon dioxide",
+        "Vagal acetylcholine alone"
       ],
-      "answer": 3,
+      "answer": 0,
       "explanation": "Metabolites from active myocardium dilate coronary resistance vessels."
     },
     {
       "question": "Tachycardia worsens myocardial oxygen balance by:",
       "options": [
         "Lowering demand and lengthening diastole",
-        "Raising demand while shortening diastolic perfusion time",
+        "Reducing contractility",
         "Increasing coronary filling time",
-        "Reducing contractility"
+        "Raising demand while shortening diastolic perfusion time"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Faster rates both consume more oxygen and leave less time for coronary flow."
     },
     {
       "question": "If aortic diastolic pressure is 80 mmHg and left ventricular end-diastolic pressure is 10 mmHg, coronary perfusion pressure is about:",
       "options": [
-        "70 mmHg",
         "90 mmHg",
-        "80 mmHg",
-        "10 mmHg"
+        "10 mmHg",
+        "70 mmHg",
+        "80 mmHg"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Perfusion pressure is approximated by diastolic aortic minus ventricular end-diastolic pressure."
     },
     {
       "question": "The heart meets increased oxygen demand mainly by increasing coronary flow because resting oxygen extraction is:",
       "options": [
         "Very low, near 10%",
-        "Already high, leaving little extraction reserve",
         "Absent at rest",
+        "Already high, leaving little extraction reserve",
         "Limited to systole"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Myocardium extracts most delivered oxygen even at rest, so flow must rise."
     },
     {
       "question": "Hemorrhagic shock typically presents with:",
       "options": [
-        "Warm skin and bounding pulse",
         "Raised jugular venous pressure and pulmonary edema",
-        "Bradycardia and wide pulse pressure",
-        "Cold clammy skin, tachycardia and narrow pulse pressure"
+        "Warm skin and bounding pulse",
+        "Cold clammy skin, tachycardia and narrow pulse pressure",
+        "Bradycardia and wide pulse pressure"
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "Low volume triggers intense sympathetic vasoconstriction and tachycardia."
     },
     {
       "question": "Early septic shock often shows:",
       "options": [
-        "Cold skin and high systemic vascular resistance",
         "Low cardiac output with pulmonary edema",
         "Warm skin, bounding pulse and low systemic vascular resistance",
+        "Cold skin and high systemic vascular resistance",
         "Equalized cardiac pressures"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "Inflammatory vasodilation lowers resistance while output is maintained or raised."
     },
     {
       "question": "Cardiogenic shock is distinguished by:",
       "options": [
-        "Low filling pressures and warm skin",
         "Low cardiac output with high filling pressures and pulmonary congestion",
         "High cardiac output and low resistance",
-        "Isolated venous pooling"
+        "Isolated venous pooling",
+        "Low filling pressures and warm skin"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Pump failure backs blood up into the lungs while forward output falls."
     },
     {
       "question": "Cardiac tamponade causes shock by:",
       "options": [
-        "Causing primary arteriolar vasodilation",
         "Destroying ventricular muscle",
-        "Impairing diastolic filling through raised pericardial pressure",
-        "Blocking the pulmonary artery with clot"
+        "Causing primary arteriolar vasodilation",
+        "Blocking the pulmonary artery with clot",
+        "Impairing diastolic filling through raised pericardial pressure"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "Pericardial fluid compresses chambers and limits preload despite high venous pressure."
     },
     {
@@ -1443,8 +1443,8 @@
       "options": [
         "Widespread vasodilation and increased capillary permeability",
         "Acute blood loss",
-        "Left ventricular pump failure",
-        "Pericardial compression"
+        "Pericardial compression",
+        "Left ventricular pump failure"
       ],
       "answer": 0,
       "explanation": "Mediator release drops vascular resistance and leaks plasma from capillaries."
@@ -1452,12 +1452,12 @@
     {
       "question": "Systolic heart failure is defined physiologically by:",
       "options": [
-        "Preserved ejection fraction with stiff ventricle",
         "Normal filling pressures at all times",
-        "Isolated right ventricular dilation",
-        "Reduced ejection fraction from impaired contraction"
+        "Reduced ejection fraction from impaired contraction",
+        "Preserved ejection fraction with stiff ventricle",
+        "Isolated right ventricular dilation"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "Weak contraction leaves a larger end-systolic volume and lower ejection fraction."
     },
     {
@@ -1474,34 +1474,34 @@
     {
       "question": "B-type natriuretic peptide is released mainly in response to:",
       "options": [
-        "Low blood pressure alone",
-        "Ventricular wall stretch from pressure or volume overload",
+        "Reduced atrial pressure",
         "Hypokalemia",
-        "Reduced atrial pressure"
+        "Low blood pressure alone",
+        "Ventricular wall stretch from pressure or volume overload"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Stretch of ventricular myocytes stimulates BNP release, aiding diagnosis of heart failure."
     },
     {
       "question": "Chronic activation of the renin-angiotensin-aldosterone system in heart failure:",
       "options": [
-        "Reduces afterload permanently",
+        "Prevents edema",
         "Improves long-term remodeling",
-        "Retains sodium and water, increasing preload and congestion",
-        "Prevents edema"
+        "Reduces afterload permanently",
+        "Retains sodium and water, increasing preload and congestion"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "Initially compensatory, sustained RAAS activity worsens volume overload and remodeling."
     },
     {
       "question": "Orthopnea in left heart failure occurs because lying flat:",
       "options": [
+        "Lowers left atrial pressure",
         "Redistributes blood centrally and increases pulmonary congestion",
         "Reduces venous return sharply",
-        "Lowers left atrial pressure",
         "Improves lung compliance"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "Recumbency shifts fluid from legs to the central circulation, worsening dyspnea."
     }
   ]

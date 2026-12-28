@@ -407,30 +407,30 @@
     {
       "question": "A bacterium stains purple, has thick peptidoglycan and no outer membrane. It is best classified as:",
       "options": [
-        "Gram-positive",
-        "Gram-negative",
+        "Wall-less",
         "Acid-fast only",
-        "Wall-less"
+        "Gram-negative",
+        "Gram-positive"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Gram-positive walls retain crystal violet due to thick peptidoglycan and lack an outer membrane."
     },
     {
       "question": "Fever, vasodilation and DIC after Gram-negative bacteraemia are mainly due to which component?",
       "options": [
+        "Flagellin",
         "O antigen polysaccharide",
         "Lipid A of lipopolysaccharide",
-        "Flagellin",
         "Teichoic acid"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Lipid A is endotoxin and activates TLR4, driving cytokine release and shock."
     },
     {
       "question": "Which structure most helps encapsulated pneumococci resist phagocytosis and is a vaccine target?",
       "options": [
-        "Flagellum",
         "Sex pilus",
+        "Flagellum",
         "Polysaccharide capsule",
         "Endospore"
       ],
@@ -441,31 +441,31 @@
       "question": "A surgical instrument contaminated with Clostridium spores is best sterilized by:",
       "options": [
         "Boiling in water for 5 minutes",
-        "Alcohol wipe",
+        "Autoclaving with pressurized steam",
         "Ultraviolet light",
-        "Autoclaving with pressurized steam"
+        "Alcohol wipe"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "Endospores resist boiling and disinfectants; autoclaving at 121 C kills them."
     },
     {
       "question": "Transfer of a resistance plasmid through a sex pilus is called:",
       "options": [
-        "Conjugation",
-        "Transduction",
         "Transformation",
-        "Lysogeny"
+        "Lysogeny",
+        "Conjugation",
+        "Transduction"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Conjugation is direct cell-to-cell plasmid transfer via a sex pilus."
     },
     {
       "question": "Bacterial DNA transferred inside a bacteriophage particle is:",
       "options": [
-        "Conjugation",
+        "Transposition",
         "Transduction",
-        "Transformation",
-        "Transposition"
+        "Conjugation",
+        "Transformation"
       ],
       "answer": 1,
       "explanation": "Transduction uses phages as vectors; scarlet fever and diphtheria toxins are phage-encoded examples."
@@ -473,23 +473,23 @@
     {
       "question": "Uptake of naked DNA from dead bacteria, shown in Griffith's pneumococcus experiment, is:",
       "options": [
+        "Binary fission",
         "Conjugation",
         "Transduction",
-        "Transformation",
-        "Binary fission"
+        "Transformation"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "Transformation is uptake and incorporation of free environmental DNA."
     },
     {
       "question": "Toxic shock syndrome toxin causes massive T-cell activation by:",
       "options": [
-        "Blocking acetylcholine release",
         "ADP-ribosylating Gs",
+        "Cross-linking MHC II with T-cell receptor V-beta",
         "Cleaving desmoglein-1",
-        "Cross-linking MHC II with T-cell receptor V-beta"
+        "Blocking acetylcholine release"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "Superantigens bridge MHC II and TCR outside the antigen groove, activating many T cells."
     },
     {
@@ -497,8 +497,8 @@
       "options": [
         "Ferments lactose",
         "Produces coagulase",
-        "Is acid-fast",
-        "Requires factor V"
+        "Requires factor V",
+        "Is acid-fast"
       ],
       "answer": 0,
       "explanation": "MacConkey differentiates lactose fermenters (pink) from non-fermenters (pale)."
@@ -506,9 +506,9 @@
     {
       "question": "Beta-lactam antibiotics kill bacteria by binding:",
       "options": [
-        "30S ribosomal subunit",
-        "Penicillin-binding proteins and blocking peptidoglycan cross-linking",
         "DNA gyrase",
+        "Penicillin-binding proteins and blocking peptidoglycan cross-linking",
+        "30S ribosomal subunit",
         "Dihydrofolate reductase"
       ],
       "answer": 1,
@@ -517,19 +517,19 @@
     {
       "question": "Greenish partial haemolysis around colonies on blood agar is:",
       "options": [
-        "Beta haemolysis",
+        "Double-zone haemolysis",
         "Gamma haemolysis",
-        "Alpha haemolysis",
-        "Double-zone haemolysis"
+        "Beta haemolysis",
+        "Alpha haemolysis"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "Alpha haemolysis is partial, seen with pneumococcus and viridans streptococci."
     },
     {
       "question": "Complete clearing of blood agar around Streptococcus pyogenes colonies is:",
       "options": [
-        "Alpha haemolysis",
         "Gamma haemolysis",
+        "Alpha haemolysis",
         "No haemolysis",
         "Beta haemolysis"
       ],
@@ -539,177 +539,177 @@
     {
       "question": "Haemophilus influenzae requires which factors from heated blood?",
       "options": [
-        "Factor X (haemin) and factor V (NAD)",
         "Cysteine and iron",
+        "Factor X (haemin) and factor V (NAD)",
         "Bile salts and crystal violet",
         "Egg yolk and malachite green"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "Chocolate agar releases X and V factors needed by H. influenzae."
     },
     {
       "question": "Thayer-Martin medium is used to isolate:",
       "options": [
         "Mycobacterium tuberculosis",
-        "Pathogenic Neisseria from sites with normal flora",
         "Legionella pneumophila",
-        "Clostridium difficile"
+        "Clostridium difficile",
+        "Pathogenic Neisseria from sites with normal flora"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Its antibiotics suppress commensals while allowing gonococci/meningococci to grow."
     },
     {
       "question": "Bubbling when hydrogen peroxide is added to staphylococcal colonies indicates:",
       "options": [
-        "Coagulase production",
-        "Oxidase production",
         "Catalase production",
+        "Oxidase production",
+        "Coagulase production",
         "Urease production"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "Catalase splits H2O2 to water and oxygen; streptococci are catalase-negative."
     },
     {
       "question": "Which test best distinguishes Staphylococcus aureus from other staphylococci?",
       "options": [
+        "Coagulase positive",
         "Catalase positive",
-        "Novobiocin resistance",
         "Optochin sensitivity",
-        "Coagulase positive"
+        "Novobiocin resistance"
       ],
-      "answer": 3,
+      "answer": 0,
       "explanation": "S. aureus is coagulase-positive; most other staphylococci are coagulase-negative."
     },
     {
       "question": "A young sexually active woman has UTI; urine grows coagulase-negative staphylococci resistant to novobiocin. Likely organism:",
       "options": [
-        "Staphylococcus saprophyticus",
-        "Staphylococcus epidermidis",
         "Staphylococcus aureus",
+        "Staphylococcus epidermidis",
+        "Staphylococcus saprophyticus",
         "Enterococcus faecalis"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "S. saprophyticus is novobiocin-resistant and causes UTI in young women."
     },
     {
       "question": "Early prosthetic valve endocarditis with biofilm formation is classically caused by:",
       "options": [
         "Streptococcus mutans",
-        "Staphylococcus epidermidis",
+        "Bacillus cereus",
         "Neisseria gonorrhoeae",
-        "Bacillus cereus"
+        "Staphylococcus epidermidis"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "S. epidermidis adheres to prosthetic material and forms biofilm."
     },
     {
       "question": "Fever, hypotension, diffuse rash and later palm/sole desquamation in a tampon user suggests:",
       "options": [
+        "Kawasaki disease",
         "Scarlet fever",
         "Rocky Mountain spotted fever",
-        "Toxic shock syndrome from TSST-1",
-        "Kawasaki disease"
+        "Toxic shock syndrome from TSST-1"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "Staphylococcal TSST-1 superantigen causes toxic shock syndrome."
     },
     {
       "question": "Widespread superficial blistering with positive Nikolsky sign in an infant, sparing mucosa, is due to:",
       "options": [
+        "Exfoliative toxin cleaving desmoglein-1",
         "TSST-1 superantigen",
-        "Alpha toxin lecithinase",
         "Shiga toxin",
-        "Exfoliative toxin cleaving desmoglein-1"
+        "Alpha toxin lecithinase"
       ],
-      "answer": 3,
+      "answer": 0,
       "explanation": "Staphylococcal scalded skin syndrome results from exfoliative toxin action."
     },
     {
       "question": "Vomiting 3 hours after eating potato salad left at a picnic, with rapid recovery, suggests:",
       "options": [
-        "Preformed staphylococcal enterotoxin",
         "Salmonella invasion",
         "Campylobacter infection",
+        "Preformed staphylococcal enterotoxin",
         "Botulinum toxin"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Heat-stable enterotoxin acts within 1-6 hours; no live bacteria need be ingested."
     },
     {
       "question": "MRSA resistance to beta-lactams is mediated by:",
       "options": [
-        "Beta-lactamase only",
-        "mecA encoding altered PBP2a",
         "vanA altering D-Ala-D-Ala",
-        "Efflux of vancomycin"
+        "Efflux of vancomycin",
+        "mecA encoding altered PBP2a",
+        "Beta-lactamase only"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "PBP2a has low affinity for beta-lactams, conferring methicillin resistance."
     },
     {
       "question": "Sharply demarcated, raised, painful facial erythema with fever (erysipelas) is most often due to:",
       "options": [
-        "Staphylococcus epidermidis",
         "Pseudomonas aeruginosa",
         "Streptococcus pyogenes",
-        "Bacteroides fragilis"
+        "Bacteroides fragilis",
+        "Staphylococcus epidermidis"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "Group A streptococcus causes erysipelas and cellulitis."
     },
     {
       "question": "Rapidly progressive pain, crepitus-free fascial necrosis and shock after minor trauma in a diabetic suggests necrotizing fasciitis from:",
       "options": [
+        "Streptococcus pyogenes",
         "Streptococcus agalactiae",
-        "Enterococcus faecium",
         "Moraxella catarrhalis",
-        "Streptococcus pyogenes"
+        "Enterococcus faecium"
       ],
-      "answer": 3,
+      "answer": 0,
       "explanation": "Group A streptococcus M protein and exotoxins drive necrotizing fasciitis."
     },
     {
       "question": "A raised ASO titre supports recent infection with:",
       "options": [
+        "Streptococcus pneumoniae",
         "Group A streptococcus",
         "Group B streptococcus",
-        "Staphylococcus aureus",
-        "Streptococcus pneumoniae"
+        "Staphylococcus aureus"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "Antistreptolysin O antibodies rise after S. pyogenes pharyngitis."
     },
     {
       "question": "Migratory polyarthritis and carditis 3 weeks after sore throat result from:",
       "options": [
-        "Direct bacterial invasion of valves",
-        "Antibodies to M protein cross-reacting with cardiac myosin",
+        "Immune complexes in glomeruli only",
         "Shiga toxin endothelial damage",
-        "Immune complexes in glomeruli only"
+        "Antibodies to M protein cross-reacting with cardiac myosin",
+        "Direct bacterial invasion of valves"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Acute rheumatic fever is molecular mimicry after group A strep pharyngitis."
     },
     {
       "question": "Cola-coloured urine, oedema and hypertension 2 weeks after impetigo, with low C3, indicate:",
       "options": [
         "IgA nephropathy",
+        "Acute tubular necrosis",
         "Haemolytic uraemic syndrome",
-        "Post-streptococcal glomerulonephritis",
-        "Acute tubular necrosis"
+        "Post-streptococcal glomerulonephritis"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "Nephritogenic group A strep causes immune-complex glomerulonephritis."
     },
     {
       "question": "Sandpaper rash, strawberry tongue and circumoral pallor in a febrile child indicate:",
       "options": [
         "Measles",
-        "Toxic shock syndrome",
+        "Scarlet fever from pyrogenic exotoxin",
         "Rubella",
-        "Scarlet fever from pyrogenic exotoxin"
+        "Toxic shock syndrome"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "Phage-encoded erythrogenic toxin of S. pyogenes causes scarlet fever."
     },
     {
@@ -726,31 +726,31 @@
     {
       "question": "Vancomycin-resistant enterococci resist the drug because vanA changes the target to:",
       "options": [
-        "Altered PBP2a",
         "D-Ala-D-Lac with low vancomycin affinity",
         "Methylated 50S subunit",
+        "Altered PBP2a",
         "Mutated DNA gyrase"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "VanA ligase makes D-Ala-D-Lac termini that vancomycin binds poorly."
     },
     {
       "question": "Lobar pneumonia with rusty sputum; lancet diplococci, optochin-sensitive. Organism:",
       "options": [
-        "Klebsiella pneumoniae",
-        "Haemophilus influenzae",
         "Streptococcus pneumoniae",
-        "Mycoplasma pneumoniae"
+        "Haemophilus influenzae",
+        "Mycoplasma pneumoniae",
+        "Klebsiella pneumoniae"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "Pneumococcus is alpha-haemolytic, optochin-sensitive and bile-soluble."
     },
     {
       "question": "Patients without a spleen are at greatest risk of overwhelming sepsis from:",
       "options": [
+        "Acid-fast bacteria",
         "Obligate anaerobes",
         "Wall-less bacteria",
-        "Acid-fast bacteria",
         "Encapsulated bacteria such as pneumococcus"
       ],
       "answer": 3,
@@ -759,32 +759,32 @@
     {
       "question": "Subacute endocarditis weeks after dental work, with alpha-haemolytic optochin-resistant streptococci, suggests:",
       "options": [
-        "Viridans group streptococci",
         "Staphylococcus aureus",
         "Enterococcus faecalis only",
-        "Streptococcus agalactiae"
+        "Streptococcus agalactiae",
+        "Viridans group streptococci"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Oral viridans streptococci seed damaged valves after dental bacteraemia."
     },
     {
       "question": "Petechial rash, meningism and adrenal haemorrhage with shock indicate:",
       "options": [
-        "Gonococcal sepsis",
-        "Meningococcal sepsis with Waterhouse-Friderichsen syndrome",
+        "Rickettsial typhus",
         "Pneumococcal meningitis only",
-        "Rickettsial typhus"
+        "Gonococcal sepsis",
+        "Meningococcal sepsis with Waterhouse-Friderichsen syndrome"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "N. meningitidis can cause fulminant sepsis and adrenal haemorrhage."
     },
     {
       "question": "Meningococcal conjugate vaccines protect mainly by inducing antibodies to:",
       "options": [
+        "M protein",
         "Lipid A",
-        "Flagellin",
         "Capsular polysaccharide",
-        "M protein"
+        "Flagellin"
       ],
       "answer": 2,
       "explanation": "Capsule is the protective antigen; serogroup B vaccines use surface proteins instead."
@@ -793,20 +793,20 @@
       "question": "Purulent urethral discharge with Gram-negative diplococci inside neutrophils indicates:",
       "options": [
         "Chlamydia trachomatis",
+        "Neisseria gonorrhoeae",
         "Treponema pallidum",
-        "Haemophilus ducreyi",
-        "Neisseria gonorrhoeae"
+        "Haemophilus ducreyi"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "Intracellular diplococci in pus are classic for gonorrhoea."
     },
     {
       "question": "Migratory arthralgia, tenosynovitis and pustular skin lesions in a sexually active adult suggest:",
       "options": [
         "Disseminated gonococcal infection",
+        "Rheumatic fever",
         "Reactive arthritis only",
-        "Lyme disease",
-        "Rheumatic fever"
+        "Lyme disease"
       ],
       "answer": 0,
       "explanation": "Disseminated gonorrhoea causes arthritis-dermatitis syndrome."
@@ -815,108 +815,108 @@
       "question": "Which drug class is associated with tendon rupture and QT prolongation?",
       "options": [
         "Macrolides only",
-        "Fluoroquinolones",
         "Beta-lactams",
+        "Fluoroquinolones",
         "Aminoglycosides"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Fluoroquinolones carry tendinopathy, QT and CNS adverse effects."
     },
     {
       "question": "The commonest cause of uncomplicated community UTI in women is:",
       "options": [
+        "Uropathogenic Escherichia coli",
         "Proteus mirabilis",
         "Staphylococcus aureus",
-        "Uropathogenic Escherichia coli",
         "Pseudomonas aeruginosa"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "E. coli with P fimbriae accounts for most community UTIs."
     },
     {
       "question": "Watery travellers' diarrhoea without blood or fever, toxin raising cAMP, is typical of:",
       "options": [
         "Enterohaemorrhagic E. coli",
+        "Enterotoxigenic E. coli",
         "Shigella dysenteriae",
-        "Campylobacter jejuni",
-        "Enterotoxigenic E. coli"
+        "Campylobacter jejuni"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "ETEC heat-labile toxin mimics cholera toxin, causing secretory diarrhoea."
     },
     {
       "question": "Bloody diarrhoea after undercooked hamburger followed by anaemia, thrombocytopenia and renal failure indicates:",
       "options": [
-        "EHEC O157:H7 with haemolytic uraemic syndrome",
         "ETEC",
-        "Vibrio cholerae",
-        "Bacillus cereus"
+        "Bacillus cereus",
+        "EHEC O157:H7 with haemolytic uraemic syndrome",
+        "Vibrio cholerae"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Shiga toxin from EHEC damages glomerular endothelium causing HUS."
     },
     {
       "question": "Dysentery spreading in a daycare with very low infectious dose and non-motile Gram-negative rods suggests:",
       "options": [
         "Salmonella Typhi",
-        "Shigella species",
         "Yersinia pestis",
+        "Shigella species",
         "Vibrio cholerae"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Shigella needs only 10-100 organisms and invades colonic mucosa."
     },
     {
       "question": "Sustained fever, relative bradycardia, rose spots and constipation in a traveller suggest:",
       "options": [
-        "Shigellosis",
-        "Cholera",
         "Typhoid fever from Salmonella Typhi",
-        "Campylobacter enteritis"
+        "Campylobacter enteritis",
+        "Cholera",
+        "Shigellosis"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "Typhoid is systemic, with rose spots and risk of intestinal perforation."
     },
     {
       "question": "Gastroenteritis after undercooked eggs with fever and bloody diarrhoea is commonly due to:",
       "options": [
-        "Salmonella Typhi only",
+        "Non-typhoidal Salmonella",
         "ETEC",
         "Staphylococcus aureus toxin",
-        "Non-typhoidal Salmonella"
+        "Salmonella Typhi only"
       ],
-      "answer": 3,
+      "answer": 0,
       "explanation": "S. Enteritidis from poultry/eggs causes inflammatory gastroenteritis."
     },
     {
       "question": "An alcoholic with lobar pneumonia and thick currant-jelly sputum likely has:",
       "options": [
-        "Klebsiella pneumoniae",
-        "Streptococcus pneumoniae",
         "Legionella pneumophila",
+        "Streptococcus pneumoniae",
+        "Klebsiella pneumoniae",
         "Mycoplasma pneumoniae"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Encapsulated Klebsiella causes necrotizing pneumonia in alcoholics/diabetics."
     },
     {
       "question": "Alkaline urine, staghorn calculus and swarming colonies point to:",
       "options": [
+        "Pseudomonas pyocyanin",
         "E. coli P fimbriae",
         "Proteus mirabilis urease production",
-        "Klebsiella capsule",
-        "Pseudomonas pyocyanin"
+        "Klebsiella capsule"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Proteus urease alkalinizes urine, forming struvite stones."
     },
     {
       "question": "An ESBL-producing E. coli bacteraemia resistant to ceftriaxone is best treated with:",
       "options": [
         "Ampicillin",
-        "Cefazolin",
+        "Nitrofurantoin",
         "A carbapenem such as meropenem",
-        "Nitrofurantoin"
+        "Cefazolin"
       ],
       "answer": 2,
       "explanation": "ESBLs hydrolyse penicillins and cephalosporins; carbapenems remain active for serious infection."
@@ -924,21 +924,21 @@
     {
       "question": "Pseudoappendicitis with mesenteric adenitis after pork or unpasteurized milk in a child suggests:",
       "options": [
-        "Yersinia pestis",
-        "Shigella sonnei",
         "Campylobacter jejuni",
-        "Yersinia enterocolitica"
+        "Shigella sonnei",
+        "Yersinia enterocolitica",
+        "Yersinia pestis"
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "Y. enterocolitica grows in cold-stored food and mimics appendicitis."
     },
     {
       "question": "Painful swollen groin lymph node (bubo), high fever and flea exposure indicate:",
       "options": [
         "Bubonic plague from Yersinia pestis",
-        "Lymphogranuloma venereum",
+        "Tularaemia",
         "Cat-scratch disease",
-        "Tularaemia"
+        "Lymphogranuloma venereum"
       ],
       "answer": 0,
       "explanation": "Y. pestis from rat fleas causes bubonic plague."
@@ -958,33 +958,33 @@
       "question": "Haemorrhagic bullae and sepsis after eating raw oysters in a patient with cirrhosis suggest:",
       "options": [
         "Vibrio cholerae",
+        "Pseudomonas aeruginosa",
         "Aeromonas only",
-        "Vibrio vulnificus",
-        "Pseudomonas aeruginosa"
+        "Vibrio vulnificus"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "V. vulnificus from seawater/oysters is fulminant in liver disease."
     },
     {
       "question": "Bloody diarrhoea after undercooked chicken, comma-shaped rods growing at 42 C, later weakness ascending. Organism:",
       "options": [
-        "Salmonella Enteritidis",
         "Shigella flexneri",
         "Yersinia enterocolitica",
-        "Campylobacter jejuni"
+        "Campylobacter jejuni",
+        "Salmonella Enteritidis"
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "Campylobacter can trigger Guillain-Barre syndrome after enteritis."
     },
     {
       "question": "A positive urea breath test in peptic ulcer disease indicates:",
       "options": [
-        "Helicobacter pylori urease activity",
         "Gastric acid hypersecretion alone",
         "Campylobacter jejuni",
-        "Autoimmune gastritis"
+        "Autoimmune gastritis",
+        "Helicobacter pylori urease activity"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "H. pylori urease splits labelled urea, detected in breath."
     },
     {
@@ -1001,34 +1001,34 @@
     {
       "question": "Which antibiotic binds the 50S subunit and can prolong QT and stimulate gut motility?",
       "options": [
-        "Gentamicin",
         "Doxycycline",
-        "Erythromycin (macrolide)",
-        "Ciprofloxacin"
+        "Gentamicin",
+        "Ciprofloxacin",
+        "Erythromycin (macrolide)"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "Macrolides block translocation at 50S; erythromycin is a motilin agonist."
     },
     {
       "question": "Drooling, tripod posture and thumbprint epiglottis in an unvaccinated child suggest:",
       "options": [
-        "Bordetella pertussis",
-        "Corynebacterium diphtheriae",
         "Streptococcus pyogenes croup",
-        "Haemophilus influenzae type b epiglottitis"
+        "Haemophilus influenzae type b epiglottitis",
+        "Corynebacterium diphtheriae",
+        "Bordetella pertussis"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "Hib epiglottitis is an airway emergency, now prevented by vaccination."
     },
     {
       "question": "Painful genital ulcer with ragged edges and tender bubo, school-of-fish Gram-negative rods:",
       "options": [
-        "Haemophilus ducreyi chancroid",
-        "Treponema pallidum chancre",
+        "Herpes simplex",
         "Chlamydia trachomatis LGV",
-        "Herpes simplex"
+        "Treponema pallidum chancre",
+        "Haemophilus ducreyi chancroid"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Chancroid ulcers are painful, unlike the painless syphilitic chancre."
     },
     {
@@ -1045,20 +1045,20 @@
     {
       "question": "Pneumonia after hotel stay with hyponatraemia, confusion and diarrhoea; urinary antigen positive:",
       "options": [
-        "Streptococcus pneumoniae",
         "Klebsiella pneumoniae",
-        "Legionella pneumophila",
-        "Chlamydia psittaci"
+        "Streptococcus pneumoniae",
+        "Chlamydia psittaci",
+        "Legionella pneumophila"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "Legionella from aerosols causes multisystem features and hyponatraemia."
     },
     {
       "question": "Walking pneumonia in a student, cold agglutinins, no response to beta-lactams:",
       "options": [
-        "Streptococcus pneumoniae",
-        "Haemophilus influenzae",
         "Moraxella catarrhalis",
+        "Haemophilus influenzae",
+        "Streptococcus pneumoniae",
         "Mycoplasma pneumoniae lacking a cell wall"
       ],
       "answer": 3,
@@ -1067,12 +1067,12 @@
     {
       "question": "Cervicitis and neonatal inclusion conjunctivitis are caused by Chlamydia trachomatis serovars:",
       "options": [
-        "D-K",
-        "A-C",
         "L1-L3",
-        "All serovars equally"
+        "A-C",
+        "All serovars equally",
+        "D-K"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Serovars D-K cause genital infection and inclusion conjunctivitis."
     },
     {
@@ -1090,9 +1090,9 @@
       "question": "Chronic conjunctivitis with pannus and blindness in an arid region is due to Chlamydia serovars:",
       "options": [
         "D-K",
-        "L1-L3",
+        "C. psittaci",
         "A-C causing trachoma",
-        "C. psittaci"
+        "L1-L3"
       ],
       "answer": 2,
       "explanation": "Trachoma from repeated A-C infection is a leading infectious cause of blindness."
@@ -1101,19 +1101,19 @@
       "question": "Atypical pneumonia in a parrot owner with splenomegaly suggests:",
       "options": [
         "Coxiella burnetii",
-        "Legionella pneumophila",
         "Mycoplasma pneumoniae",
-        "Chlamydia psittaci"
+        "Chlamydia psittaci",
+        "Legionella pneumophila"
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "Psittacosis follows exposure to infected birds."
     },
     {
       "question": "Fever, headache and rash on wrists/ankles including palms/soles after tick bite: treat immediately with doxycycline for:",
       "options": [
         "Rocky Mountain spotted fever",
-        "Epidemic typhus",
         "Lyme disease",
+        "Epidemic typhus",
         "Q fever"
       ],
       "answer": 0,
@@ -1122,10 +1122,10 @@
     {
       "question": "Louse-borne fever with rash spreading from trunk to limbs, sparing palms/soles, in crowded conditions:",
       "options": [
-        "Rocky Mountain spotted fever",
+        "Scrub typhus",
         "Epidemic typhus from Rickettsia prowazekii",
-        "Murine typhus from fleas only",
-        "Scrub typhus"
+        "Rocky Mountain spotted fever",
+        "Murine typhus from fleas only"
       ],
       "answer": 1,
       "explanation": "R. prowazekii is transmitted by body lice in epidemics."
@@ -1133,10 +1133,10 @@
     {
       "question": "Fever, pneumonia and hepatitis after assisting goat births, with no rash, suggests:",
       "options": [
-        "Psittacosis",
+        "Leptospirosis",
         "Brucellosis only",
         "Q fever from Coxiella burnetii",
-        "Leptospirosis"
+        "Psittacosis"
       ],
       "answer": 2,
       "explanation": "Coxiella from parturient animals causes Q fever without rash."
@@ -1144,21 +1144,21 @@
     {
       "question": "A painless indurated genital chancre with non-tender nodes is:",
       "options": [
+        "Primary syphilis",
         "Chancroid",
         "LGV",
-        "Genital herpes",
-        "Primary syphilis"
+        "Genital herpes"
       ],
-      "answer": 3,
+      "answer": 0,
       "explanation": "Treponema pallidum causes a painless chancre in primary syphilis."
     },
     {
       "question": "Rash including palms/soles, condyloma lata and mucous patches indicate:",
       "options": [
         "Secondary syphilis",
+        "Scarlet fever",
         "Primary syphilis",
-        "Tertiary syphilis",
-        "Scarlet fever"
+        "Tertiary syphilis"
       ],
       "answer": 0,
       "explanation": "Disseminated secondary syphilis characteristically involves palms and soles."
@@ -1166,30 +1166,30 @@
     {
       "question": "Aortitis, tabes dorsalis and gummas are features of:",
       "options": [
-        "Secondary syphilis",
-        "Tertiary syphilis",
         "Congenital syphilis only",
-        "Neurosyphilis is impossible late"
+        "Neurosyphilis is impossible late",
+        "Tertiary syphilis",
+        "Secondary syphilis"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Late syphilis damages aorta, CNS and forms gummatous granulomas."
     },
     {
       "question": "Notched Hutchinson incisors, saddle nose and saber shins indicate:",
       "options": [
-        "Congenital rubella",
         "Fetal alcohol syndrome",
         "Congenital syphilis",
+        "Congenital rubella",
         "Cretinism"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "These stigmata follow in-utero Treponema pallidum infection."
     },
     {
       "question": "Expanding bull's-eye rash after Ixodes tick bite is:",
       "options": [
-        "Erythema marginatum",
         "Erythema multiforme",
+        "Erythema marginatum",
         "Cellulitis",
         "Erythema migrans of Lyme disease"
       ],
@@ -1199,56 +1199,56 @@
     {
       "question": "Facial nerve palsy, AV block and later chronic knee arthritis after tick exposure suggest:",
       "options": [
-        "Disseminated/late Lyme disease",
-        "Rheumatic fever",
         "Reactive arthritis",
-        "Rocky Mountain spotted fever"
+        "Disseminated/late Lyme disease",
+        "Rocky Mountain spotted fever",
+        "Rheumatic fever"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "Lyme disease affects nerves, heart conduction and joints."
     },
     {
       "question": "Repeated fever spikes as spirochaetes change surface antigens cause:",
       "options": [
-        "Malaria",
         "Relapsing fever from Borrelia species",
+        "Malaria",
         "Typhoid fever",
         "Brucellosis"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Antigenic variation lets Borrelia evade each antibody response."
     },
     {
       "question": "Jaundice, renal failure, conjunctival suffusion and calf pain after swimming in rat-urine-contaminated water:",
       "options": [
-        "Hepatitis A",
-        "Yellow fever",
         "Weil disease from Leptospira interrogans",
-        "Q fever"
+        "Q fever",
+        "Hepatitis A",
+        "Yellow fever"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "Severe leptospirosis combines hepatic, renal and haemorrhagic features."
     },
     {
       "question": "Regional lymphadenopathy after a cat scratch, with bacillary angiomatosis risk in HIV, is due to:",
       "options": [
-        "Pasteurella multocida",
-        "Francisella tularensis",
         "Yersinia pestis",
-        "Bartonella henselae"
+        "Bartonella henselae",
+        "Pasteurella multocida",
+        "Francisella tularensis"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "B. henselae causes cat-scratch disease."
     },
     {
       "question": "A subpleural granuloma with hilar lymphadenopathy after first TB exposure is:",
       "options": [
-        "Ghon complex",
+        "Cavitary reactivation",
         "Ranke complex is calcified Ghon",
         "Miliary pattern",
-        "Cavitary reactivation"
+        "Ghon complex"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Primary TB forms a Ghon focus plus draining nodes."
     },
     {
@@ -1276,34 +1276,34 @@
     {
       "question": "Multiple hypopigmented anaesthetic skin plaques with few bacilli and strong cell-mediated immunity indicate:",
       "options": [
+        "Tuberculoid leprosy",
         "Lepromatous leprosy",
-        "Cutaneous TB",
         "Sarcoidosis",
-        "Tuberculoid leprosy"
+        "Cutaneous TB"
       ],
-      "answer": 3,
+      "answer": 0,
       "explanation": "Tuberculoid leprosy is paucibacillary with nerve damage and anaesthesia."
     },
     {
       "question": "Leonine facies, diffuse skin infiltration and many acid-fast bacilli indicate:",
       "options": [
-        "Lepromatous leprosy",
         "Tuberculoid leprosy",
-        "Borderline leprosy only",
-        "Leishmaniasis"
+        "Lepromatous leprosy",
+        "Leishmaniasis",
+        "Borderline leprosy only"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "Lepromatous disease reflects weak CMI and high bacillary load."
     },
     {
       "question": "Fever, diarrhoea and anaemia with CD4 count 30 and acid-fast bacilli in blood suggest:",
       "options": [
-        "M. tuberculosis only",
         "Disseminated Mycobacterium avium complex",
+        "Nocardia",
         "M. leprae",
-        "Nocardia"
+        "M. tuberculosis only"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "MAC disseminates in advanced HIV when CD4 is under 50."
     },
     {
@@ -1311,18 +1311,18 @@
       "options": [
         "Actinomyces israelii",
         "Aspergillus fumigatus",
-        "Nocardia species",
-        "Mucor species"
+        "Mucor species",
+        "Nocardia species"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "Nocardia is aerobic and weakly acid-fast, unlike anaerobic Actinomyces."
     },
     {
       "question": "Woody jaw swelling with sinus tracts draining sulphur granules after dental extraction:",
       "options": [
+        "Mycobacterium tuberculosis",
         "Nocardia asteroides",
         "Staphylococcus aureus",
-        "Mycobacterium tuberculosis",
         "Actinomyces israelii"
       ],
       "answer": 3,
@@ -1332,9 +1332,9 @@
       "question": "Lockjaw, risus sardonicus and opisthotonos after a puncture wound result from toxin blocking:",
       "options": [
         "Glycine and GABA release from inhibitory interneurons",
+        "Gs protein",
         "Acetylcholine release at neuromuscular junction",
-        "Elongation factor-2",
-        "Gs protein"
+        "Elongation factor-2"
       ],
       "answer": 0,
       "explanation": "Tetanospasmin blocks inhibitory neurotransmitters, causing spastic paralysis."
@@ -1342,119 +1342,119 @@
     {
       "question": "Descending flaccid paralysis with diplopia and dysphagia after home-canned food results from toxin blocking:",
       "options": [
+        "Protein synthesis",
         "Glycine release",
         "Acetylcholine release at cholinergic terminals",
-        "Protein synthesis",
         "Adenylate cyclase"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Botulinum toxin cleaves SNARE proteins, preventing ACh release."
     },
     {
       "question": "A floppy constipated infant fed honey likely has:",
       "options": [
-        "Tetanus",
-        "Spinal muscular atrophy only",
         "Infant botulism from intestinal colonization",
-        "Hypothyroidism"
+        "Hypothyroidism",
+        "Tetanus",
+        "Spinal muscular atrophy only"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "Spores in honey germinate in the infant gut and produce toxin."
     },
     {
       "question": "Watery diarrhoea and pseudomembranes after clindamycin therapy indicate:",
       "options": [
-        "Shigellosis",
+        "Clostridioides difficile colitis",
         "Ischaemic colitis",
         "Ulcerative colitis",
-        "Clostridioides difficile colitis"
+        "Shigellosis"
       ],
-      "answer": 3,
+      "answer": 0,
       "explanation": "Toxins A and B cause pseudomembranous colitis after antibiotics."
     },
     {
       "question": "Crepitus, bronze skin and shock after a crush wound, with double-zone haemolysis, indicate:",
       "options": [
-        "Clostridium perfringens gas gangrene",
         "Streptococcal necrotizing fasciitis only",
         "Pseudomonas ecthyma",
-        "Bacillus anthracis"
+        "Bacillus anthracis",
+        "Clostridium perfringens gas gangrene"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Alpha toxin lecithinase causes myonecrosis and gas formation."
     },
     {
       "question": "A painless black eschar with marked oedema in a wool sorter indicates:",
       "options": [
         "Cutaneous leishmaniasis",
-        "Cutaneous anthrax",
         "Spider bite",
+        "Cutaneous anthrax",
         "Ecthyma gangrenosum"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Bacillus anthracis toxins cause oedema and a painless eschar."
     },
     {
       "question": "Widened mediastinum and haemorrhagic mediastinitis after inhaling spores indicate:",
       "options": [
-        "Invasive aspergillosis",
         "Miliary TB",
         "Inhalational anthrax",
-        "Sarcoidosis"
+        "Sarcoidosis",
+        "Invasive aspergillosis"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "Anthrax spores germinate in mediastinal nodes causing haemorrhagic mediastinitis."
     },
     {
       "question": "Vomiting 2 hours after reheated fried rice is classic for:",
       "options": [
         "Staphylococcus aureus only",
-        "Clostridium perfringens diarrhoea",
+        "Bacillus cereus emetic toxin (cereulide)",
         "Salmonella",
-        "Bacillus cereus emetic toxin (cereulide)"
+        "Clostridium perfringens diarrhoea"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "Heat-stable cereulide in reheated rice causes rapid vomiting."
     },
     {
       "question": "Meningitis in a pregnant woman after unpasteurized cheese, Gram-positive rods with tumbling motility:",
       "options": [
-        "Listeria monocytogenes",
         "Streptococcus agalactiae",
-        "E. coli K1",
-        "Neisseria meningitidis"
+        "Listeria monocytogenes",
+        "Neisseria meningitidis",
+        "E. coli K1"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "Listeria grows in the cold and threatens pregnancy and neonates."
     },
     {
       "question": "Grey pseudomembrane, bull neck and later myocarditis; toxin ADP-ribosylates EF-2:",
       "options": [
-        "Streptococcus pyogenes",
         "Corynebacterium diphtheriae",
-        "Haemophilus influenzae",
-        "Bordetella pertussis"
+        "Bordetella pertussis",
+        "Streptococcus pyogenes",
+        "Haemophilus influenzae"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Diphtheria toxin halts protein synthesis via EF-2 modification."
     },
     {
       "question": "Intra-abdominal abscess after bowel perforation with anaerobic Gram-negative rods; best anaerobic cover:",
       "options": [
         "Vancomycin",
-        "Gentamicin alone",
         "Metronidazole for Bacteroides fragilis",
+        "Gentamicin alone",
         "Ciprofloxacin alone"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "B. fragilis is a key anaerobe; metronidazole is bactericidal for anaerobes."
     },
     {
       "question": "Septic internal jugular thrombophlebitis with lung abscesses after pharyngitis is:",
       "options": [
-        "Ludwig angina",
         "Peritonsillar abscess",
         "Mediastinitis",
+        "Ludwig angina",
         "Lemierre syndrome from Fusobacterium necrophorum"
       ],
       "answer": 3,
@@ -1464,8 +1464,8 @@
       "question": "Undulant fever, sacroiliitis and sweats after unpasteurized goat milk suggest:",
       "options": [
         "Brucellosis",
-        "Q fever",
         "Typhoid fever",
+        "Q fever",
         "Tularaemia"
       ],
       "answer": 0,
@@ -1474,34 +1474,34 @@
     {
       "question": "Skin ulcer with tender nodes and fever after handling rabbits or tick bite suggests:",
       "options": [
-        "Plague",
-        "Tularaemia from Francisella tularensis",
         "Cat-scratch disease",
-        "Anthrax"
+        "Anthrax",
+        "Tularaemia from Francisella tularensis",
+        "Plague"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Francisella causes ulceroglandular tularaemia."
     },
     {
       "question": "Nephrotoxicity and irreversible ototoxicity with 30S binding and oxygen-dependent uptake describe:",
       "options": [
-        "Macrolides",
+        "Beta-lactams",
         "Tetracyclines",
-        "Aminoglycosides such as gentamicin",
-        "Beta-lactams"
+        "Macrolides",
+        "Aminoglycosides such as gentamicin"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "Aminoglycosides cause misreading at 30S and require oxygen for uptake, so they fail against anaerobes."
     },
     {
       "question": "Rapid cellulitis within 12 hours of a cat bite is most likely due to:",
       "options": [
         "Staphylococcus aureus only",
-        "Bartonella henselae",
         "Capnocytophaga canimorsus",
-        "Pasteurella multocida"
+        "Pasteurella multocida",
+        "Bartonella henselae"
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "Pasteurella from cat mouths causes fast-progressing bite cellulitis."
     }
   ]

@@ -407,23 +407,23 @@
     {
       "question": "Slow waves in GI smooth muscle originate from which cells?",
       "options": [
-        "Interstitial cells of Cajal",
+        "Goblet cells",
         "Enterochromaffin cells",
         "Parietal cells",
-        "Goblet cells"
+        "Interstitial cells of Cajal"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Interstitial cells of Cajal are pacemaker cells that generate slow waves."
     },
     {
       "question": "Peristalsis is best described as:",
       "options": [
-        "Simultaneous contraction of a whole segment",
         "Contraction behind and relaxation ahead of a bolus",
-        "Relaxation behind and contraction ahead of a bolus",
-        "Random mixing contractions only"
+        "Random mixing contractions only",
+        "Simultaneous contraction of a whole segment",
+        "Relaxation behind and contraction ahead of a bolus"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "This pattern propels contents in the aboral direction."
     },
     {
@@ -431,18 +431,18 @@
       "options": [
         "Rapidly propel chyme to the colon",
         "Empty the stomach",
-        "Mix chyme and expose it to mucosa",
-        "Initiate defecation"
+        "Initiate defecation",
+        "Mix chyme and expose it to mucosa"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "Segmentation mixes contents with little net movement."
     },
     {
       "question": "The myenteric plexus is located between:",
       "options": [
-        "Mucosa and submucosa",
-        "Serosa and longitudinal muscle",
         "Muscularis mucosae and submucosa",
+        "Serosa and longitudinal muscle",
+        "Mucosa and submucosa",
         "Circular and longitudinal muscle layers"
       ],
       "answer": 3,
@@ -451,32 +451,32 @@
     {
       "question": "The migrating motor complex is stimulated mainly by:",
       "options": [
+        "Gastrin",
         "Motilin",
         "Secretin",
-        "Somatostatin",
-        "Gastrin"
+        "Somatostatin"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "Motilin initiates fasting migrating motor complexes."
     },
     {
       "question": "Receptive relaxation of the stomach is mediated mainly by:",
       "options": [
         "Sympathetic splanchnic nerves",
-        "Vagus nerve",
         "Enteric serotonin alone",
+        "Vagus nerve",
         "Gastrin"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Vagal reflexes relax the proximal stomach as food arrives."
     },
     {
       "question": "Lower esophageal sphincter relaxation during swallowing is mediated by:",
       "options": [
         "Acetylcholine only",
-        "Gastrin",
+        "Histamine",
         "Nitric oxide and VIP",
-        "Histamine"
+        "Gastrin"
       ],
       "answer": 2,
       "explanation": "Inhibitory neurons release NO and VIP to relax the sphincter."
@@ -484,20 +484,20 @@
     {
       "question": "Mass movements in the colon are most often triggered by:",
       "options": [
-        "Fasting motilin peaks",
         "Secretin release",
         "Bile salt absorption",
-        "Gastrocolic reflex after meals"
+        "Gastrocolic reflex after meals",
+        "Fasting motilin peaks"
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "Gastric distension increases colonic motility after eating."
     },
     {
       "question": "Gastric emptying is slowed most by:",
       "options": [
         "Fat in the duodenum via CCK",
-        "Water in the stomach",
         "Gastrin release",
+        "Water in the stomach",
         "Vagal stimulation"
       ],
       "answer": 0,
@@ -506,31 +506,31 @@
     {
       "question": "Parietal cells secrete:",
       "options": [
-        "Pepsinogen and mucus",
         "HCl and intrinsic factor",
+        "Bicarbonate and lipase",
         "Gastrin and somatostatin",
-        "Bicarbonate and lipase"
+        "Pepsinogen and mucus"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Parietal cells produce acid and intrinsic factor."
     },
     {
       "question": "The gastric proton pump exchanges:",
       "options": [
-        "Na+ out for K+ in",
         "H+ in for Na+ out",
         "H+ out for K+ in",
-        "Cl- out for HCO3- in"
+        "Cl- out for HCO3- in",
+        "Na+ out for K+ in"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "The H+/K+-ATPase secretes H+ into the lumen in exchange for K+."
     },
     {
       "question": "Histamine stimulates acid secretion via which receptor?",
       "options": [
-        "H1 receptor",
-        "M3 receptor",
         "CCK-B receptor",
+        "M3 receptor",
+        "H1 receptor",
         "H2 receptor"
       ],
       "answer": 3,
@@ -539,53 +539,53 @@
     {
       "question": "Gastrin is secreted by:",
       "options": [
-        "Antral G cells",
         "Chief cells",
-        "D cells",
-        "S cells"
+        "S cells",
+        "Antral G cells",
+        "D cells"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "G cells release gastrin in response to peptides and distension."
     },
     {
       "question": "Somatostatin from D cells:",
       "options": [
-        "Stimulates parietal cells directly",
         "Inhibits gastrin and acid secretion",
+        "Stimulates parietal cells directly",
         "Activates pepsinogen",
         "Contracts the gallbladder"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Somatostatin is a broad inhibitory GI hormone."
     },
     {
       "question": "Pepsinogen is activated by:",
       "options": [
-        "Enteropeptidase",
-        "Bile salts",
+        "Pancreatic bicarbonate",
         "Gastric acid",
-        "Pancreatic bicarbonate"
+        "Enteropeptidase",
+        "Bile salts"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "Low pH converts pepsinogen to active pepsin."
     },
     {
       "question": "Chief cells secrete:",
       "options": [
+        "Pepsinogen",
         "Intrinsic factor",
         "Gastrin",
-        "Mucus only",
-        "Pepsinogen"
+        "Mucus only"
       ],
-      "answer": 3,
+      "answer": 0,
       "explanation": "Chief cells release pepsinogen for protein digestion."
     },
     {
       "question": "Prostaglandins protect gastric mucosa mainly by:",
       "options": [
         "Maintaining mucosal blood flow and mucus/bicarbonate secretion",
-        "Increasing acid secretion",
         "Inhibiting epithelial renewal",
+        "Increasing acid secretion",
         "Blocking histamine receptors"
       ],
       "answer": 0,
@@ -594,10 +594,10 @@
     {
       "question": "The cephalic phase of gastric secretion is mediated by:",
       "options": [
-        "Secretin",
-        "Vagus nerve",
         "CCK",
-        "Motilin"
+        "Vagus nerve",
+        "Motilin",
+        "Secretin"
       ],
       "answer": 1,
       "explanation": "Sight, smell, and thought of food act via vagal pathways."
@@ -605,19 +605,19 @@
     {
       "question": "Low antral pH inhibits gastrin release mainly via:",
       "options": [
+        "Ghrelin from P/D1 cells",
         "Secretin from S cells",
         "CCK from I cells",
-        "Somatostatin from D cells",
-        "Ghrelin from P/D1 cells"
+        "Somatostatin from D cells"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "Acid stimulates somatostatin, which suppresses G cells."
     },
     {
       "question": "Pancreatic acinar cells primarily secrete:",
       "options": [
-        "Bicarbonate-rich fluid only",
         "Bile salts",
+        "Bicarbonate-rich fluid only",
         "Insulin",
         "Digestive enzymes"
       ],
@@ -628,8 +628,8 @@
       "question": "Trypsinogen is activated in the duodenum by:",
       "options": [
         "Enteropeptidase",
-        "Pepsin",
         "Gastric acid",
+        "Pepsin",
         "Lipase"
       ],
       "answer": 0,
@@ -639,74 +639,74 @@
       "question": "Trypsin then activates:",
       "options": [
         "Pepsinogen in stomach",
+        "Intrinsic factor",
         "Other pancreatic zymogens",
-        "Bile acids",
-        "Intrinsic factor"
+        "Bile acids"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Trypsin activates chymotrypsinogen, proelastase, and procarboxypeptidases."
     },
     {
       "question": "Pancreatic lipase requires which cofactor at the fat-water interface?",
       "options": [
-        "Enteropeptidase",
-        "Intrinsic factor",
         "Colipase",
-        "Calbindin"
+        "Intrinsic factor",
+        "Calbindin",
+        "Enteropeptidase"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "Colipase anchors lipase to lipid droplets despite bile salts."
     },
     {
       "question": "Secretin mainly stimulates pancreatic secretion of:",
       "options": [
-        "Trypsinogen",
+        "Bicarbonate",
         "Lipase",
-        "Amylase",
-        "Bicarbonate"
+        "Trypsinogen",
+        "Amylase"
       ],
-      "answer": 3,
+      "answer": 0,
       "explanation": "Secretin acts on ductal cells to produce alkaline fluid."
     },
     {
       "question": "CCK mainly stimulates pancreatic secretion of:",
       "options": [
-        "Enzymes",
-        "Bicarbonate only",
         "Bile salts",
-        "Mucus"
+        "Enzymes",
+        "Mucus",
+        "Bicarbonate only"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "CCK acts on acinar cells to release enzyme-rich secretion."
     },
     {
       "question": "Pancreatic amylase breaks starch into:",
       "options": [
-        "Glucose only",
-        "Maltose, maltotriose, and limit dextrins",
         "Fatty acids",
-        "Amino acids"
+        "Glucose only",
+        "Amino acids",
+        "Maltose, maltotriose, and limit dextrins"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Brush-border enzymes complete carbohydrate digestion to monosaccharides."
     },
     {
       "question": "Premature activation of trypsin within the pancreas can cause:",
       "options": [
-        "Increased bicarbonate secretion",
         "Gallbladder contraction",
-        "Acute pancreatitis by autodigestion",
-        "B12 malabsorption"
+        "Increased bicarbonate secretion",
+        "B12 malabsorption",
+        "Acute pancreatitis by autodigestion"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "Intrapancreatic enzyme activation injures pancreatic tissue."
     },
     {
       "question": "Bile salts are synthesized in hepatocytes from:",
       "options": [
         "Bilirubin",
-        "Glucose",
         "Amino acids",
+        "Glucose",
         "Cholesterol"
       ],
       "answer": 3,
@@ -715,54 +715,54 @@
     {
       "question": "Micelles are important because they:",
       "options": [
-        "Carry fatty acids and monoglycerides to enterocytes",
-        "Digest triglycerides directly",
         "Activate trypsinogen",
-        "Absorb B12"
+        "Digest triglycerides directly",
+        "Absorb B12",
+        "Carry fatty acids and monoglycerides to enterocytes"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Micelles solubilize lipid digestion products in aqueous chyme."
     },
     {
       "question": "Most bile salts are reabsorbed in the:",
       "options": [
-        "Duodenum",
         "Terminal ileum",
+        "Duodenum",
         "Jejunum only",
         "Colon"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Ileal bile-acid transporters enable enterohepatic recycling."
     },
     {
       "question": "Chylomicrons enter which vessels first after leaving enterocytes?",
       "options": [
-        "Portal venules",
-        "Hepatic artery branches",
         "Lacteals (lymphatics)",
-        "Bile canaliculi"
+        "Bile canaliculi",
+        "Portal venules",
+        "Hepatic artery branches"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "Large chylomicrons enter lymph and reach blood via the thoracic duct."
     },
     {
       "question": "Lipoprotein lipase is located mainly on:",
       "options": [
-        "Enterocyte brush border",
-        "Hepatocyte canaliculi",
         "Pancreatic duct cells",
-        "Capillary endothelium in muscle and adipose tissue"
+        "Hepatocyte canaliculi",
+        "Capillary endothelium in muscle and adipose tissue",
+        "Enterocyte brush border"
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "It hydrolyzes triglycerides in chylomicrons and VLDL."
     },
     {
       "question": "Gallbladder contraction is stimulated by:",
       "options": [
         "CCK",
-        "Secretin",
         "Gastrin",
-        "Motilin"
+        "Motilin",
+        "Secretin"
       ],
       "answer": 0,
       "explanation": "CCK contracts the gallbladder and relaxes the sphincter of Oddi."
@@ -770,12 +770,12 @@
     {
       "question": "Loss of bile salts most directly causes malabsorption of:",
       "options": [
-        "Glucose",
         "Fats and fat-soluble vitamins",
-        "Amino acids",
-        "Vitamin B12 only"
+        "Glucose",
+        "Vitamin B12 only",
+        "Amino acids"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Without micelles, lipid absorption and vitamins A, D, E, K suffer."
     },
     {
@@ -793,20 +793,20 @@
       "question": "Glucose enters enterocytes apically via:",
       "options": [
         "GLUT5",
+        "SGLT1 Na+-glucose cotransport",
         "PEPT1",
-        "DMT1",
-        "SGLT1 Na+-glucose cotransport"
+        "DMT1"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "SGLT1 uses the Na+ gradient for secondary active transport."
     },
     {
       "question": "Glucose exits enterocytes basolaterally via:",
       "options": [
         "GLUT2",
+        "CFTR",
         "SGLT1",
-        "GLUT5",
-        "CFTR"
+        "GLUT5"
       ],
       "answer": 0,
       "explanation": "GLUT2 mediates facilitative exit into portal blood."
@@ -814,21 +814,21 @@
     {
       "question": "Fructose is absorbed apically via:",
       "options": [
-        "SGLT1",
         "GLUT5",
-        "PEPT1",
-        "TRPV6"
+        "SGLT1",
+        "TRPV6",
+        "PEPT1"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Fructose uses facilitated diffusion through GLUT5."
     },
     {
       "question": "Dipeptides enter enterocytes via:",
       "options": [
         "SGLT1",
-        "DMT1",
+        "Ferroportin",
         "PEPT1 H+-coupled transport",
-        "Ferroportin"
+        "DMT1"
       ],
       "answer": 2,
       "explanation": "PEPT1 transports di- and tripeptides with protons."
@@ -836,45 +836,45 @@
     {
       "question": "Vitamin B12 absorption requires:",
       "options": [
-        "Bile salts and jejunum",
-        "Pepsin and duodenum",
+        "Intrinsic factor and terminal ileum receptors",
         "Calcitriol and colon",
-        "Intrinsic factor and terminal ileum receptors"
+        "Pepsin and duodenum",
+        "Bile salts and jejunum"
       ],
-      "answer": 3,
+      "answer": 0,
       "explanation": "The intrinsic factor-B12 complex is taken up in the terminal ileum."
     },
     {
       "question": "Apical iron uptake in enterocytes occurs via:",
       "options": [
-        "DMT1",
         "Ferroportin",
+        "DMT1",
         "TRPV6",
         "PEPT1"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "DMT1 transports Fe2+ into the enterocyte."
     },
     {
       "question": "Iron exits enterocytes into blood via:",
       "options": [
+        "Transferrin receptor",
         "DMT1",
-        "Ferroportin",
         "Hephaestin alone",
-        "Transferrin receptor"
+        "Ferroportin"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Ferroportin is the basolateral iron exporter regulated by hepcidin."
     },
     {
       "question": "Hepcidin reduces plasma iron by:",
       "options": [
+        "Blocking transferrin synthesis",
         "Increasing DMT1",
         "Stimulating erythropoietin",
-        "Degrading ferroportin",
-        "Blocking transferrin synthesis"
+        "Degrading ferroportin"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "Hepcidin binding causes ferroportin internalization and degradation."
     },
     {
@@ -891,12 +891,12 @@
     {
       "question": "Apical calcium entry in enterocytes occurs mainly via:",
       "options": [
-        "TRPV6",
-        "DMT1",
         "SGLT1",
-        "CFTR"
+        "TRPV6",
+        "CFTR",
+        "DMT1"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "TRPV6 is the apical calcium channel in duodenum."
     },
     {
@@ -913,12 +913,12 @@
     {
       "question": "Lactose intolerance causes diarrhea mainly because lactose:",
       "options": [
-        "Blocks SGLT1",
         "Inhibits bile salts",
-        "Retains water osmotically in the lumen",
-        "Destroys villi"
+        "Blocks SGLT1",
+        "Destroys villi",
+        "Retains water osmotically in the lumen"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "Undigested lactose creates an osmotic load and is fermented by bacteria."
     },
     {
@@ -926,129 +926,129 @@
       "options": [
         "Simple diffusion through lipid",
         "Endocytosis of whole proteins",
-        "GLUT2 transport",
-        "Na+-dependent cotransport"
+        "Na+-dependent cotransport",
+        "GLUT2 transport"
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "Multiple Na+-coupled transporters absorb amino acids."
     },
     {
       "question": "Fat-soluble vitamins are absorbed with:",
       "options": [
-        "Dietary lipids in micelles and chylomicrons",
-        "Glucose via SGLT1",
         "B12 via intrinsic factor",
-        "Iron via DMT1"
+        "Dietary lipids in micelles and chylomicrons",
+        "Iron via DMT1",
+        "Glucose via SGLT1"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "Vitamins A, D, E, and K follow fat absorption pathways."
     },
     {
       "question": "Gastrin release is inhibited by:",
       "options": [
-        "Peptides in antrum",
         "Low antral pH",
         "Antral distension",
-        "Vagal GRP"
+        "Vagal GRP",
+        "Peptides in antrum"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Acid feedback suppresses gastrin via somatostatin."
     },
     {
       "question": "Secretin is released by S cells in response to:",
       "options": [
-        "Fat in the duodenum",
-        "Glucose in the jejunum",
         "Acid in the duodenum",
-        "Distension of the stomach"
+        "Glucose in the jejunum",
+        "Distension of the stomach",
+        "Fat in the duodenum"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "Duodenal acidification triggers secretin release."
     },
     {
       "question": "Secretin's main pancreatic action is to increase:",
       "options": [
-        "Enzyme secretion",
-        "Insulin secretion",
         "Glucagon secretion",
-        "Bicarbonate secretion"
+        "Bicarbonate secretion",
+        "Enzyme secretion",
+        "Insulin secretion"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "Secretin produces alkaline pancreatic fluid."
     },
     {
       "question": "CCK is released by I cells in response to:",
       "options": [
-        "Fatty acids and amino acids",
         "Acid only",
-        "Glucose only",
-        "Bile salts only"
+        "Bile salts only",
+        "Fatty acids and amino acids",
+        "Glucose only"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Lipid and protein digestion products stimulate CCK."
     },
     {
       "question": "CCK slows gastric emptying and stimulates:",
       "options": [
         "Gastric acid secretion",
-        "Gallbladder contraction",
+        "Colonic mass movement",
         "Motilin release",
-        "Colonic mass movement"
+        "Gallbladder contraction"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "CCK coordinates fat digestion in the duodenum."
     },
     {
       "question": "Ghrelin is secreted mainly by the:",
       "options": [
-        "Duodenum and inhibits appetite",
-        "Pancreas and lowers glucose",
         "Empty stomach and stimulates appetite",
-        "Colon and stimulates motility"
+        "Colon and stimulates motility",
+        "Pancreas and lowers glucose",
+        "Duodenum and inhibits appetite"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "Ghrelin rises before meals and promotes hunger."
     },
     {
       "question": "Motilin peaks during:",
       "options": [
-        "Meals, stimulating acid",
-        "Sleep only, inhibiting motility",
         "Exercise, stimulating bile flow",
-        "Fasting, initiating migrating motor complexes"
+        "Meals, stimulating acid",
+        "Fasting, initiating migrating motor complexes",
+        "Sleep only, inhibiting motility"
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "Motilin drives interdigestive motility."
     },
     {
       "question": "Somatostatin generally:",
       "options": [
-        "Inhibits GI hormone release and secretion",
-        "Stimulates acid and enzymes",
         "Contracts gallbladder",
-        "Increases appetite"
+        "Increases appetite",
+        "Stimulates acid and enzymes",
+        "Inhibits GI hormone release and secretion"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Somatostatin is broadly inhibitory in the GI tract."
     },
     {
       "question": "GIP (glucose-dependent insulinotropic polypeptide) mainly:",
       "options": [
-        "Stimulates gastric acid",
-        "Enhances insulin release after oral glucose",
+        "Inhibits pancreatic bicarbonate",
         "Contracts gallbladder",
-        "Inhibits pancreatic bicarbonate"
+        "Stimulates gastric acid",
+        "Enhances insulin release after oral glucose"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "GIP is an incretin from duodenal K cells."
     },
     {
       "question": "GLP-1 mainly:",
       "options": [
-        "Stimulates glucagon at high glucose",
+        "Causes gallbladder contraction",
         "Increases gastric acid",
         "Enhances glucose-dependent insulin secretion and slows gastric emptying",
-        "Causes gallbladder contraction"
+        "Stimulates glucagon at high glucose"
       ],
       "answer": 2,
       "explanation": "GLP-1 is an incretin from intestinal L cells."
@@ -1056,21 +1056,21 @@
     {
       "question": "The liver synthesizes all of the following EXCEPT:",
       "options": [
-        "Albumin",
-        "Fibrinogen",
         "Transferrin",
-        "Insulin"
+        "Insulin",
+        "Albumin",
+        "Fibrinogen"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "Insulin is made by pancreatic beta cells, not hepatocytes."
     },
     {
       "question": "Ammonia is detoxified in the liver by conversion to:",
       "options": [
         "Urea",
-        "Uric acid",
+        "Bilirubin",
         "Creatinine",
-        "Bilirubin"
+        "Uric acid"
       ],
       "answer": 0,
       "explanation": "The urea cycle produces urea for renal excretion."
@@ -1080,8 +1080,8 @@
       "options": [
         "Bile duct epithelial cells",
         "Liver resident macrophages",
-        "Fat-storing cells only",
-        "Endothelial cells"
+        "Endothelial cells",
+        "Fat-storing cells only"
       ],
       "answer": 1,
       "explanation": "Kupffer cells phagocytose particles in sinusoids."
@@ -1089,31 +1089,31 @@
     {
       "question": "Bilirubin conjugation requires which enzyme?",
       "options": [
-        "Heme oxygenase",
+        "Enteropeptidase",
         "Biliverdin reductase",
-        "UGT1A1",
-        "Enteropeptidase"
+        "Heme oxygenase",
+        "UGT1A1"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "UGT1A1 glucuronidates bilirubin in hepatocytes."
     },
     {
       "question": "During fasting, the liver maintains blood glucose by:",
       "options": [
-        "Glycogenesis and lipogenesis only",
-        "Insulin secretion",
         "Bile production",
-        "Glycogenolysis and gluconeogenesis"
+        "Glycogenolysis and gluconeogenesis",
+        "Insulin secretion",
+        "Glycogenesis and lipogenesis only"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "Glucagon promotes hepatic glucose output."
     },
     {
       "question": "The portal triad contains branches of portal vein, hepatic artery, and:",
       "options": [
         "Bile ductule",
-        "Central vein",
         "Hepatic vein",
+        "Central vein",
         "Lymphatic only"
       ],
       "answer": 0,
@@ -1122,10 +1122,10 @@
     {
       "question": "Hepatic stellate cells store mainly:",
       "options": [
-        "Glycogen",
+        "Bile salts",
         "Vitamin A",
-        "Iron as ferritin only",
-        "Bile salts"
+        "Glycogen",
+        "Iron as ferritin only"
       ],
       "answer": 1,
       "explanation": "Stellate (Ito) cells store retinoids and can produce collagen in fibrosis."
@@ -1134,9 +1134,9 @@
       "question": "Simple diffusion across a membrane is fastest for:",
       "options": [
         "Large charged proteins",
-        "Na+ ions",
+        "Glucose",
         "Small nonpolar molecules",
-        "Glucose"
+        "Na+ ions"
       ],
       "answer": 2,
       "explanation": "Lipid-soluble molecules cross the bilayer readily."
@@ -1144,43 +1144,43 @@
     {
       "question": "Facilitated diffusion differs from simple diffusion because it:",
       "options": [
-        "Requires ATP",
         "Moves against a gradient",
+        "Requires a channel or carrier protein",
         "Only transports water",
-        "Requires a channel or carrier protein"
+        "Requires ATP"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "Both are passive, but facilitated diffusion is protein-mediated."
     },
     {
       "question": "The Na+/K+-ATPase pumps:",
       "options": [
+        "1 Na+ out and 1 K+ in per ATP",
         "3 Na+ out and 2 K+ in per ATP",
         "2 Na+ out and 3 K+ in per ATP",
-        "3 K+ out and 2 Na+ in per ATP",
-        "1 Na+ out and 1 K+ in per ATP"
+        "3 K+ out and 2 Na+ in per ATP"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "This stoichiometry makes the pump electrogenic."
     },
     {
       "question": "Secondary active transport is driven by:",
       "options": [
-        "Direct ATP hydrolysis by the transporter",
-        "An ion gradient created by a primary pump",
         "Osmosis",
-        "Membrane fusion"
+        "Direct ATP hydrolysis by the transporter",
+        "Membrane fusion",
+        "An ion gradient created by a primary pump"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "SGLT1 uses the Na+ gradient as an example."
     },
     {
       "question": "A cell placed in a hypertonic solution will:",
       "options": [
-        "Swell as water enters",
+        "Lyse immediately",
         "Remain unchanged always",
         "Shrink as water leaves",
-        "Lyse immediately"
+        "Swell as water enters"
       ],
       "answer": 2,
       "explanation": "Water moves toward higher effective solute concentration outside."
@@ -1188,23 +1188,23 @@
     {
       "question": "Aquaporins facilitate movement of:",
       "options": [
-        "Na+",
-        "Glucose",
         "Amino acids",
-        "Water"
+        "Na+",
+        "Water",
+        "Glucose"
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "Aquaporins are water channels."
     },
     {
       "question": "An antiporter moves solutes:",
       "options": [
-        "In opposite directions",
         "In the same direction",
-        "Only by diffusion",
-        "Only with ATP binding"
+        "Only with ATP binding",
+        "In opposite directions",
+        "Only by diffusion"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "The Na+/Ca2+ exchanger is an antiporter example."
     },
     {
@@ -1212,8 +1212,8 @@
       "options": [
         "Against gradients using ATP",
         "Passively down electrochemical gradients",
-        "By endocytosis",
-        "Only after phosphorylation"
+        "Only after phosphorylation",
+        "By endocytosis"
       ],
       "answer": 1,
       "explanation": "Channels provide selective pores for passive flow."
@@ -1221,23 +1221,23 @@
     {
       "question": "Resting membrane potential is closest to the equilibrium potential for:",
       "options": [
-        "Na+",
-        "Ca2+",
+        "Cl- in all cells",
         "K+",
-        "Cl- in all cells"
+        "Na+",
+        "Ca2+"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "High resting K+ permeability dominates."
     },
     {
       "question": "Mitochondria generate ATP mainly by:",
       "options": [
+        "Oxidative phosphorylation",
         "Glycolysis in matrix",
         "Fermentation",
-        "Photosynthesis",
-        "Oxidative phosphorylation"
+        "Photosynthesis"
       ],
-      "answer": 3,
+      "answer": 0,
       "explanation": "The electron transport chain drives ATP synthase."
     },
     {
@@ -1245,8 +1245,8 @@
       "options": [
         "Ribosomes on its surface",
         "DNA inside",
-        "Acid hydrolases",
-        "Catalase"
+        "Catalase",
+        "Acid hydrolases"
       ],
       "answer": 0,
       "explanation": "Ribosomes synthesize secretory and membrane proteins there."
@@ -1255,22 +1255,22 @@
       "question": "The Golgi apparatus mainly:",
       "options": [
         "Synthesizes DNA",
+        "Digests bacteria",
         "Modifies, sorts, and packages proteins",
-        "Produces ATP",
-        "Digests bacteria"
+        "Produces ATP"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Golgi processing directs proteins to their destinations."
     },
     {
       "question": "Lysosomal enzymes work best at:",
       "options": [
+        "Acidic pH",
         "Alkaline pH",
         "Neutral pH only",
-        "Acidic pH",
         "Any pH equally"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "The lysosomal lumen is kept acidic by V-ATPases."
     },
     {
@@ -1287,21 +1287,21 @@
     {
       "question": "Microtubules are composed of:",
       "options": [
+        "Collagen",
         "Tubulin dimers",
-        "Actin monomers",
         "Keratin",
-        "Collagen"
+        "Actin monomers"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "Microtubules support transport and the mitotic spindle."
     },
     {
       "question": "DNA polymerase synthesizes new DNA in which direction?",
       "options": [
-        "3' to 5'",
+        "From center outward only",
         "5' to 3'",
         "Both directions equally",
-        "From center outward only"
+        "3' to 5'"
       ],
       "answer": 1,
       "explanation": "Polymerases add nucleotides to a free 3'-OH."
@@ -1309,8 +1309,8 @@
     {
       "question": "The lagging strand is synthesized as:",
       "options": [
-        "One continuous strand toward fork",
         "RNA only",
+        "One continuous strand toward fork",
         "Okazaki fragments",
         "Short peptides"
       ],
@@ -1320,53 +1320,53 @@
     {
       "question": "Primase provides:",
       "options": [
-        "DNA ligase activity",
         "Helicase activity",
         "Proofreading",
-        "A short RNA primer with free 3'-OH"
+        "A short RNA primer with free 3'-OH",
+        "DNA ligase activity"
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "DNA polymerase cannot start de novo."
     },
     {
       "question": "Helicase functions to:",
       "options": [
-        "Unwind and separate DNA strands",
-        "Join Okazaki fragments",
         "Synthesize RNA",
-        "Remove introns"
+        "Join Okazaki fragments",
+        "Remove introns",
+        "Unwind and separate DNA strands"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Helicase opens the replication fork."
     },
     {
       "question": "Transcription produces RNA using which template?",
       "options": [
         "mRNA template",
+        "Ribosome template",
         "DNA template strand",
-        "Protein template",
-        "Ribosome template"
+        "Protein template"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "RNA polymerase reads the template strand 3' to 5'."
     },
     {
       "question": "Introns are removed from pre-mRNA by:",
       "options": [
-        "Ribosome",
         "DNA ligase",
         "Spliceosome",
+        "Ribosome",
         "Proteasome"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "Splicing joins exons to form mature mRNA."
     },
     {
       "question": "The start codon AUG codes for:",
       "options": [
-        "Tryptophan",
         "Stop",
         "Alanine",
+        "Tryptophan",
         "Methionine"
       ],
       "answer": 3,
@@ -1375,23 +1375,23 @@
     {
       "question": "Stop codons are recognized during translation by:",
       "options": [
-        "Release factors",
+        "Spliceosome",
         "tRNA with amino acid",
-        "RNA polymerase",
-        "Spliceosome"
+        "Release factors",
+        "RNA polymerase"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Release factors terminate polypeptide synthesis."
     },
     {
       "question": "DNA replication occurs during which phase?",
       "options": [
-        "G1 phase",
-        "S phase",
         "G2 phase",
-        "M phase"
+        "M phase",
+        "G1 phase",
+        "S phase"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Genome duplication occurs in S phase."
     },
     {
@@ -1408,100 +1408,100 @@
     {
       "question": "Mitosis produces:",
       "options": [
-        "Four haploid cells",
-        "Two haploid cells",
         "One tetraploid cell",
-        "Two genetically identical diploid cells"
+        "Four haploid cells",
+        "Two genetically identical diploid cells",
+        "Two haploid cells"
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "Mitosis maintains chromosome number."
     },
     {
       "question": "Crossing over occurs during:",
       "options": [
-        "Prophase I of meiosis",
-        "Metaphase of mitosis",
         "Anaphase II",
-        "Cytokinesis"
+        "Metaphase of mitosis",
+        "Cytokinesis",
+        "Prophase I of meiosis"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Homologous chromosomes exchange segments in prophase I."
     },
     {
       "question": "Meiosis reduces chromosome number because:",
       "options": [
         "DNA is not replicated at all",
-        "Homologs separate in meiosis I without DNA replication before meiosis II",
         "Cytokinesis fails",
+        "Homologs separate in meiosis I without DNA replication before meiosis II",
         "Crossing over deletes chromosomes"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Two divisions after one replication yield haploid cells."
     },
     {
       "question": "Apoptosis is characterized by:",
       "options": [
-        "Cell swelling and membrane rupture",
         "Release of lysosomal enzymes into tissue",
         "Cell shrinkage and apoptotic bodies without inflammation",
+        "Cell swelling and membrane rupture",
         "Necrotic inflammation"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "Apoptosis is controlled and non-inflammatory."
     },
     {
       "question": "Executioner caspases in apoptosis include:",
       "options": [
-        "Caspase-1 only",
+        "Caspase-3",
         "Trypsin",
         "Pepsin",
-        "Caspase-3"
+        "Caspase-1 only"
       ],
-      "answer": 3,
+      "answer": 0,
       "explanation": "Caspase-3 cleaves many cellular substrates."
     },
     {
       "question": "GPCR activation typically involves:",
       "options": [
-        "GDP-GTP exchange on a G protein alpha subunit",
         "Direct DNA binding",
         "Intrinsic kinase autophosphorylation only",
+        "GDP-GTP exchange on a G protein alpha subunit",
         "Ion channel pore formation by ligand"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Activated G proteins regulate effector enzymes/channels."
     },
     {
       "question": "Receptor tyrosine kinases signal after ligand binding by:",
       "options": [
         "Opening Cl- channels",
-        "Dimerization and autophosphorylation",
         "Converting ATP to cAMP directly",
-        "Binding DNA"
+        "Binding DNA",
+        "Dimerization and autophosphorylation"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Phosphotyrosines recruit downstream signaling proteins."
     },
     {
       "question": "Steroid hormone receptors are usually:",
       "options": [
         "Cell-surface ion channels",
-        "GPCRs",
         "Intracellular transcription factors",
-        "Receptor tyrosine kinases"
+        "Receptor tyrosine kinases",
+        "GPCRs"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "Lipophilic steroids cross membranes to reach receptors."
     },
     {
       "question": "Insulin receptor is an example of a:",
       "options": [
         "GPCR",
+        "Receptor tyrosine kinase",
         "Ligand-gated ion channel",
-        "Nuclear receptor",
-        "Receptor tyrosine kinase"
+        "Nuclear receptor"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "Insulin binding activates its intrinsic kinase."
     }
   ]

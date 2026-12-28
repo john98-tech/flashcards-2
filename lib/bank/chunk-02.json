@@ -407,12 +407,12 @@
     {
       "question": "Which enzyme is rate-limiting for fatty acid synthesis?",
       "options": [
-        "Acetyl-CoA carboxylase",
-        "Fatty acid synthase",
         "Carnitine palmitoyltransferase I",
-        "Hormone-sensitive lipase"
+        "Hormone-sensitive lipase",
+        "Acetyl-CoA carboxylase",
+        "Fatty acid synthase"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Acetyl-CoA carboxylase makes malonyl-CoA, the committed step of fatty acid synthesis."
     },
     {
@@ -429,12 +429,12 @@
     {
       "question": "Beta-oxidation of long-chain fatty acids occurs mainly in the:",
       "options": [
-        "Cytosol",
+        "Golgi apparatus",
         "Endoplasmic reticulum",
-        "Mitochondrial matrix",
-        "Golgi apparatus"
+        "Cytosol",
+        "Mitochondrial matrix"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "After carnitine transport, beta-oxidation proceeds in the mitochondrial matrix."
     },
     {
@@ -451,21 +451,21 @@
     {
       "question": "Which vitamin is required to convert methylmalonyl-CoA to succinyl-CoA?",
       "options": [
-        "Vitamin B12",
+        "Vitamin K",
         "Vitamin B6",
         "Vitamin C",
-        "Vitamin K"
+        "Vitamin B12"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Methylmalonyl-CoA mutase requires adenosylcobalamin (vitamin B12)."
     },
     {
       "question": "Insulin's effect on acetyl-CoA carboxylase is to:",
       "options": [
-        "Inhibit it by phosphorylation",
-        "Activate it by dephosphorylation",
         "Degrade it in lysosomes",
-        "Convert it to CPT-1"
+        "Activate it by dephosphorylation",
+        "Convert it to CPT-1",
+        "Inhibit it by phosphorylation"
       ],
       "answer": 1,
       "explanation": "Insulin favors the dephosphorylated, active form of acetyl-CoA carboxylase."
@@ -473,32 +473,32 @@
     {
       "question": "Very-long-chain fatty acids are first shortened in:",
       "options": [
-        "Nucleus",
-        "Ribosomes",
         "Peroxisomes",
-        "Lysosomes only"
+        "Ribosomes",
+        "Lysosomes only",
+        "Nucleus"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "Peroxisomes initiate oxidation of very-long-chain fatty acids."
     },
     {
       "question": "The main reducing power for fatty acid synthesis is:",
       "options": [
-        "NADH",
-        "FADH2",
+        "NADPH",
         "GTP",
-        "NADPH"
+        "NADH",
+        "FADH2"
       ],
-      "answer": 3,
+      "answer": 0,
       "explanation": "Fatty acid synthase uses NADPH for its reductive steps."
     },
     {
       "question": "Which pair are essential fatty acids?",
       "options": [
         "Linoleate and alpha-linolenate",
-        "Palmitate and stearate",
         "Oleate and palmitoleate",
-        "Butyrate and acetate"
+        "Butyrate and acetate",
+        "Palmitate and stearate"
       ],
       "answer": 0,
       "explanation": "Humans cannot synthesize linoleate or alpha-linolenate and must obtain them from diet."
@@ -506,21 +506,21 @@
     {
       "question": "Glucagon in the liver primarily promotes:",
       "options": [
-        "Fatty acid synthesis",
         "Fatty acid oxidation and ketogenesis",
         "Cholesterol storage in adipose",
+        "Fatty acid synthesis",
         "Glycogen synthesis"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Glucagon signals fasting, mobilizing fuel and promoting oxidation and ketone formation."
     },
     {
       "question": "Fatty acid synthase produces mainly which fatty acid?",
       "options": [
-        "Stearate (C18) directly",
+        "Arachidonate (C20:4)",
         "Linoleate (C18:2)",
         "Palmitate (C16)",
-        "Arachidonate (C20:4)"
+        "Stearate (C18) directly"
       ],
       "answer": 2,
       "explanation": "The multifunctional fatty acid synthase releases palmitate."
@@ -529,20 +529,20 @@
       "question": "Acetyl-CoA for cytosolic fatty acid synthesis is exported from mitochondria as:",
       "options": [
         "Malonyl-CoA",
-        "Acetoacetate",
+        "Citrate",
         "Carnitine",
-        "Citrate"
+        "Acetoacetate"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "Citrate carries acetyl units to the cytosol, where ATP-citrate lyase regenerates acetyl-CoA."
     },
     {
       "question": "Statins inhibit which enzyme?",
       "options": [
         "HMG-CoA reductase",
-        "HMG-CoA synthase (mitochondrial)",
+        "Cholesterol ester transfer protein",
         "Squalene synthase",
-        "Cholesterol ester transfer protein"
+        "HMG-CoA synthase (mitochondrial)"
       ],
       "answer": 0,
       "explanation": "Statins competitively inhibit HMG-CoA reductase, the rate-limiting step of cholesterol synthesis."
@@ -550,10 +550,10 @@
     {
       "question": "Which lipoprotein is richest in triglycerides after a fatty meal?",
       "options": [
-        "LDL",
-        "Chylomicrons",
         "HDL",
-        "Lipoprotein(a)"
+        "Chylomicrons",
+        "Lipoprotein(a)",
+        "LDL"
       ],
       "answer": 1,
       "explanation": "Chylomicrons carry dietary triglycerides and are the largest, least dense lipoproteins."
@@ -561,45 +561,45 @@
     {
       "question": "Apolipoprotein B-48 is characteristic of:",
       "options": [
-        "VLDL",
         "LDL",
-        "Chylomicrons",
-        "HDL"
+        "VLDL",
+        "HDL",
+        "Chylomicrons"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "Intestinal editing produces apoB-48 for chylomicrons."
     },
     {
       "question": "LDL is cleared mainly by receptors binding:",
       "options": [
+        "Apolipoprotein B-100",
         "Apolipoprotein A-I",
         "Apolipoprotein C-II",
-        "Albumin",
-        "Apolipoprotein B-100"
+        "Albumin"
       ],
-      "answer": 3,
+      "answer": 0,
       "explanation": "ApoB-100 on LDL binds the hepatic LDL receptor."
     },
     {
       "question": "Which apolipoprotein activates lipoprotein lipase?",
       "options": [
-        "ApoC-II",
+        "ApoE",
         "ApoA-I",
-        "ApoB-48",
-        "ApoE"
+        "ApoC-II",
+        "ApoB-48"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "ApoC-II is the essential activator of lipoprotein lipase."
     },
     {
       "question": "Reverse cholesterol transport is the main role of:",
       "options": [
-        "VLDL",
-        "HDL",
+        "IDL",
         "Chylomicrons",
-        "IDL"
+        "HDL",
+        "VLDL"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "HDL collects peripheral cholesterol and returns it to the liver."
     },
     {
@@ -616,97 +616,97 @@
     {
       "question": "Familial hypercholesterolemia most often reflects defective:",
       "options": [
+        "LDL receptors",
         "Lipoprotein lipase",
-        "LCAT",
         "HMG-CoA reductase",
-        "LDL receptors"
+        "LCAT"
       ],
-      "answer": 3,
+      "answer": 0,
       "explanation": "Impaired LDL receptor function raises plasma LDL cholesterol markedly."
     },
     {
       "question": "The committed precursor pathway intermediate after mevalonate leads ultimately to:",
       "options": [
-        "Squalene then cholesterol",
-        "Bile salts directly",
         "Ketone bodies",
-        "Palmitate"
+        "Palmitate",
+        "Bile salts directly",
+        "Squalene then cholesterol"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Mevalonate is converted through isoprenoids to squalene and then cholesterol."
     },
     {
       "question": "Cholesterol is a precursor for all EXCEPT:",
       "options": [
         "Bile acids",
+        "Vitamin D",
         "Insulin",
-        "Cortisol",
-        "Vitamin D"
+        "Cortisol"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Insulin is a peptide hormone, not derived from cholesterol."
     },
     {
       "question": "ApoE is most important for hepatic clearance of:",
       "options": [
+        "Remnant lipoproteins",
         "Nascent HDL",
         "Free fatty acids",
-        "Remnant lipoproteins",
         "Glucose"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "ApoE mediates remnant uptake by liver receptors."
     },
     {
       "question": "Which lipoprotein density order is correct from least to most dense?",
       "options": [
+        "Chylomicrons, VLDL, LDL, HDL",
         "HDL, LDL, VLDL, chylomicrons",
         "LDL, HDL, chylomicrons, VLDL",
-        "VLDL, chylomicrons, HDL, LDL",
-        "Chylomicrons, VLDL, LDL, HDL"
+        "VLDL, chylomicrons, HDL, LDL"
       ],
-      "answer": 3,
+      "answer": 0,
       "explanation": "Density rises as triglyceride content falls and protein proportion increases."
     },
     {
       "question": "Ketone bodies are synthesized in:",
       "options": [
-        "Liver mitochondria",
         "Adipose cytosol",
         "Kidney cortex only",
+        "Liver mitochondria",
         "Red blood cells"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Hepatic mitochondria convert excess acetyl-CoA to ketone bodies."
     },
     {
       "question": "Which is NOT a ketone body?",
       "options": [
         "Acetoacetate",
+        "Acetone",
         "Pyruvate",
-        "Beta-hydroxybutyrate",
-        "Acetone"
+        "Beta-hydroxybutyrate"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Pyruvate is a glycolytic product, not a ketone body."
     },
     {
       "question": "The liver cannot utilize ketones because it lacks:",
       "options": [
-        "HMG-CoA synthase",
-        "Beta-hydroxybutyrate dehydrogenase",
+        "Acetyl-CoA carboxylase",
         "Thiophorase (succinyl-CoA:acetoacetate CoA transferase)",
-        "Acetyl-CoA carboxylase"
+        "Beta-hydroxybutyrate dehydrogenase",
+        "HMG-CoA synthase"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "Without thiophorase, liver cannot activate acetoacetate for oxidation."
     },
     {
       "question": "Ketogenesis is stimulated most by:",
       "options": [
+        "High malonyl-CoA",
         "High insulin and low glucagon",
         "High glucose alone",
-        "High malonyl-CoA",
         "Low insulin and high glucagon"
       ],
       "answer": 3,
@@ -715,21 +715,21 @@
     {
       "question": "In diabetic ketoacidosis, the primary acid accumulating is from:",
       "options": [
-        "Acetoacetate and beta-hydroxybutyrate",
-        "Lactic acid only",
+        "Hydrochloric acid",
         "Uric acid",
-        "Hydrochloric acid"
+        "Lactic acid only",
+        "Acetoacetate and beta-hydroxybutyrate"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Excess ketoacids consume bicarbonate and cause anion-gap metabolic acidosis."
     },
     {
       "question": "During prolonged starvation, ketones spare protein by:",
       "options": [
-        "Blocking urea cycle",
-        "Supplying brain fuel and reducing gluconeogenesis need",
         "Increasing insulin",
-        "Destroying amino acids"
+        "Supplying brain fuel and reducing gluconeogenesis need",
+        "Destroying amino acids",
+        "Blocking urea cycle"
       ],
       "answer": 1,
       "explanation": "Brain ketone use lowers glucose demand and thus muscle protein breakdown."
@@ -737,12 +737,12 @@
     {
       "question": "Acetone in breath of a ketoacidotic patient comes from:",
       "options": [
-        "Oxidation of ethanol",
-        "Breakdown of urea",
         "Spontaneous decarboxylation of acetoacetate",
-        "Glycolysis in lungs"
+        "Glycolysis in lungs",
+        "Breakdown of urea",
+        "Oxidation of ethanol"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "Acetoacetate spontaneously decarboxylates to acetone."
     },
     {
@@ -759,21 +759,21 @@
     {
       "question": "Transamination requires which cofactor?",
       "options": [
-        "Pyridoxal phosphate",
-        "Thiamine pyrophosphate",
         "Biotin",
-        "Tetrahydrofolate"
+        "Tetrahydrofolate",
+        "Thiamine pyrophosphate",
+        "Pyridoxal phosphate"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Aminotransferases use pyridoxal phosphate from vitamin B6."
     },
     {
       "question": "The urea cycle occurs in which organ?",
       "options": [
-        "Kidney",
+        "Brain",
         "Liver",
-        "Muscle",
-        "Brain"
+        "Kidney",
+        "Muscle"
       ],
       "answer": 1,
       "explanation": "Hepatocytes contain the complete urea cycle."
@@ -783,18 +783,18 @@
       "options": [
         "Arginase",
         "Ornithine transcarbamylase",
-        "Carbamoyl phosphate synthetase I",
-        "Argininosuccinate synthetase"
+        "Argininosuccinate synthetase",
+        "Carbamoyl phosphate synthetase I"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "N-acetylglutamate is the essential allosteric activator of CPS I."
     },
     {
       "question": "The second nitrogen of urea comes from:",
       "options": [
-        "Glutamine directly",
         "Alanine",
         "Glycine",
+        "Glutamine directly",
         "Aspartate"
       ],
       "answer": 3,
@@ -804,9 +804,9 @@
       "question": "Elevated orotic acid with hyperammonemia suggests deficiency of:",
       "options": [
         "Ornithine transcarbamylase",
-        "Arginase",
+        "HGPRT",
         "Phenylalanine hydroxylase",
-        "HGPRT"
+        "Arginase"
       ],
       "answer": 0,
       "explanation": "Carbamoyl phosphate spills into pyrimidine synthesis, raising orotic acid in OTC deficiency."
@@ -815,20 +815,20 @@
       "question": "Phenylketonuria is caused by deficiency of:",
       "options": [
         "Tyrosinase",
+        "Branched-chain keto acid dehydrogenase",
         "Phenylalanine hydroxylase",
-        "Homogentisate oxidase",
-        "Branched-chain keto acid dehydrogenase"
+        "Homogentisate oxidase"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Inability to convert phenylalanine to tyrosine causes phenylalanine accumulation."
     },
     {
       "question": "Maple syrup urine disease involves impaired catabolism of:",
       "options": [
         "Phenylalanine and tyrosine",
-        "Methionine and cysteine",
+        "Arginine and ornithine",
         "Leucine, isoleucine, and valine",
-        "Arginine and ornithine"
+        "Methionine and cysteine"
       ],
       "answer": 2,
       "explanation": "Branched-chain amino acid breakdown is blocked in MSUD."
@@ -836,43 +836,43 @@
     {
       "question": "Which amino acid is purely ketogenic?",
       "options": [
-        "Alanine",
         "Glutamate",
         "Aspartate",
-        "Leucine"
+        "Leucine",
+        "Alanine"
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "Leucine (and lysine) yield only ketogenic products, not net glucose."
     },
     {
       "question": "Alanine carries nitrogen from muscle to liver mainly as part of the:",
       "options": [
+        "Pentose phosphate pathway",
         "Glucose-alanine cycle",
-        "Cori cycle",
         "Urea cycle",
-        "Pentose phosphate pathway"
+        "Cori cycle"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "Alanine transports amino nitrogen and carbon to liver for glucose and urea formation."
     },
     {
       "question": "Glutamate dehydrogenase releases nitrogen as:",
       "options": [
-        "Urea directly",
         "Ammonium",
-        "Nitric oxide",
-        "Creatinine"
+        "Urea directly",
+        "Creatinine",
+        "Nitric oxide"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Oxidative deamination of glutamate yields ammonium for the urea cycle."
     },
     {
       "question": "Homocystinuria due to cystathionine beta-synthase deficiency may respond to:",
       "options": [
-        "Vitamin C",
         "Vitamin K",
+        "Vitamin D",
         "Vitamin B6",
-        "Vitamin D"
+        "Vitamin C"
       ],
       "answer": 2,
       "explanation": "The enzyme uses pyridoxal phosphate, so some patients respond to B6."
@@ -880,21 +880,21 @@
     {
       "question": "Alkaptonuria urine darkens due to oxidation of:",
       "options": [
-        "Phenylpyruvate",
-        "Orotic acid",
+        "Homogentisic acid",
         "Bilirubin",
-        "Homogentisic acid"
+        "Phenylpyruvate",
+        "Orotic acid"
       ],
-      "answer": 3,
+      "answer": 0,
       "explanation": "Homogentisate accumulates and oxidizes, darkening urine."
     },
     {
       "question": "Which amino acid is the major nitrogen carrier in blood?",
       "options": [
         "Glutamine",
-        "Tryptophan",
+        "Proline",
         "Lysine",
-        "Proline"
+        "Tryptophan"
       ],
       "answer": 0,
       "explanation": "Glutamine safely carries ammonia nitrogen between tissues."
@@ -902,43 +902,43 @@
     {
       "question": "Arginase deficiency would most directly impair production of:",
       "options": [
-        "Carbamoyl phosphate",
-        "Urea",
         "Citrulline",
-        "Ornithine synthesis from arginine only in kidney"
+        "Carbamoyl phosphate",
+        "Ornithine synthesis from arginine only in kidney",
+        "Urea"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Arginase performs the final step releasing urea; its deficiency causes hyperargininemia."
     },
     {
       "question": "Primary protein structure is held together by:",
       "options": [
         "Hydrogen bonds only",
-        "Disulfide bonds only",
         "Peptide bonds",
-        "Hydrophobic interactions"
+        "Hydrophobic interactions",
+        "Disulfide bonds only"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "The amino acid sequence is linked covalently by peptide bonds."
     },
     {
       "question": "Alpha helices are stabilized by hydrogen bonds between residues:",
       "options": [
-        "Adjacent only",
-        "Ten apart",
+        "Four apart (i to i+4)",
         "On different proteins only",
-        "Four apart (i to i+4)"
+        "Adjacent only",
+        "Ten apart"
       ],
-      "answer": 3,
+      "answer": 0,
       "explanation": "The carbonyl of residue i bonds the amide of residue i+4."
     },
     {
       "question": "Which amino acid most often disrupts alpha helices?",
       "options": [
         "Proline",
-        "Alanine",
         "Leucine",
-        "Methionine"
+        "Methionine",
+        "Alanine"
       ],
       "answer": 0,
       "explanation": "Proline's rigid ring and lack of amide hydrogen break helices."
@@ -946,21 +946,21 @@
     {
       "question": "Disulfide bonds form between two:",
       "options": [
-        "Methionines",
-        "Cysteines",
         "Serines",
-        "Tyrosines"
+        "Tyrosines",
+        "Cysteines",
+        "Methionines"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Oxidation of cysteine thiols forms a cystine disulfide."
     },
     {
       "question": "Denaturation typically does NOT break:",
       "options": [
+        "Ionic interactions",
         "Hydrogen bonds",
-        "Hydrophobic packing",
         "Peptide bonds",
-        "Ionic interactions"
+        "Hydrophobic packing"
       ],
       "answer": 2,
       "explanation": "Denaturation unfolds structure without hydrolyzing the primary sequence."
@@ -969,8 +969,8 @@
       "question": "Hemoglobin's four subunits illustrate:",
       "options": [
         "Primary structure",
-        "Secondary structure only",
         "Tertiary structure only",
+        "Secondary structure only",
         "Quaternary structure"
       ],
       "answer": 3,
@@ -979,42 +979,42 @@
     {
       "question": "Sickle hemoglobin results from replacing glutamate with:",
       "options": [
-        "Valine",
-        "Lysine",
+        "Glycine",
         "Aspartate",
-        "Glycine"
+        "Valine",
+        "Lysine"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "A hydrophobic valine at beta-6 promotes hemoglobin polymerization."
     },
     {
       "question": "Glycine is abundant in collagen because it:",
       "options": [
-        "Forms disulfide bonds",
         "Fits in the tight triple helix every third residue",
-        "Is strongly charged",
-        "Absorbs light"
+        "Absorbs light",
+        "Forms disulfide bonds",
+        "Is strongly charged"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Glycine's small size allows close packing of collagen chains."
     },
     {
       "question": "Hydrophobic amino acids in a soluble globular protein are usually:",
       "options": [
         "Exposed to water",
+        "At the N-terminus only",
         "Always phosphorylated",
-        "Buried in the core",
-        "At the N-terminus only"
+        "Buried in the core"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "Burying hydrophobic residues away from water stabilizes folding."
     },
     {
       "question": "Chaperones primarily help proteins to:",
       "options": [
+        "Form peptide bonds",
         "Be degraded instantly",
         "Cross membranes without energy",
-        "Form peptide bonds",
         "Fold correctly and avoid aggregation"
       ],
       "answer": 3,
@@ -1023,208 +1023,208 @@
     {
       "question": "Km is defined as substrate concentration at:",
       "options": [
-        "Half Vmax",
-        "Vmax",
         "Zero velocity",
-        "Equilibrium"
+        "Equilibrium",
+        "Half Vmax",
+        "Vmax"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "By definition, v = Vmax/2 when [S] = Km."
     },
     {
       "question": "A competitive inhibitor typically:",
       "options": [
         "Lowers Vmax, Km unchanged",
-        "Raises apparent Km, Vmax unchanged",
         "Lowers both Km and Vmax",
-        "Raises Vmax"
+        "Raises Vmax",
+        "Raises apparent Km, Vmax unchanged"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Excess substrate outcompetes a competitive inhibitor, preserving Vmax."
     },
     {
       "question": "A pure noncompetitive inhibitor typically:",
       "options": [
         "Raises Km only",
-        "Raises Vmax",
         "Lowers Vmax, Km unchanged",
-        "Has no effect at high substrate"
+        "Has no effect at high substrate",
+        "Raises Vmax"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "It binds elsewhere and reduces effective enzyme activity."
     },
     {
       "question": "Uncompetitive inhibition lowers:",
       "options": [
-        "Km only",
-        "Vmax only with Km raised",
         "Neither parameter",
-        "Both apparent Km and Vmax"
+        "Km only",
+        "Both apparent Km and Vmax",
+        "Vmax only with Km raised"
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "Binding only to ES complex lowers both parameters."
     },
     {
       "question": "In Lineweaver-Burk plots, the y-intercept equals:",
       "options": [
-        "1/Vmax",
-        "-1/Km",
+        "Vmax",
         "Km",
-        "Vmax"
+        "1/Vmax",
+        "-1/Km"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "The double-reciprocal plot intercepts y at 1/Vmax."
     },
     {
       "question": "Increasing enzyme concentration will:",
       "options": [
-        "Decrease Km necessarily",
         "Increase Vmax",
-        "Change equilibrium constant",
-        "Lower activation energy further per molecule"
+        "Lower activation energy further per molecule",
+        "Decrease Km necessarily",
+        "Change equilibrium constant"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Vmax is proportional to total enzyme concentration."
     },
     {
       "question": "Enzymes accelerate reactions by:",
       "options": [
         "Changing delta G",
-        "Shifting equilibrium to products",
         "Lowering activation energy",
-        "Supplying ATP always"
+        "Supplying ATP always",
+        "Shifting equilibrium to products"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "Catalysts lower the transition-state energy barrier without altering thermodynamics."
     },
     {
       "question": "Allosteric enzymes often display:",
       "options": [
         "Strictly hyperbolic kinetics always",
-        "Zero-order kinetics at all concentrations",
+        "Sigmoidal kinetics",
         "No regulation",
-        "Sigmoidal kinetics"
+        "Zero-order kinetics at all concentrations"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "Cooperative subunit interactions produce sigmoidal curves."
     },
     {
       "question": "Feedback inhibition usually targets:",
       "options": [
-        "The first committed step of a pathway",
-        "The last step only",
         "Ribosomes",
-        "DNA polymerase"
+        "The last step only",
+        "DNA polymerase",
+        "The first committed step of a pathway"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Inhibiting an early committed step efficiently shuts down the pathway."
     },
     {
       "question": "A zymogen is activated by:",
       "options": [
+        "Methylation of DNA",
         "Phosphorylation only",
         "Proteolytic cleavage",
-        "Binding oxygen",
-        "Methylation of DNA"
+        "Binding oxygen"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Limited proteolysis converts inactive precursors such as trypsinogen to active enzymes."
     },
     {
       "question": "Isoenzymes are best defined as:",
       "options": [
-        "Same protein in different organs only",
-        "Enzymes with no substrate",
+        "Inactive precursors",
         "Different proteins catalyzing the same reaction",
-        "Inactive precursors"
+        "Same protein in different organs only",
+        "Enzymes with no substrate"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "Isoenzymes differ in structure and often tissue distribution but share reaction."
     },
     {
       "question": "Methotrexate inhibits dihydrofolate reductase in a manner best described as:",
       "options": [
-        "Uncompetitive inhibition",
+        "Competitive inhibition",
         "Irreversible covalent destruction of DNA",
-        "Allosteric activation",
-        "Competitive inhibition"
+        "Uncompetitive inhibition",
+        "Allosteric activation"
       ],
-      "answer": 3,
+      "answer": 0,
       "explanation": "Methotrexate competes with dihydrofolate for the enzyme active site."
     },
     {
       "question": "At substrate far above Km, reaction velocity approaches:",
       "options": [
-        "Vmax (near zero-order in substrate)",
         "Zero",
+        "Vmax (near zero-order in substrate)",
         "Km",
         "First-order unlimited increase"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "Enzyme becomes saturated, so rate plateaus at Vmax."
     },
     {
       "question": "Night blindness is an early sign of deficiency of:",
       "options": [
-        "Vitamin D",
         "Vitamin A",
-        "Vitamin K",
-        "Vitamin B12"
+        "Vitamin D",
+        "Vitamin B12",
+        "Vitamin K"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Retinal is required for rhodopsin; vitamin A deficiency impairs dark adaptation."
     },
     {
       "question": "Rickets in children results from deficiency of:",
       "options": [
         "Vitamin E",
-        "Vitamin B3",
         "Vitamin D",
+        "Vitamin B3",
         "Vitamin B5"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "Vitamin D deficiency impairs bone mineralization causing rickets."
     },
     {
       "question": "Vitamin K is required for gamma-carboxylation of:",
       "options": [
-        "Factor VIII only",
+        "Factors II, VII, IX, and X",
         "Fibrinogen",
-        "Albumin",
-        "Factors II, VII, IX, and X"
+        "Factor VIII only",
+        "Albumin"
       ],
-      "answer": 3,
+      "answer": 0,
       "explanation": "Vitamin K enables calcium-binding Gla residues on those clotting factors."
     },
     {
       "question": "Wernicke encephalopathy is linked to deficiency of:",
       "options": [
-        "Thiamine (B1)",
         "Riboflavin (B2)",
-        "Niacin (B3)",
-        "Folate (B9)"
+        "Thiamine (B1)",
+        "Folate (B9)",
+        "Niacin (B3)"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "Thiamine deficiency causes Wernicke-Korsakoff syndrome, especially with alcohol use."
     },
     {
       "question": "Pellagra's classic triad is:",
       "options": [
-        "Bleeding, blindness, beriberi",
-        "Diarrhea, dermatitis, dementia",
+        "Rickets, scurvy, xerophthalmia",
         "Anemia, ataxia, alopecia",
-        "Rickets, scurvy, xerophthalmia"
+        "Bleeding, blindness, beriberi",
+        "Diarrhea, dermatitis, dementia"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Niacin deficiency causes pellagra with the three Ds."
     },
     {
       "question": "Which vitamin forms coenzyme A?",
       "options": [
         "Biotin (B7)",
-        "Cobalamin (B12)",
+        "Ascorbic acid (C)",
         "Pantothenic acid (B5)",
-        "Ascorbic acid (C)"
+        "Cobalamin (B12)"
       ],
       "answer": 2,
       "explanation": "Pantothenate is a component of coenzyme A."
@@ -1232,12 +1232,12 @@
     {
       "question": "Isoniazid can induce deficiency of:",
       "options": [
-        "Vitamin A",
-        "Vitamin D",
         "Vitamin K",
-        "Vitamin B6"
+        "Vitamin D",
+        "Vitamin B6",
+        "Vitamin A"
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "Isoniazid inactivates pyridoxine, risking neuropathy and sideroblastic anemia."
     },
     {
@@ -1245,8 +1245,8 @@
       "options": [
         "Biotin",
         "Folate",
-        "Niacin",
-        "Thiamine"
+        "Thiamine",
+        "Niacin"
       ],
       "answer": 0,
       "explanation": "Avidin tightly binds biotin, preventing absorption."
@@ -1256,8 +1256,8 @@
       "options": [
         "Vitamin E",
         "Folate",
-        "Vitamin K",
-        "Vitamin B1"
+        "Vitamin B1",
+        "Vitamin K"
       ],
       "answer": 1,
       "explanation": "Adequate folate before and early in pregnancy prevents neural tube defects."
@@ -1266,63 +1266,63 @@
       "question": "Subacute combined degeneration of the spinal cord indicates deficiency of:",
       "options": [
         "Folate",
-        "Vitamin C",
         "Vitamin B12",
-        "Vitamin B2"
+        "Vitamin B2",
+        "Vitamin C"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "B12 deficiency damages dorsal and lateral columns; folate deficiency lacks this neurology."
     },
     {
       "question": "Scurvy results from impaired collagen hydroxylation due to lack of:",
       "options": [
-        "Vitamin A",
+        "Vitamin C",
         "Vitamin D",
         "Vitamin B12",
-        "Vitamin C"
+        "Vitamin A"
       ],
-      "answer": 3,
+      "answer": 0,
       "explanation": "Ascorbate is a cofactor for prolyl and lysyl hydroxylases."
     },
     {
       "question": "Which set lists fat-soluble vitamins?",
       "options": [
-        "A, D, E, K",
         "B1, B2, B3, C",
-        "C, B6, B9, B12",
-        "A, C, D, B12"
+        "A, D, E, K",
+        "A, C, D, B12",
+        "C, B6, B9, B12"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "Vitamins A, D, E, and K are fat-soluble and stored."
     },
     {
       "question": "Pernicious anemia is caused by autoimmune loss of:",
       "options": [
-        "Gastric acid only",
         "Intrinsic factor",
         "Pancreatic lipase",
+        "Gastric acid only",
         "Bile salts"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Loss of intrinsic factor prevents ileal B12 absorption."
     },
     {
       "question": "Cheilosis and glossitis suggest deficiency of:",
       "options": [
-        "Vitamin K",
         "Vitamin E",
         "Riboflavin (B2)",
-        "Vitamin D"
+        "Vitamin D",
+        "Vitamin K"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "Riboflavin deficiency causes mucocutaneous signs including cheilosis."
     },
     {
       "question": "The active hormonal form of vitamin D is:",
       "options": [
+        "25-hydroxyvitamin D only",
         "Cholecalciferol",
         "Ergosterol",
-        "25-hydroxyvitamin D only",
         "Calcitriol (1,25-dihydroxyvitamin D)"
       ],
       "answer": 3,
@@ -1331,30 +1331,30 @@
     {
       "question": "Vitamin E deficiency most characteristically can cause:",
       "options": [
+        "Scurvy",
         "Hemolytic anemia and neurologic deficits",
         "Night blindness",
-        "Pellagra",
-        "Scurvy"
+        "Pellagra"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "Loss of antioxidant protection damages red cells and neurons."
     },
     {
       "question": "Purine bases are:",
       "options": [
+        "Thymine and uracil",
         "Cytosine and thymine",
-        "Adenine and guanine",
         "Uracil and cytosine",
-        "Thymine and uracil"
+        "Adenine and guanine"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Purines have a double-ring structure: adenine and guanine."
     },
     {
       "question": "The common precursor for AMP and GMP synthesis is:",
       "options": [
-        "UMP",
         "Orotate",
+        "UMP",
         "IMP",
         "PRPP alone"
       ],
@@ -1364,45 +1364,45 @@
     {
       "question": "Lesch-Nyhan syndrome results from absence of:",
       "options": [
-        "Adenosine deaminase",
         "Thymidylate synthase",
-        "Carbamoyl phosphate synthetase II",
-        "HGPRT"
+        "Adenosine deaminase",
+        "HGPRT",
+        "Carbamoyl phosphate synthetase II"
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "Loss of purine salvage raises uric acid and causes neurologic features."
     },
     {
       "question": "Adenosine deaminase deficiency causes:",
       "options": [
-        "Severe combined immunodeficiency",
-        "Gout only",
         "Porphyria",
-        "Maple syrup urine disease"
+        "Severe combined immunodeficiency",
+        "Maple syrup urine disease",
+        "Gout only"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "Toxic metabolites destroy developing lymphocytes, causing SCID."
     },
     {
       "question": "Ribonucleotide reductase converts:",
       "options": [
-        "Purines to pyrimidines",
-        "Ribonucleotides to deoxyribonucleotides",
         "dUMP to dTMP",
-        "IMP to AMP"
+        "Purines to pyrimidines",
+        "IMP to AMP",
+        "Ribonucleotides to deoxyribonucleotides"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "It provides deoxyribonucleotides for DNA synthesis."
     },
     {
       "question": "5-Fluorouracil inhibits:",
       "options": [
-        "HGPRT",
         "ALA synthase",
         "Thymidylate synthase",
+        "HGPRT",
         "HMG-CoA reductase"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "Blocking thymidylate synthase starves cells of dTMP for DNA."
     },
     {
@@ -1419,30 +1419,30 @@
     {
       "question": "Excess purine degradation ultimately produces:",
       "options": [
-        "Uric acid",
-        "Urea",
+        "Creatinine",
         "Bilirubin",
-        "Creatinine"
+        "Uric acid",
+        "Urea"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Purines are degraded through xanthine to uric acid in humans."
     },
     {
       "question": "The rate-limiting enzyme of heme synthesis is:",
       "options": [
-        "ALA dehydratase",
         "ALA synthase",
-        "Ferrochelatase",
-        "Heme oxygenase"
+        "Heme oxygenase",
+        "ALA dehydratase",
+        "Ferrochelatase"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "ALA synthase is the regulated first step in liver."
     },
     {
       "question": "Lead poisoning inhibits which heme enzymes?",
       "options": [
-        "ALA synthase and heme oxygenase",
         "CPS I and arginase",
+        "ALA synthase and heme oxygenase",
         "ALA dehydratase and ferrochelatase",
         "HGPRT and ADA"
       ],
@@ -1452,9 +1452,9 @@
     {
       "question": "Acute intermittent porphyria typically presents with:",
       "options": [
-        "Blistering photosensitivity only",
-        "Dark urine and ochronosis",
         "Severe hyperammonemia",
+        "Dark urine and ochronosis",
+        "Blistering photosensitivity only",
         "Abdominal pain and neuropsychiatric symptoms, no photosensitivity"
       ],
       "answer": 3,
@@ -1463,42 +1463,42 @@
     {
       "question": "Porphyria cutanea tarda is due to deficiency of:",
       "options": [
+        "Biliverdin reductase",
         "Uroporphyrinogen decarboxylase",
         "ALA synthase",
-        "Ferrochelatase",
-        "Biliverdin reductase"
+        "Ferrochelatase"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "Its deficiency causes photosensitive blistering from porphyrin accumulation."
     },
     {
       "question": "Heme oxygenase produces biliverdin plus:",
       "options": [
-        "Urea and fumarate",
-        "Iron and carbon monoxide",
         "Uric acid",
-        "Acetone"
+        "Acetone",
+        "Urea and fumarate",
+        "Iron and carbon monoxide"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Heme breakdown releases iron for reuse and CO as a signaling molecule."
     },
     {
       "question": "Unconjugated bilirubin is transported in blood bound to:",
       "options": [
-        "HDL",
         "Transferrin",
         "Albumin",
+        "HDL",
         "Fibrinogen"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "Water-insoluble unconjugated bilirubin travels bound to albumin to the liver."
     },
     {
       "question": "Bilirubin is conjugated in hepatocytes by attaching:",
       "options": [
+        "Cholesterol",
         "Sulfate only",
         "Glycine",
-        "Cholesterol",
         "Glucuronic acid"
       ],
       "answer": 3,

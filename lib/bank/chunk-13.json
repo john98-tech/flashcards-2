@@ -407,21 +407,21 @@
     {
       "question": "A patient on clonidine stops it abruptly and presents with severe hypertension and headache. Mechanism?",
       "options": [
-        "Rebound sympathetic outflow after loss of central alpha-2 agonism",
-        "Alpha-1 receptor upregulation in gut",
         "Excess acetylcholinesterase activity",
-        "Beta-2 blockade in bronchi"
+        "Beta-2 blockade in bronchi",
+        "Rebound sympathetic outflow after loss of central alpha-2 agonism",
+        "Alpha-1 receptor upregulation in gut"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Clonidine withdrawal causes sympathetic surge."
     },
     {
       "question": "Which drug is first-line IM treatment for anaphylaxis?",
       "options": [
-        "Diphenhydramine",
-        "Epinephrine",
         "Hydrocortisone",
-        "Albuterol alone"
+        "Epinephrine",
+        "Albuterol alone",
+        "Diphenhydramine"
       ],
       "answer": 1,
       "explanation": "Epinephrine reverses vasodilation, bronchospasm, and mediator release."
@@ -429,20 +429,20 @@
     {
       "question": "Phenylephrine raises BP but heart rate falls. Why?",
       "options": [
-        "Beta-1 blockade",
         "M2 agonism in atria",
         "Baroreceptor reflex vagal bradycardia",
+        "Beta-1 blockade",
         "Reduced venous return only"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "Alpha-1 vasoconstriction triggers reflex bradycardia."
     },
     {
       "question": "A man with BPH and normal BP needs symptom relief with least hypotension. Best alpha blocker?",
       "options": [
-        "Prazosin",
-        "Phentolamine",
         "Phenoxybenzamine",
+        "Phentolamine",
+        "Prazosin",
         "Tamsulosin"
       ],
       "answer": 3,
@@ -452,9 +452,9 @@
       "question": "Before pheochromocytoma surgery, irreversible alpha blockade is achieved with:",
       "options": [
         "Phenoxybenzamine",
-        "Propranolol first",
+        "Esmolol alone",
         "Atropine",
-        "Esmolol alone"
+        "Propranolol first"
       ],
       "answer": 0,
       "explanation": "Alpha blockade must precede beta blockade."
@@ -462,12 +462,12 @@
     {
       "question": "Why must beta blockade not precede alpha blockade in pheochromocytoma?",
       "options": [
-        "It causes hypoglycemia",
         "Unopposed alpha vasoconstriction worsens hypertension",
+        "It causes hypoglycemia",
         "It blocks catecholamine synthesis",
         "It induces bronchospasm only"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Blocking beta-2 vasodilation leaves alpha constriction unopposed."
     },
     {
@@ -484,34 +484,34 @@
     {
       "question": "Which beta blocker is safest relatively in asthma when beta blockade is essential?",
       "options": [
-        "Propranolol",
-        "Timolol",
+        "Metoprolol (beta-1 selective)",
         "Sotalol",
-        "Metoprolol (beta-1 selective)"
+        "Timolol",
+        "Propranolol"
       ],
-      "answer": 3,
+      "answer": 0,
       "explanation": "Beta-1 selectivity reduces but does not eliminate bronchospasm risk."
     },
     {
       "question": "Pilocarpine improves glaucoma by:",
       "options": [
-        "Miosis and increased aqueous outflow via ciliary contraction",
-        "Reducing aqueous production via beta blockade",
         "Blocking carbonic anhydrase",
+        "Reducing aqueous production via beta blockade",
+        "Miosis and increased aqueous outflow via ciliary contraction",
         "Paralyzing ciliary muscle"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Muscarinic agonism opens trabecular outflow."
     },
     {
       "question": "A patient has dry mouth, blurred vision, urinary retention, flushed dry skin after overdose. Likely drug class?",
       "options": [
-        "Cholinesterase inhibitor",
         "Antimuscarinic",
         "Beta agonist",
-        "Alpha agonist"
+        "Alpha agonist",
+        "Cholinesterase inhibitor"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Classic anticholinergic toxidrome."
     },
     {
@@ -519,10 +519,10 @@
       "options": [
         "Physostigmine",
         "Neostigmine",
-        "Atropine",
-        "Succinylcholine"
+        "Succinylcholine",
+        "Atropine"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "Atropine antagonizes muscarinic excess."
     },
     {
@@ -530,19 +530,19 @@
       "options": [
         "After 1 week",
         "Only with beta blockers",
-        "As eye drops",
-        "Early, before enzyme aging"
+        "Early, before enzyme aging",
+        "As eye drops"
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "It reactivates acetylcholinesterase before aging."
     },
     {
       "question": "Myasthenia gravis chronic symptomatic therapy commonly uses:",
       "options": [
         "Pyridostigmine",
-        "Atropine",
+        "Botulinum toxin",
         "Edrophonium infusion",
-        "Botulinum toxin"
+        "Atropine"
       ],
       "answer": 0,
       "explanation": "Cholinesterase inhibition improves NMJ transmission."
@@ -550,109 +550,109 @@
     {
       "question": "Succinylcholine is contraindicated after major burns mainly due to:",
       "options": [
-        "Hypocalcemia",
-        "Hyperkalemia from upregulated extrajunctional receptors",
         "Bronchospasm",
-        "Malignant hypertension"
+        "Malignant hypertension",
+        "Hyperkalemia from upregulated extrajunctional receptors",
+        "Hypocalcemia"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Depolarization releases potassium."
     },
     {
       "question": "Malignant hyperthermia after succinylcholine is treated with:",
       "options": [
-        "Neostigmine",
-        "Atropine",
         "Dantrolene",
-        "Calcium gluconate"
+        "Neostigmine",
+        "Calcium gluconate",
+        "Atropine"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "Dantrolene reduces SR calcium release."
     },
     {
       "question": "Sugammadex reverses which blocker?",
       "options": [
         "Succinylcholine",
-        "Atropine",
+        "Rocuronium",
         "Lidocaine",
-        "Rocuronium"
+        "Atropine"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "It encapsulates steroidal nondepolarizing blockers."
     },
     {
       "question": "ACE inhibitor cough is due to increased:",
       "options": [
-        "Bradykinin",
-        "Angiotensin II",
         "Aldosterone",
-        "Renin"
+        "Angiotensin II",
+        "Renin",
+        "Bradykinin"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "ACE normally degrades bradykinin."
     },
     {
       "question": "A pregnant patient must avoid which antihypertensive class?",
       "options": [
-        "Methyldopa",
         "ACE inhibitors/ARBs",
+        "Methyldopa",
         "Labetalol",
         "Extended-release nifedipine"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "RAAS blockers are teratogenic/fetotoxic."
     },
     {
       "question": "Thiazides characteristically cause:",
       "options": [
-        "Hypocalcemia and hypouricemia",
         "Hyperkalemia",
-        "Hypercalcemia and hyperuricemia",
-        "Metabolic acidosis"
+        "Metabolic acidosis",
+        "Hypocalcemia and hypouricemia",
+        "Hypercalcemia and hyperuricemia"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "Thiazides reduce calcium excretion and urate clearance."
     },
     {
       "question": "Loop diuretics act on:",
       "options": [
+        "Na-K-2Cl cotransporter in thick ascending limb",
         "ENaC in collecting duct",
         "Na-Cl cotransporter in DCT",
-        "Carbonic anhydrase in proximal tubule",
-        "Na-K-2Cl cotransporter in thick ascending limb"
+        "Carbonic anhydrase in proximal tubule"
       ],
-      "answer": 3,
+      "answer": 0,
       "explanation": "This gives potent natriuresis."
     },
     {
       "question": "A man on spironolactone develops breast tenderness. This adverse effect is due to:",
       "options": [
-        "Antiandrogen activity of spironolactone",
-        "ACE inhibition",
+        "Loop diuretic ototoxicity",
         "Beta blockade",
-        "Loop diuretic ototoxicity"
+        "Antiandrogen activity of spironolactone",
+        "ACE inhibition"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Spironolactone has antiandrogen effects causing gynecomastia, and is potassium-sparing."
     },
     {
       "question": "Amlodipine ankle edema is mainly from:",
       "options": [
+        "Reduced cardiac output",
         "Sodium retention only",
-        "Arteriolar vasodilation increasing capillary pressure",
         "Venous thrombosis",
-        "Reduced cardiac output"
+        "Arteriolar vasodilation increasing capillary pressure"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Dihydropyridine edema is not primarily fluid overload."
     },
     {
       "question": "Verapamil plus beta blocker risks:",
       "options": [
-        "Tachycardia",
+        "Bronchospasm",
         "Hypokalemia",
         "Bradycardia and AV block",
-        "Bronchospasm"
+        "Tachycardia"
       ],
       "answer": 2,
       "explanation": "Both depress SA/AV nodes."
@@ -660,52 +660,52 @@
     {
       "question": "Hydralazine monotherapy often causes:",
       "options": [
+        "Reflex tachycardia and fluid retention",
         "Bradycardia",
         "Dry cough",
-        "Hyperkalemia",
-        "Reflex tachycardia and fluid retention"
+        "Hyperkalemia"
       ],
-      "answer": 3,
+      "answer": 0,
       "explanation": "Arterial dilation triggers compensatory responses."
     },
     {
       "question": "Nitrate tolerance is prevented by:",
       "options": [
-        "Daily nitrate-free interval",
         "Increasing dose continuously",
+        "Avoiding sublingual use",
         "Adding atropine",
-        "Avoiding sublingual use"
+        "Daily nitrate-free interval"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Intermittent exposure preserves response."
     },
     {
       "question": "Sublingual nitroglycerin relieves angina mainly by:",
       "options": [
         "Increasing contractility",
+        "Coronary steal only",
         "Venodilation reducing preload",
-        "Blocking beta receptors",
-        "Coronary steal only"
+        "Blocking beta receptors"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Reduced preload lowers oxygen demand."
     },
     {
       "question": "Ranolazine is useful when angina persists and HR/BP are already low because it:",
       "options": [
-        "Blocks calcium channels strongly",
         "Is a pure vasodilator",
         "Inhibits late sodium current with little HR/BP effect",
+        "Blocks calcium channels strongly",
         "Increases heart rate"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "It improves diastolic function metabolically/electrically."
     },
     {
       "question": "Ivabradine adverse effect characteristic:",
       "options": [
-        "Gynecomastia",
         "Dry cough",
+        "Gynecomastia",
         "Ototoxicity",
         "Visual phosphenes"
       ],
@@ -717,8 +717,8 @@
       "options": [
         "Hypokalemia",
         "Hyperkalemia",
-        "Hypocalcemia",
-        "Hypernatremia"
+        "Hypernatremia",
+        "Hypocalcemia"
       ],
       "answer": 0,
       "explanation": "Low potassium increases digoxin binding."
@@ -726,10 +726,10 @@
     {
       "question": "Severe digoxin toxicity with life-threatening arrhythmia: treatment?",
       "options": [
-        "Atropine only",
+        "Physostigmine",
         "Digoxin immune Fab",
-        "Calcium chloride",
-        "Physostigmine"
+        "Atropine only",
+        "Calcium chloride"
       ],
       "answer": 1,
       "explanation": "Fab binds and inactivates digoxin."
@@ -737,20 +737,20 @@
     {
       "question": "ARNI should not be combined with ACE inhibitor because of:",
       "options": [
-        "Hypercalcemia",
-        "Bronchospasm",
         "Angioedema risk",
-        "Ototoxicity"
+        "Ototoxicity",
+        "Hypercalcemia",
+        "Bronchospasm"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "Neprilysin plus ACE inhibition raises bradykinin."
     },
     {
       "question": "Which drug class reduces HFrEF mortality and also treats type 2 diabetes?",
       "options": [
-        "Thiazides",
-        "Dihydropyridines",
         "Nitrates",
+        "Dihydropyridines",
+        "Thiazides",
         "SGLT2 inhibitors"
       ],
       "answer": 3,
@@ -759,12 +759,12 @@
     {
       "question": "Lidocaine is class:",
       "options": [
-        "Ib",
-        "Ia",
+        "III",
         "Ic",
-        "III"
+        "Ia",
+        "Ib"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "It shortens action potential in ischemic tissue."
     },
     {
@@ -781,20 +781,20 @@
     {
       "question": "Amiodarone monitoring includes:",
       "options": [
-        "Only potassium",
         "Only INR",
-        "Thyroid, liver, lung, eye examinations",
-        "Only glucose"
+        "Only potassium",
+        "Only glucose",
+        "Thyroid, liver, lung, eye examinations"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "Multiorgan toxicity is characteristic."
     },
     {
       "question": "Adenosine terminates AV nodal reentrant tachycardia by:",
       "options": [
         "Beta blockade",
-        "Sodium channel blockade",
         "Calcium channel opening",
+        "Sodium channel blockade",
         "Transient AV nodal blockade via A1 receptors"
       ],
       "answer": 3,
@@ -803,164 +803,164 @@
     {
       "question": "Sotalol initiation requires monitoring for:",
       "options": [
+        "Ototoxicity",
         "QT prolongation and torsades",
         "Hypercalcemia",
-        "Angioedema",
-        "Ototoxicity"
+        "Angioedema"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "Class III potassium blockade."
     },
     {
       "question": "Statin muscle pain with dark urine suggests:",
       "options": [
         "Gout",
-        "Rhabdomyolysis",
         "Hypothyroid only",
+        "Rhabdomyolysis",
         "Vitamin D excess"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Check CK and renal function."
     },
     {
       "question": "Ezetimibe blocks:",
       "options": [
-        "HMG-CoA reductase",
-        "PCSK9",
+        "Lipoprotein lipase",
         "NPC1L1 intestinal cholesterol transporter",
-        "Lipoprotein lipase"
+        "PCSK9",
+        "HMG-CoA reductase"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "Reduces cholesterol absorption."
     },
     {
       "question": "PCSK9 inhibitors are typically:",
       "options": [
+        "Subcutaneous monoclonal antibodies",
         "Oral bile binders",
-        "IV thrombolytics",
         "Inhaled agents",
-        "Subcutaneous monoclonal antibodies"
+        "IV thrombolytics"
       ],
-      "answer": 3,
+      "answer": 0,
       "explanation": "Alirocumab/evolocumab."
     },
     {
       "question": "Fibrates are most effective for:",
       "options": [
-        "High triglycerides",
         "Isolated high LDL only",
+        "High triglycerides",
         "Hypertension",
         "AF rate control"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "PPAR-alpha agonism."
     },
     {
       "question": "Aspirin antiplatelet effect lasts:",
       "options": [
-        "2 hours",
         "Life of platelet (7-10 days)",
+        "2 hours",
         "24 hours exactly",
         "Until next meal"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Irreversible COX-1 acetylation."
     },
     {
       "question": "Clopidogrel activation depends importantly on:",
       "options": [
-        "CYP3A4 only",
         "Renal excretion",
         "CYP2C19",
+        "CYP3A4 only",
         "Vitamin K"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "Prodrug metabolism."
     },
     {
       "question": "Heparin-induced thrombocytopenia is caused by antibodies to:",
       "options": [
         "GP IIb/IIIa",
-        "Thrombin alone",
         "Fibrinogen",
-        "Platelet factor 4-heparin complex"
+        "Platelet factor 4-heparin complex",
+        "Thrombin alone"
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "HIT is prothrombotic."
     },
     {
       "question": "Warfarin reversal for life-threatening bleeding:",
       "options": [
-        "4-factor PCC plus vitamin K",
         "Protamine",
-        "Idarucizumab",
-        "Platelets alone"
+        "4-factor PCC plus vitamin K",
+        "Platelets alone",
+        "Idarucizumab"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "PCC rapidly replaces factors."
     },
     {
       "question": "Dabigatran specific reversal agent:",
       "options": [
-        "Andexanet alfa",
-        "Idarucizumab",
         "Protamine",
-        "Vitamin K"
+        "Vitamin K",
+        "Idarucizumab",
+        "Andexanet alfa"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Monoclonal Fab fragment."
     },
     {
       "question": "Apixaban inhibits:",
       "options": [
-        "Thrombin directly",
         "COX-1",
         "Factor Xa",
-        "P2Y12"
+        "P2Y12",
+        "Thrombin directly"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "Direct oral Xa inhibitor."
     },
     {
       "question": "Alteplase major risk:",
       "options": [
-        "Hyperkalemia",
-        "Bronchospasm",
+        "Intracranial hemorrhage",
         "Gynecomastia",
-        "Intracranial hemorrhage"
+        "Hyperkalemia",
+        "Bronchospasm"
       ],
-      "answer": 3,
+      "answer": 0,
       "explanation": "Fibrinolysis bleeding risk."
     },
     {
       "question": "Dobutamine in cardiogenic shock mainly increases:",
       "options": [
+        "Heart rate only via M2 blockade",
         "Contractility via beta-1",
         "Systemic vascular resistance via alpha-1",
-        "Heart rate only via M2 blockade",
         "Bronchodilation via beta-2 only"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "Inotrope with some vasodilation."
     },
     {
       "question": "Norepinephrine extravasation treatment:",
       "options": [
         "Atropine",
-        "Phentolamine infiltration",
         "Beta blocker",
+        "Phentolamine infiltration",
         "Calcium"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Alpha blockade reverses local vasoconstriction."
     },
     {
       "question": "Dopamine at high dose predominantly:",
       "options": [
         "D1 vasodilation only",
-        "M3 secretion",
+        "Beta-2 bronchodilation",
         "Alpha-1 vasoconstriction",
-        "Beta-2 bronchodilation"
+        "M3 secretion"
       ],
       "answer": 2,
       "explanation": "Dose-dependent receptor recruitment."
@@ -968,9 +968,9 @@
     {
       "question": "Albuterol can cause all EXCEPT:",
       "options": [
-        "Tremor",
         "Tachycardia",
         "Hypokalemia",
+        "Tremor",
         "Hyperkalemia as typical effect"
       ],
       "answer": 3,
@@ -979,41 +979,41 @@
     {
       "question": "Ipratropium in COPD works by:",
       "options": [
-        "Muscarinic antagonism causing bronchodilation",
-        "Beta-2 agonism",
         "Leukotriene blockade",
-        "Mast cell stabilization"
+        "Muscarinic antagonism causing bronchodilation",
+        "Mast cell stabilization",
+        "Beta-2 agonism"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "Anticholinergic bronchodilator."
     },
     {
       "question": "Oxybutynin adverse effects include:",
       "options": [
         "Diarrhea and miosis",
+        "Bronchospasm",
         "Dry mouth and constipation",
-        "Bradycardia and salivation",
-        "Bronchospasm"
+        "Bradycardia and salivation"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Antimuscarinic effects."
     },
     {
       "question": "Benztropine helps acute dystonia by:",
       "options": [
-        "Dopamine receptor blockade",
-        "Cholinesterase inhibition",
         "Central antimuscarinic action",
-        "Beta blockade"
+        "Beta blockade",
+        "Dopamine receptor blockade",
+        "Cholinesterase inhibition"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "Restores dopamine-acetylcholine balance."
     },
     {
       "question": "Glycopyrrolate causes less delirium than atropine because:",
       "options": [
-        "Stronger M2 agonism",
         "Shorter half-life only",
+        "Stronger M2 agonism",
         "Alpha blockade",
         "Poor blood-brain barrier penetration"
       ],
@@ -1023,32 +1023,32 @@
     {
       "question": "Botulinum toxin prevents release of:",
       "options": [
-        "Acetylcholine",
         "Norepinephrine only",
         "Dopamine",
+        "Acetylcholine",
         "Serotonin"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Cleaves SNARE proteins."
     },
     {
       "question": "Methyldopa can cause:",
       "options": [
-        "Hyperkalemia",
-        "Positive Coombs test and hemolytic anemia",
         "Angioedema typical",
-        "Ototoxicity"
+        "Hyperkalemia",
+        "Ototoxicity",
+        "Positive Coombs test and hemolytic anemia"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Immune adverse effect."
     },
     {
       "question": "Carvedilol differs from metoprolol by also blocking:",
       "options": [
-        "M3 receptors",
+        "Renin directly",
         "Calcium channels",
         "Alpha-1 receptors",
-        "Renin directly"
+        "M3 receptors"
       ],
       "answer": 2,
       "explanation": "Nonselective beta plus alpha blockade."
@@ -1056,76 +1056,76 @@
     {
       "question": "Propranolol masks which hypoglycemia sign?",
       "options": [
-        "Sweating",
         "Hunger only",
-        "Confusion only",
-        "Tremor and palpitations"
+        "Tremor and palpitations",
+        "Sweating",
+        "Confusion only"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "Adrenergic warning signs blunted; sweating remains."
     },
     {
       "question": "Timolol eye drops can cause systemic:",
       "options": [
-        "Bradycardia and bronchospasm",
         "Mydriasis",
         "Hyperkalemia",
-        "Dry cough"
+        "Dry cough",
+        "Bradycardia and bronchospasm"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Systemic beta blockade absorption."
     },
     {
       "question": "Prazosin first-dose phenomenon:",
       "options": [
-        "Hypertensive crisis",
         "Orthostatic hypotension",
-        "Bradycardia only",
-        "Urinary retention"
+        "Urinary retention",
+        "Hypertensive crisis",
+        "Bradycardia only"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Alpha-1 vasodilation."
     },
     {
       "question": "Which agonist is used for septic shock first-line?",
       "options": [
         "Phenylephrine always first",
-        "Dopamine preferred",
         "Norepinephrine",
-        "Isoproterenol"
+        "Isoproterenol",
+        "Dopamine preferred"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "Strong alpha-1 with beta-1 support."
     },
     {
       "question": "Epinephrine in cardiac arrest primarily benefits via:",
       "options": [
         "Beta-2 bronchodilation",
+        "Alpha-1 vasoconstriction improving coronary perfusion",
         "M3 agonism",
-        "Reduced preload",
-        "Alpha-1 vasoconstriction improving coronary perfusion"
+        "Reduced preload"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "Vasopressor effect during CPR."
     },
     {
       "question": "Atropine is ineffective in transplanted denervated heart bradycardia because:",
       "options": [
-        "No vagal innervation to block",
-        "M2 receptors absent entirely",
         "It needs renal activation",
-        "Beta receptors blocked"
+        "No vagal innervation to block",
+        "Beta receptors blocked",
+        "M2 receptors absent entirely"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "Atropine works by vagolysis."
     },
     {
       "question": "Physostigmine is contraindicated/caution in TCA overdose mainly due to risk of:",
       "options": [
-        "Hyperkalemia",
+        "Bronchodilation",
         "Bradyarrhythmia/seizures in conduction toxicity",
-        "Angioedema",
-        "Bronchodilation"
+        "Hyperkalemia",
+        "Angioedema"
       ],
       "answer": 1,
       "explanation": "Avoid in wide-QRS TCA toxicity."
@@ -1133,10 +1133,10 @@
     {
       "question": "Donepezil adverse effects include:",
       "options": [
-        "Dry mouth, constipation",
+        "Mydriasis",
         "Urinary retention",
         "Nausea, diarrhea, bradycardia",
-        "Mydriasis"
+        "Dry mouth, constipation"
       ],
       "answer": 2,
       "explanation": "Cholinergic excess."
@@ -1144,97 +1144,97 @@
     {
       "question": "Bethanechol is contraindicated in:",
       "options": [
-        "Urinary retention from atony",
-        "Neurogenic bladder",
         "Postoperative ileus",
-        "Mechanical urinary obstruction"
+        "Neurogenic bladder",
+        "Mechanical urinary obstruction",
+        "Urinary retention from atony"
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "Increasing pressure against obstruction is dangerous."
     },
     {
       "question": "Which diuretic is used for hypercalcemia after saline hydration?",
       "options": [
-        "Loop diuretic",
-        "Thiazide",
         "Spironolactone",
-        "Amiloride"
+        "Loop diuretic",
+        "Amiloride",
+        "Thiazide"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "Loops increase calcium excretion."
     },
     {
       "question": "Which diuretic worsens gout most classically?",
       "options": [
-        "Loop only never",
         "Thiazide",
+        "Loop only never",
         "Amiloride",
         "Spironolactone"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Reduced urate excretion."
     },
     {
       "question": "Acetazolamide causes:",
       "options": [
-        "Metabolic alkalosis",
         "Hyperkalemia typical",
         "Metabolic acidosis and alkaline urine",
+        "Metabolic alkalosis",
         "Hypocalcemia"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "Carbonic anhydrase inhibition wastes bicarbonate."
     },
     {
       "question": "Mannitol is an:",
       "options": [
+        "Osmotic diuretic",
         "Loop diuretic",
         "ENaC blocker",
-        "Aldosterone antagonist",
-        "Osmotic diuretic"
+        "Aldosterone antagonist"
       ],
-      "answer": 3,
+      "answer": 0,
       "explanation": "Used for cerebral edema/raised ICP."
     },
     {
       "question": "Nitroprusside prolonged infusion toxicity:",
       "options": [
+        "Pulmonary fibrosis",
         "Cyanide accumulation",
         "Hyperkalemia",
-        "Pulmonary fibrosis",
         "Thyroid storm"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "Especially renal/hepatic dysfunction."
     },
     {
       "question": "Minoxidil topical adverse/benefit:",
       "options": [
         "Hair loss",
-        "Hair growth",
         "Miosis",
-        "Dry mouth"
+        "Dry mouth",
+        "Hair growth"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Hypertrichosis."
     },
     {
       "question": "Diltiazem is useful for AF rate control because it:",
       "options": [
-        "Increases SA automaticity",
         "Blocks potassium channels only",
-        "Slows AV nodal conduction",
-        "Is a pure arterial dilator"
+        "Is a pure arterial dilator",
+        "Increases SA automaticity",
+        "Slows AV nodal conduction"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "Non-dihydropyridine CCB."
     },
     {
       "question": "Nifedipine immediate-release in hypertensive urgency is avoided due to:",
       "options": [
+        "Bradycardia",
         "No efficacy",
         "Hyperkalemia",
-        "Bradycardia",
         "Unpredictable precipitous BP drop"
       ],
       "answer": 3,
@@ -1243,56 +1243,56 @@
     {
       "question": "Procainamide can cause:",
       "options": [
-        "Drug-induced lupus and QT prolongation",
         "Pulmonary fibrosis typical",
+        "Ototoxicity",
         "Gynecomastia",
-        "Ototoxicity"
+        "Drug-induced lupus and QT prolongation"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Class Ia adverse effects."
     },
     {
       "question": "Quinidine can increase digoxin levels by:",
       "options": [
-        "Increasing renal excretion",
         "Reducing digoxin clearance/displacing binding",
-        "Blocking absorption",
-        "Inducing metabolism"
+        "Increasing renal excretion",
+        "Inducing metabolism",
+        "Blocking absorption"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Interaction raises toxicity."
     },
     {
       "question": "Propafenone has additional:",
       "options": [
-        "Alpha agonism",
         "Muscarinic agonism",
-        "Beta-blocking activity",
-        "Calcium channel opening"
+        "Alpha agonism",
+        "Calcium channel opening",
+        "Beta-blocking activity"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "Class Ic with beta blockade."
     },
     {
       "question": "Dofetilide dose adjustment is based on:",
       "options": [
         "Liver enzymes only",
-        "Weight only",
         "Blood pressure",
-        "Creatinine clearance and QTc"
+        "Creatinine clearance and QTc",
+        "Weight only"
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "Renal elimination, torsades risk."
     },
     {
       "question": "Ibutilide is used for:",
       "options": [
-        "Pharmacologic cardioversion of AF/flutter",
         "Chronic HF",
         "Hypertension",
-        "Angina prophylaxis"
+        "Angina prophylaxis",
+        "Pharmacologic cardioversion of AF/flutter"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Class III IV agent."
     },
     {
@@ -1300,8 +1300,8 @@
       "options": [
         "Antimuscarinic action",
         "GI smooth muscle calcium blockade",
-        "Opioid effect",
-        "Reduced bile flow"
+        "Reduced bile flow",
+        "Opioid effect"
       ],
       "answer": 1,
       "explanation": "Common adverse effect."
@@ -1309,54 +1309,54 @@
     {
       "question": "Beta blockers reduce mortality post-MI mainly by:",
       "options": [
-        "Dissolving clot",
-        "Increasing contractility",
         "Reducing arrhythmia and myocardial oxygen demand",
-        "Blocking platelets"
+        "Increasing contractility",
+        "Blocking platelets",
+        "Dissolving clot"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "Anti-ischemic/antiarrhythmic."
     },
     {
       "question": "Which antianginal can cause methemoglobinemia rarely with nitrates?",
       "options": [
         "Ranolazine",
-        "Ivabradine",
+        "Nitrates at high exposure",
         "Amlodipine",
-        "Nitrates at high exposure"
+        "Ivabradine"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "Oxidize hemoglobin iron."
     },
     {
       "question": "Sildenafil plus nitrate causes:",
       "options": [
-        "Severe hypotension",
-        "Hypertension",
+        "Hyperkalemia",
         "Bradycardia only",
-        "Hyperkalemia"
+        "Hypertension",
+        "Severe hypotension"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Both increase cGMP pathway."
     },
     {
       "question": "Statins are contraindicated in:",
       "options": [
         "Diabetes",
+        "Post-MI",
         "Active liver disease/pregnancy caution",
-        "Hypertension",
-        "Post-MI"
+        "Hypertension"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Teratogenic concern and hepatic risk."
     },
     {
       "question": "Bile acid sequestrants can worsen:",
       "options": [
-        "Hypotension",
         "Bradycardia",
+        "Hypokalemia",
         "Hypertriglyceridemia",
-        "Hypokalemia"
+        "Hypotension"
       ],
       "answer": 2,
       "explanation": "Increase hepatic VLDL production."
@@ -1366,19 +1366,19 @@
       "options": [
         "ADP receptor",
         "Thromboxane synthesis",
-        "Factor Xa",
-        "Fibrinogen binding to platelets"
+        "Fibrinogen binding to platelets",
+        "Factor Xa"
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "Final common aggregation pathway."
     },
     {
       "question": "Ticagrelor differs from clopidogrel:",
       "options": [
         "Reversible P2Y12 blockade, not prodrug",
+        "IV only",
         "Irreversible COX blockade",
-        "Requires CYP2C19 activation",
-        "IV only"
+        "Requires CYP2C19 activation"
       ],
       "answer": 0,
       "explanation": "Faster, more potent; dyspnea can occur."
@@ -1386,31 +1386,31 @@
     {
       "question": "Prasugrel is contraindicated with prior:",
       "options": [
-        "Diabetes",
         "Stroke/TIA",
         "Hypertension",
+        "Diabetes",
         "Hyperlipidemia"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Bleeding risk."
     },
     {
       "question": "LMWH monitoring when needed uses:",
       "options": [
         "INR",
-        "aPTT routinely",
         "Anti-Xa level",
+        "aPTT routinely",
         "Platelet aggregation"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "Predictable pharmacokinetics."
     },
     {
       "question": "Heparin reversal agent:",
       "options": [
-        "Vitamin K",
         "Idarucizumab",
         "Andexanet",
+        "Vitamin K",
         "Protamine sulfate"
       ],
       "answer": 3,
@@ -1421,8 +1421,8 @@
       "options": [
         "Protein C",
         "Factor II",
-        "Platelets",
-        "Fibrinogen"
+        "Fibrinogen",
+        "Platelets"
       ],
       "answer": 0,
       "explanation": "Transient hypercoagulability."
@@ -1430,23 +1430,23 @@
     {
       "question": "DOACs compared with warfarin generally have:",
       "options": [
-        "Need INR monitoring",
         "Lower intracranial hemorrhage risk",
-        "More dietary interactions",
-        "Slower onset"
+        "Slower onset",
+        "Need INR monitoring",
+        "More dietary interactions"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Fixed dosing, fewer interactions."
     },
     {
       "question": "Clonidine also used for:",
       "options": [
-        "Glaucoma open angle only",
         "Asthma",
-        "ADHD and withdrawal symptoms",
-        "Myasthenia"
+        "Glaucoma open angle only",
+        "Myasthenia",
+        "ADHD and withdrawal symptoms"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "Central alpha-2 agonism."
     },
     {
@@ -1454,43 +1454,43 @@
       "options": [
         "M3 agonism",
         "Alpha-1 blockade",
-        "ENaC blockade",
-        "Beta-3 agonism detrusor relaxation"
+        "Beta-3 agonism detrusor relaxation",
+        "ENaC blockade"
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "Less dry mouth than antimuscarinics."
     },
     {
       "question": "Which drug causes miosis, salivation, diarrhea, and bronchospasm in overdose?",
       "options": [
-        "Pilocarpine",
         "Atropine",
-        "Scopolamine",
-        "Oxybutynin"
+        "Oxybutynin",
+        "Pilocarpine",
+        "Scopolamine"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Muscarinic agonist excess."
     },
     {
       "question": "Ephedrine acts partly by:",
       "options": [
         "Blocking acetylcholinesterase",
-        "Releasing norepinephrine indirectly",
         "Blocking alpha receptors",
-        "Inhibiting renin"
+        "Inhibiting renin",
+        "Releasing norepinephrine indirectly"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Mixed direct/indirect sympathomimetic."
     },
     {
       "question": "Cocaine cardiovascular toxicity is from:",
       "options": [
-        "Muscarinic agonism",
-        "Beta blockade",
         "Blocking norepinephrine reuptake causing sympathetic excess",
-        "Calcium channel blockade"
+        "Muscarinic agonism",
+        "Calcium channel blockade",
+        "Beta blockade"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "Hypertension, tachycardia, coronary spasm; benzodiazepines help."
     },
     {
@@ -1498,10 +1498,10 @@
       "options": [
         "Nonselective beta blocker",
         "Alpha agonist",
-        "Digoxin",
-        "Calcium channel blocker"
+        "Calcium channel blocker",
+        "Digoxin"
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "CCBs prevent spasm; beta blockers may worsen."
     }
   ]

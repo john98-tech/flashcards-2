@@ -407,20 +407,20 @@
     {
       "question": "A cell secreting large amounts of antibody will have abundant:",
       "options": [
+        "Lysosomes only",
         "Rough endoplasmic reticulum",
         "Smooth endoplasmic reticulum only",
-        "Lysosomes only",
         "Peroxisomes only"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "Plasma cells need RER for immunoglobulin synthesis."
     },
     {
       "question": "Steroid hormone-producing cells are rich in:",
       "options": [
-        "Rough endoplasmic reticulum only",
-        "Smooth endoplasmic reticulum and mitochondria with tubular cristae",
         "Golgi only",
+        "Smooth endoplasmic reticulum and mitochondria with tubular cristae",
+        "Rough endoplasmic reticulum only",
         "Centrioles"
       ],
       "answer": 1,
@@ -429,63 +429,63 @@
     {
       "question": "Cilia movement depends on:",
       "options": [
-        "Actin-myosin in microvilli",
-        "Intermediate filaments",
         "Dynein arms on 9+2 microtubules",
-        "Kinesin in axons only"
+        "Kinesin in axons only",
+        "Intermediate filaments",
+        "Actin-myosin in microvilli"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "Axonemal dynein drives ciliary beating."
     },
     {
       "question": "Primary cilia differ from motile cilia by:",
       "options": [
+        "9+0 pattern and sensory function",
         "9+2 pattern",
-        "Presence of dynein",
         "Location on sperm only",
-        "9+0 pattern and sensory function"
+        "Presence of dynein"
       ],
-      "answer": 3,
+      "answer": 0,
       "explanation": "Primary cilia are non-motile sensory organelles."
     },
     {
       "question": "Desmosomes link cells via:",
       "options": [
-        "Cadherins to intermediate filaments",
         "Integrins to laminin",
+        "Connexins",
         "Claudins",
-        "Connexins"
+        "Cadherins to intermediate filaments"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Desmosomal cadherins anchor keratin filaments."
     },
     {
       "question": "Gap junctions are composed of:",
       "options": [
-        "Claudins",
         "Connexins",
+        "Claudins",
         "Integrins",
         "Selectins"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Connexons allow ion and small molecule passage."
     },
     {
       "question": "Simple columnar epithelium with microvilli lines:",
       "options": [
-        "Alveoli",
-        "Bladder",
         "Small intestine",
+        "Bladder",
+        "Alveoli",
         "Esophagus"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "Enterocytes absorb via brush border."
     },
     {
       "question": "Stratified squamous non-keratinized epithelium lines:",
       "options": [
-        "Trachea",
         "Duodenum",
+        "Trachea",
         "Ureter",
         "Esophagus"
       ],
@@ -495,12 +495,12 @@
     {
       "question": "Keratinized stratified squamous epithelium is found in:",
       "options": [
-        "Skin epidermis",
-        "Vagina",
+        "Bladder",
         "Cornea only",
-        "Bladder"
+        "Skin epidermis",
+        "Vagina"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Keratin provides waterproof protection."
     },
     {
@@ -508,8 +508,8 @@
       "options": [
         "Cell rupture",
         "Loss of apical cytoplasm with secretion",
-        "Exocytosis only",
-        "No membrane loss"
+        "No membrane loss",
+        "Exocytosis only"
       ],
       "answer": 1,
       "explanation": "Mammary and apocrine sweat glands use apocrine mode."
@@ -517,67 +517,67 @@
     {
       "question": "Holocrine secretion is characteristic of:",
       "options": [
-        "Salivary glands",
-        "Pancreas",
+        "Thyroid",
         "Sebaceous glands",
-        "Thyroid"
+        "Salivary glands",
+        "Pancreas"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "Whole cell disintegrates into sebum."
     },
     {
       "question": "Merocrine secretion occurs by:",
       "options": [
-        "Cell rupture",
-        "Apical pinching",
         "Apoptosis",
-        "Exocytosis without cell loss"
+        "Cell rupture",
+        "Exocytosis without cell loss",
+        "Apical pinching"
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "Most glands are merocrine."
     },
     {
       "question": "Dense regular connective tissue is found in:",
       "options": [
-        "Tendons",
         "Dermis reticular layer",
+        "Adipose tissue",
         "Lymph node stroma",
-        "Adipose tissue"
+        "Tendons"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Parallel collagen resists unidirectional tension."
     },
     {
       "question": "Elastic fibers contain:",
       "options": [
-        "Type I collagen only",
-        "Elastin and fibrillin",
         "Keratin",
-        "Laminin"
+        "Laminin",
+        "Type I collagen only",
+        "Elastin and fibrillin"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Fibrillin microfibrils scaffold elastin."
     },
     {
       "question": "Marfan syndrome involves defective:",
       "options": [
         "Type I collagen",
-        "Elastin only",
         "Fibrillin-1",
+        "Elastin only",
         "Laminin"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "Fibrillin defect weakens elastic tissues and aorta."
     },
     {
       "question": "Osteogenesis imperfecta involves defective:",
       "options": [
-        "Type II collagen",
-        "Fibrillin",
         "Elastin",
-        "Type I collagen"
+        "Type II collagen",
+        "Type I collagen",
+        "Fibrillin"
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "Brittle bones from abnormal type I collagen."
     },
     {
@@ -594,65 +594,65 @@
     {
       "question": "Hyaline cartilage is found in:",
       "options": [
-        "Ear pinna",
-        "Articular surfaces and tracheal rings",
         "Intervertebral discs",
-        "Menisci only"
+        "Menisci only",
+        "Ear pinna",
+        "Articular surfaces and tracheal rings"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "It provides smooth low-friction surface."
     },
     {
       "question": "Perichondrium is absent in:",
       "options": [
-        "Tracheal cartilage",
+        "Costal cartilage",
         "Elastic cartilage of ear",
-        "Articular cartilage",
-        "Costal cartilage"
+        "Tracheal cartilage",
+        "Articular cartilage"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "Articular cartilage relies on synovial fluid nutrition."
     },
     {
       "question": "Intramembranous ossification forms:",
       "options": [
         "Long bones",
-        "Vertebrae only",
         "Ribs",
-        "Flat bones of skull"
+        "Flat bones of skull",
+        "Vertebrae only"
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "Mesenchyme directly becomes bone."
     },
     {
       "question": "Endochondral ossification begins with:",
       "options": [
-        "Cartilage model",
         "Mesenchymal sheet",
         "Fibrous membrane",
+        "Cartilage model",
         "Bone collar only"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Long bones replace cartilage with bone."
     },
     {
       "question": "Epiphyseal plate zone of hypertrophy is followed by:",
       "options": [
-        "Resting cartilage",
         "Calcification and ossification",
-        "Proliferation",
-        "Reserve zone"
+        "Reserve zone",
+        "Resting cartilage",
+        "Proliferation"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Hypertrophic chondrocytes calcify then bone forms."
     },
     {
       "question": "Parathyroid hormone increases bone resorption by:",
       "options": [
         "Directly activating osteoclast PTH receptors mainly",
-        "Inhibiting osteoclasts",
+        "Increasing calcitonin",
         "Stimulating osteoblast RANKL expression",
-        "Increasing calcitonin"
+        "Inhibiting osteoclasts"
       ],
       "answer": 2,
       "explanation": "RANKL activates osteoclasts."
@@ -660,53 +660,53 @@
     {
       "question": "Sarcomere A band contains:",
       "options": [
-        "Thin filaments only",
+        "Thick myosin filaments (with overlapping thin)",
         "Z discs",
         "Titin only",
-        "Thick myosin filaments (with overlapping thin)"
+        "Thin filaments only"
       ],
-      "answer": 3,
+      "answer": 0,
       "explanation": "A band length is constant in contraction."
     },
     {
       "question": "T-tubules in skeletal muscle are located at:",
       "options": [
-        "A-I junction",
         "Z disc",
         "M line",
+        "A-I junction",
         "Sarcoplasmic reticulum only"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Triads form at A-I junction in skeletal muscle."
     },
     {
       "question": "Cardiac muscle T-tubules are at:",
       "options": [
-        "A-I junction",
         "Z disc level, forming diads",
+        "A-I junction",
         "M line",
         "Intercalated disc"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Cardiac diads are at Z discs."
     },
     {
       "question": "Smooth muscle dense bodies anchor:",
       "options": [
-        "Myosin only",
-        "Microtubules",
         "Actin filaments",
-        "Intermediate filaments only"
+        "Intermediate filaments only",
+        "Myosin only",
+        "Microtubules"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "Dense bodies are smooth muscle Z-disc equivalents."
     },
     {
       "question": "Satellite cells in skeletal muscle function in:",
       "options": [
         "Myelination",
-        "Contraction",
         "Calcium storage",
+        "Contraction",
         "Regeneration after injury"
       ],
       "answer": 3,
@@ -716,9 +716,9 @@
       "question": "Myelin basic protein is a major component of:",
       "options": [
         "CNS myelin",
-        "Peripheral myelin only",
         "Axolemma",
-        "Astrocyte processes"
+        "Astrocyte processes",
+        "Peripheral myelin only"
       ],
       "answer": 0,
       "explanation": "MBP compacts CNS myelin."
@@ -728,8 +728,8 @@
       "options": [
         "Synapses",
         "Nodes of Ranvier",
-        "Axon hillock",
-        "Dendrites"
+        "Dendrites",
+        "Axon hillock"
       ],
       "answer": 1,
       "explanation": "Action potentials jump between nodes."
@@ -737,20 +737,20 @@
     {
       "question": "Largest leukocyte in blood is:",
       "options": [
-        "Neutrophil",
-        "Lymphocyte",
         "Monocyte",
-        "Eosinophil"
+        "Lymphocyte",
+        "Eosinophil",
+        "Neutrophil"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "Monocytes become macrophages in tissues."
     },
     {
       "question": "Neutrophil granules contain:",
       "options": [
+        "Insulin",
         "Histamine",
         "Heparin",
-        "Insulin",
         "Myeloperoxidase and defensins"
       ],
       "answer": 3,
@@ -759,42 +759,42 @@
     {
       "question": "Plasma cells are derived from:",
       "options": [
-        "B lymphocytes",
-        "T lymphocytes",
         "Monocytes",
-        "NK cells"
+        "NK cells",
+        "B lymphocytes",
+        "T lymphocytes"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "They secrete antibodies."
     },
     {
       "question": "Thymic cortex is densely packed with:",
       "options": [
-        "B follicles",
         "Immature T cells (thymocytes)",
         "Plasma cells",
-        "Red pulp"
+        "Red pulp",
+        "B follicles"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Positive selection occurs in cortex."
     },
     {
       "question": "Lymph node paracortex is rich in:",
       "options": [
-        "B follicles",
-        "Medullary cords",
         "T cells and high endothelial venules",
-        "Sinusoids"
+        "Sinusoids",
+        "Medullary cords",
+        "B follicles"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "T-cell zone with lymphocyte entry."
     },
     {
       "question": "Peyer patches are found in:",
       "options": [
         "Duodenum",
-        "Colon only",
         "Stomach",
+        "Colon only",
         "Ileum"
       ],
       "answer": 3,
@@ -803,23 +803,23 @@
     {
       "question": "M cells over Peyer patches function to:",
       "options": [
+        "Produce HCl",
         "Transport antigens to immune cells",
-        "Secrete mucus",
         "Absorb fat",
-        "Produce HCl"
+        "Secrete mucus"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "They sample luminal antigens."
     },
     {
       "question": "Epidermal stratum lucidum is prominent in:",
       "options": [
+        "Eyelid",
         "Thin skin",
-        "Thick skin of palms and soles",
         "Scalp",
-        "Eyelid"
+        "Thick skin of palms and soles"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Clear layer in thick skin."
     },
     {
@@ -827,17 +827,17 @@
       "options": [
         "Deep pressure",
         "Temperature",
-        "Light touch",
-        "Pain only"
+        "Pain only",
+        "Light touch"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "Located in dermal papillae."
     },
     {
       "question": "Pacinian corpuscles detect:",
       "options": [
-        "Light touch",
         "Itch",
+        "Light touch",
         "Cold",
         "Deep pressure and vibration"
       ],
@@ -858,10 +858,10 @@
     {
       "question": "Gastric parietal cells secrete:",
       "options": [
-        "Pepsinogen",
-        "HCl and intrinsic factor",
         "Gastrin",
-        "Mucus only"
+        "HCl and intrinsic factor",
+        "Mucus only",
+        "Pepsinogen"
       ],
       "answer": 1,
       "explanation": "Intrinsic factor needed for B12 absorption."
@@ -869,10 +869,10 @@
     {
       "question": "G cells secreting gastrin are in:",
       "options": [
-        "Fundus",
         "Duodenum only",
+        "Ileum",
         "Gastric antrum",
-        "Ileum"
+        "Fundus"
       ],
       "answer": 2,
       "explanation": "Antral G cells stimulate acid."
@@ -880,12 +880,12 @@
     {
       "question": "Villi are absent in:",
       "options": [
-        "Jejunum",
         "Ileum",
-        "Duodenum",
-        "Large intestine"
+        "Jejunum",
+        "Large intestine",
+        "Duodenum"
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "Colon has crypts but no villi."
     },
     {
@@ -902,75 +902,75 @@
     {
       "question": "Hepatic portal triad contains:",
       "options": [
-        "Central vein, sinusoid, bile duct",
-        "Portal vein, hepatic artery, bile duct",
+        "Portal vein only",
         "Hepatic vein, artery, duct",
-        "Portal vein only"
+        "Central vein, sinusoid, bile duct",
+        "Portal vein, hepatic artery, bile duct"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Triad at lobule periphery."
     },
     {
       "question": "Bile canaliculi are formed by:",
       "options": [
         "Sinusoidal endothelium",
+        "Stellate cells",
         "Kupffer cells",
-        "Adjacent hepatocyte membranes",
-        "Stellate cells"
+        "Adjacent hepatocyte membranes"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "Bile flows opposite to blood."
     },
     {
       "question": "Hepatic stellate (Ito) cells store:",
       "options": [
-        "Glycogen only",
         "Iron",
-        "Bile",
-        "Vitamin A"
+        "Vitamin A",
+        "Glycogen only",
+        "Bile"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "They also produce collagen in fibrosis."
     },
     {
       "question": "Pancreatic acinar cells secrete:",
       "options": [
-        "Digestive enzymes (zymogens)",
-        "Insulin",
         "Glucagon",
-        "Bicarbonate mainly"
+        "Digestive enzymes (zymogens)",
+        "Bicarbonate mainly",
+        "Insulin"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "Centroacinar/duct cells secrete bicarbonate."
     },
     {
       "question": "Delta cells of islets secrete:",
       "options": [
-        "Insulin",
-        "Somatostatin",
         "Glucagon",
-        "Pancreatic polypeptide"
+        "Insulin",
+        "Pancreatic polypeptide",
+        "Somatostatin"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Inhibits insulin and glucagon."
     },
     {
       "question": "Type I pneumocytes cover most alveolar surface and function in:",
       "options": [
         "Surfactant production",
+        "Mucus secretion",
         "Phagocytosis",
-        "Gas exchange",
-        "Mucus secretion"
+        "Gas exchange"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "Thin cells for diffusion."
     },
     {
       "question": "Alveolar macrophages are also called:",
       "options": [
-        "Club cells",
-        "Kupffer cells",
         "Microglia",
+        "Kupffer cells",
+        "Club cells",
         "Dust cells"
       ],
       "answer": 3,
@@ -979,42 +979,42 @@
     {
       "question": "Respiratory bronchioles differ from terminal bronchioles by:",
       "options": [
-        "Presence of alveoli in their walls",
+        "Stratified epithelium",
         "Cartilage plates",
-        "Goblet cells",
-        "Stratified epithelium"
+        "Presence of alveoli in their walls",
+        "Goblet cells"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Gas exchange begins there."
     },
     {
       "question": "Tracheal cartilage is:",
       "options": [
+        "Bone",
         "Complete rings of elastic cartilage",
-        "C-shaped hyaline cartilage",
         "Fibrocartilage",
-        "Bone"
+        "C-shaped hyaline cartilage"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Open posteriorly for esophagus expansion."
     },
     {
       "question": "Podocytes are epithelial cells of:",
       "options": [
         "Parietal layer",
-        "Proximal tubule",
         "Visceral layer of Bowman capsule",
-        "Collecting duct"
+        "Collecting duct",
+        "Proximal tubule"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "Foot processes form slit diaphragm."
     },
     {
       "question": "Proximal convoluted tubule has:",
       "options": [
-        "No microvilli",
-        "Thin squamous cells",
         "Intercalated cells",
+        "Thin squamous cells",
+        "No microvilli",
         "Brush border and abundant mitochondria"
       ],
       "answer": 3,
@@ -1023,42 +1023,42 @@
     {
       "question": "Macula densa cells sense:",
       "options": [
-        "NaCl in distal tubule",
-        "Blood pressure",
+        "Glucose",
         "Oxygen",
-        "Glucose"
+        "Blood pressure",
+        "NaCl in distal tubule"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Part of juxtaglomerular apparatus."
     },
     {
       "question": "Aldosterone acts mainly on:",
       "options": [
-        "Proximal tubule",
         "Collecting duct principal cells to retain Na+",
         "Loop of Henle thick limb",
+        "Proximal tubule",
         "Glomerulus"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Increases ENaC and Na/K ATPase."
     },
     {
       "question": "Anterior pituitary derives embryologically from:",
       "options": [
         "Neuroectoderm",
-        "Endoderm",
         "Rathke pouch (oral ectoderm)",
-        "Mesoderm"
+        "Mesoderm",
+        "Endoderm"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "Posterior pituitary is neuroectoderm."
     },
     {
       "question": "Thyroid follicular cells produce:",
       "options": [
-        "Calcitonin",
-        "PTH",
         "TSH",
+        "PTH",
+        "Calcitonin",
         "T3 and T4 from thyroglobulin"
       ],
       "answer": 3,
@@ -1078,34 +1078,34 @@
     {
       "question": "Zona reticularis secretes mainly:",
       "options": [
-        "Aldosterone",
-        "Adrenal androgens (DHEA)",
+        "Epinephrine",
         "Cortisol",
-        "Epinephrine"
+        "Adrenal androgens (DHEA)",
+        "Aldosterone"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Innermost cortex zone."
     },
     {
       "question": "Graafian follicle contains:",
       "options": [
+        "Zona pellucida absent",
         "Primordial oocyte only",
         "Corpus luteum",
-        "Secondary oocyte and antrum",
-        "Zona pellucida absent"
+        "Secondary oocyte and antrum"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "Mature antral follicle before ovulation."
     },
     {
       "question": "Zona pellucida is composed of:",
       "options": [
-        "Collagen",
-        "Keratin",
         "Elastin",
-        "Glycoproteins including ZP3 sperm receptor"
+        "Glycoproteins including ZP3 sperm receptor",
+        "Keratin",
+        "Collagen"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "Sperm binding triggers acrosome reaction."
     },
     {
@@ -1113,8 +1113,8 @@
       "options": [
         "Seminiferous tubules",
         "Epididymis",
-        "Seminal vesicles",
-        "Prostate"
+        "Prostate",
+        "Seminal vesicles"
       ],
       "answer": 0,
       "explanation": "Sertoli cells support developing sperm."
@@ -1122,141 +1122,141 @@
     {
       "question": "Prostate glands are:",
       "options": [
-        "Pure skeletal muscle",
-        "Tubuloalveolar glands in fibromuscular stroma",
         "Simple tubular only",
-        "Endocrine follicles"
+        "Endocrine follicles",
+        "Tubuloalveolar glands in fibromuscular stroma",
+        "Pure skeletal muscle"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Secretion contributes to semen."
     },
     {
       "question": "Endometrial spiral arteries supply:",
       "options": [
-        "Basal layer only",
-        "Myometrium",
         "Functional layer of endometrium",
-        "Cervix"
+        "Myometrium",
+        "Cervix",
+        "Basal layer only"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "Shed during menstruation."
     },
     {
       "question": "Cervical epithelium transformation zone is site of:",
       "options": [
-        "Ovulation",
-        "Implantation",
         "Fertilization",
-        "Most cervical cancers"
+        "Most cervical cancers",
+        "Ovulation",
+        "Implantation"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "Squamocolumnar junction."
     },
     {
       "question": "Elastic arteries include:",
       "options": [
+        "Capillaries",
         "Aorta and pulmonary artery",
         "Arterioles",
-        "Capillaries",
         "Venules"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "Windkessel function."
     },
     {
       "question": "Continuous capillaries are found in:",
       "options": [
-        "Liver",
         "Brain and muscle",
-        "Spleen",
-        "Bone marrow"
+        "Liver",
+        "Bone marrow",
+        "Spleen"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Tight junctions form blood-brain barrier."
     },
     {
       "question": "Sinusoidal capillaries are found in:",
       "options": [
-        "Brain",
-        "Lung",
         "Liver, spleen, bone marrow",
-        "Skin"
+        "Brain",
+        "Skin",
+        "Lung"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "Large fenestrations for cell passage."
     },
     {
       "question": "Fenestrated capillaries are found in:",
       "options": [
-        "Brain",
         "Skeletal muscle",
-        "Thymus",
-        "Glomerulus and endocrine glands"
+        "Glomerulus and endocrine glands",
+        "Brain",
+        "Thymus"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "Pores allow filtration/secretion."
     },
     {
       "question": "Purkinje fibers are specialized for:",
       "options": [
-        "Rapid conduction in ventricles",
         "Pacemaking in SA node",
         "Atrial contraction",
-        "Valve closure"
+        "Valve closure",
+        "Rapid conduction in ventricles"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Modified cardiac myocytes."
     },
     {
       "question": "Astrocyte foot processes contribute to:",
       "options": [
-        "Myelination",
-        "Blood-brain barrier",
+        "Phagocytosis",
         "CSF production",
-        "Phagocytosis"
+        "Blood-brain barrier",
+        "Myelination"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Along with tight junctions of endothelium."
     },
     {
       "question": "Ependymal cells line:",
       "options": [
         "Subarachnoid space",
+        "Peripheral nerves",
         "Dura",
-        "Ventricles and central canal",
-        "Peripheral nerves"
+        "Ventricles and central canal"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "Ciliated cells move CSF."
     },
     {
       "question": "Choroid plexus capillaries are:",
       "options": [
         "Continuous with tight junctions",
-        "Sinusoidal",
         "Absent",
-        "Fenestrated"
+        "Fenestrated",
+        "Sinusoidal"
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "Epithelium forms blood-CSF barrier."
     },
     {
       "question": "Retinal pigment epithelium functions to:",
       "options": [
-        "Phagocytose photoreceptor outer segments",
         "Detect light",
-        "Produce aqueous humor",
-        "Focus lens"
+        "Focus lens",
+        "Phagocytose photoreceptor outer segments",
+        "Produce aqueous humor"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Supports photoreceptors."
     },
     {
       "question": "Cochlear hair cells sit on:",
       "options": [
-        "Tectorial membrane",
-        "Basilar membrane",
         "Reissner membrane",
+        "Basilar membrane",
+        "Tectorial membrane",
         "Stria vascularis"
       ],
       "answer": 1,
@@ -1265,122 +1265,122 @@
     {
       "question": "Fertilization normally occurs in:",
       "options": [
-        "Uterus",
-        "Ovary",
+        "Cervix",
         "Ampulla of uterine tube",
-        "Cervix"
+        "Ovary",
+        "Uterus"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "Most common ectopic site also tube."
     },
     {
       "question": "Morula stage occurs at about:",
       "options": [
-        "Day 1",
-        "Day 7",
+        "Day 3-4, 16 cells",
         "Week 3",
-        "Day 3-4, 16 cells"
+        "Day 1",
+        "Day 7"
       ],
-      "answer": 3,
+      "answer": 0,
       "explanation": "Before blastocyst formation."
     },
     {
       "question": "Blastocyst inner cell mass becomes:",
       "options": [
+        "Yolk sac only",
         "Embryo proper",
-        "Placenta",
         "Amnion only",
-        "Yolk sac only"
+        "Placenta"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "Trophoblast becomes placenta."
     },
     {
       "question": "Primitive streak appears in:",
       "options": [
+        "Week 5",
         "Week 1",
         "Week 3",
-        "Week 5",
         "Week 8"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Marks start of gastrulation."
     },
     {
       "question": "Neural crest cells give rise to:",
       "options": [
         "CNS neurons",
-        "Epidermis",
         "Peripheral neurons, melanocytes, adrenal medulla",
+        "Epidermis",
         "Gut epithelium"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "Migratory multipotent cells."
     },
     {
       "question": "Somites give rise to:",
       "options": [
-        "Gut",
+        "Vertebrae, skeletal muscle, dermis",
         "Heart",
-        "Kidney",
-        "Vertebrae, skeletal muscle, dermis"
+        "Gut",
+        "Kidney"
       ],
-      "answer": 3,
+      "answer": 0,
       "explanation": "Paraxial mesoderm segments."
     },
     {
       "question": "Intermediate mesoderm gives rise to:",
       "options": [
-        "Kidneys and gonads",
-        "Heart",
         "Limbs",
-        "Vertebrae"
+        "Vertebrae",
+        "Kidneys and gonads",
+        "Heart"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Urogenital system."
     },
     {
       "question": "Lateral plate mesoderm gives rise to:",
       "options": [
-        "Vertebrae",
-        "Heart, blood vessels, limb skeleton",
+        "Gut epithelium",
         "Neural tube",
-        "Gut epithelium"
+        "Heart, blood vessels, limb skeleton",
+        "Vertebrae"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Splanchnic and somatic layers."
     },
     {
       "question": "First heart field forms:",
       "options": [
-        "Right ventricle only",
-        "Atria only",
         "Left ventricle mainly",
-        "Outflow tract"
+        "Atria only",
+        "Outflow tract",
+        "Right ventricle only"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "Second heart field adds RV and outflow."
     },
     {
       "question": "Atrial septum primum defect results in:",
       "options": [
         "VSD",
-        "PDA",
+        "Ostium primum ASD",
         "Tetralogy",
-        "Ostium primum ASD"
+        "PDA"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "Low atrial septal defect."
     },
     {
       "question": "Membranous ventricular septum defect is:",
       "options": [
-        "Most common VSD type",
         "Muscular VSD",
-        "ASD",
-        "Coarctation"
+        "Coarctation",
+        "Most common VSD type",
+        "ASD"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Near aortic valve."
     },
     {
@@ -1388,8 +1388,8 @@
       "options": [
         "ASD, PDA, coarctation, LVH",
         "VSD, overriding aorta, pulmonary stenosis, RV hypertrophy",
-        "TGA only",
-        "Ebstein anomaly"
+        "Ebstein anomaly",
+        "TGA only"
       ],
       "answer": 1,
       "explanation": "Caused by conotruncal malalignment."
@@ -1398,9 +1398,9 @@
       "question": "Ductus venosus shunts blood:",
       "options": [
         "Pulmonary artery to aorta",
-        "Right to left atrium",
+        "Portal vein to hepatic vein only",
         "Umbilical vein to inferior vena cava",
-        "Portal vein to hepatic vein only"
+        "Right to left atrium"
       ],
       "answer": 2,
       "explanation": "Bypasses liver sinusoids."
@@ -1409,31 +1409,31 @@
       "question": "Pharyngeal pouch 3 gives rise to:",
       "options": [
         "Superior parathyroid",
-        "Palatine tonsil",
         "Middle ear",
-        "Inferior parathyroid and thymus"
+        "Inferior parathyroid and thymus",
+        "Palatine tonsil"
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "Pouch 4 gives superior parathyroid."
     },
     {
       "question": "Pharyngeal pouch 1 gives rise to:",
       "options": [
-        "Middle ear cavity and auditory tube",
         "Thymus",
+        "Middle ear cavity and auditory tube",
         "Tonsil",
         "Parathyroid"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "First cleft gives external auditory meatus."
     },
     {
       "question": "DiGeorge syndrome involves defective development of:",
       "options": [
-        "1st arch only",
-        "3rd and 4th pharyngeal pouches",
         "Neural tube",
-        "Kidney"
+        "3rd and 4th pharyngeal pouches",
+        "Kidney",
+        "1st arch only"
       ],
       "answer": 1,
       "explanation": "Thymic and parathyroid hypoplasia, conotruncal defects."
@@ -1442,53 +1442,53 @@
       "question": "Midgut herniation and rotation occurs in:",
       "options": [
         "Week 3",
-        "Week 20",
         "Weeks 6-10",
+        "Week 20",
         "After birth"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "Physiologic umbilical herniation."
     },
     {
       "question": "Failure of midgut rotation can cause:",
       "options": [
-        "Hirschsprung",
-        "Omphalocele only",
         "Pyloric stenosis",
-        "Volvulus and malrotation"
+        "Omphalocele only",
+        "Volvulus and malrotation",
+        "Hirschsprung"
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "Narrow mesenteric base predisposes."
     },
     {
       "question": "Omphalocele differs from gastroschisis by:",
       "options": [
-        "Herniation covered by membrane at umbilicus",
         "No membrane, lateral defect",
+        "Only bowel, no liver",
         "Always lethal",
-        "Only bowel, no liver"
+        "Herniation covered by membrane at umbilicus"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Gastroschisis is uncovered, right of umbilicus."
     },
     {
       "question": "Lung development canalicular stage is when:",
       "options": [
-        "Trachea forms",
         "Respiratory bronchioles and capillaries form, viability begins",
+        "Trachea forms",
         "Alveoli multiply after birth",
         "Pleura forms"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Weeks 16-25 approx."
     },
     {
       "question": "Surfactant production matures around:",
       "options": [
         "Week 12",
-        "Week 20",
+        "Birth only",
         "Week 34-36",
-        "Birth only"
+        "Week 20"
       ],
       "answer": 2,
       "explanation": "Deficiency causes RDS in preterm."
@@ -1496,12 +1496,12 @@
     {
       "question": "Testis determination gene is:",
       "options": [
-        "AMH",
-        "Testosterone",
         "SOX9 only downstream",
-        "SRY on Y chromosome"
+        "Testosterone",
+        "SRY on Y chromosome",
+        "AMH"
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "SRY triggers Sertoli differentiation."
     }
   ]
