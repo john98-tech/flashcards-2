@@ -9,7 +9,7 @@ import { cn } from '@/lib/utils'
 const LINKS = [
   { href: '/', label: 'الرئيسية', icon: Home },
   { href: '/#flashcards', label: 'الكروت', icon: BookOpen },
-  { href: '/quiz', label: 'تحدي الأسئلة', icon: Trophy },
+  { href: '/quiz', label: 'أسئلة MCQ', icon: Trophy },
   { href: '/active-recall', label: 'التسميع النشط', icon: Zap },
   { href: '/about', label: 'عن الموقع', icon: null },
 ]

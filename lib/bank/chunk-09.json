@@ -1,0 +1,1508 @@
+{
+  "subject": "Physiology",
+  "topic": "Neurophysiology, muscle and senses",
+  "flashcards": [
+    {
+      "front": "What is the typical resting membrane potential of a neuron?",
+      "back": "About -70 mV inside relative to outside."
+    },
+    {
+      "front": "Which ion permeability mainly sets the resting membrane potential?",
+      "back": "Potassium permeability through leak channels, because the resting membrane is most permeable to K+."
+    },
+    {
+      "front": "What does the Na+/K+-ATPase transport per ATP hydrolysed?",
+      "back": "3 Na+ out of the cell and 2 K+ into the cell, making it electrogenic."
+    },
+    {
+      "front": "What is an ion's equilibrium potential?",
+      "back": "The membrane voltage at which electrical and chemical driving forces on that ion balance, so net flux is zero."
+    },
+    {
+      "front": "What are the approximate equilibrium potentials for K+ and Na+ in a typical neuron?",
+      "back": "EK is about -90 mV and ENa is about +60 mV."
+    },
+    {
+      "front": "What is the usual threshold for firing an action potential?",
+      "back": "About -55 mV at the axon initial segment."
+    },
+    {
+      "front": "What causes the rapid upstroke of an action potential?",
+      "back": "Opening of voltage-gated Na+ channels and Na+ influx, driving the membrane toward ENa."
+    },
+    {
+      "front": "What causes repolarisation of an action potential?",
+      "back": "Inactivation of voltage-gated Na+ channels plus opening of voltage-gated K+ channels with K+ efflux."
+    },
+    {
+      "front": "Why can the membrane hyperpolarise briefly after an action potential?",
+      "back": "Voltage-gated K+ channels remain open briefly, moving the potential toward EK."
+    },
+    {
+      "front": "Why is there an absolute refractory period?",
+      "back": "Voltage-gated Na+ channels are inactivated and cannot reopen until the membrane repolarises."
+    },
+    {
+      "front": "What characterises the relative refractory period?",
+      "back": "A stronger-than-normal stimulus can fire an action potential while some Na+ channels have recovered and K+ conductance is still high."
+    },
+    {
+      "front": "How does myelin speed conduction?",
+      "back": "It insulates internodes so action potentials regenerate only at nodes of Ranvier, called saltatory conduction."
+    },
+    {
+      "front": "What does the all-or-none law mean for action potentials?",
+      "back": "Once threshold is reached, a full-sized action potential fires; stronger stimuli increase frequency, not amplitude."
+    },
+    {
+      "front": "How do graded potentials differ from action potentials?",
+      "back": "Graded potentials vary in size, decay with distance, and can summate; action potentials are regenerative and propagate without decrement."
+    },
+    {
+      "front": "How do voltage-gated Na+ and K+ channels differ in gating?",
+      "back": "Na+ channels activate and then inactivate rapidly; delayed-rectifier K+ channels open more slowly and do not inactivate in the same rapid way."
+    },
+    {
+      "front": "What triggers neurotransmitter release at a chemical synapse?",
+      "back": "Presynaptic depolarisation opens voltage-gated Ca2+ channels; Ca2+ influx triggers vesicle fusion."
+    },
+    {
+      "front": "What ion movement usually produces an EPSP?",
+      "back": "Influx of cations, mainly Na+, through ligand-gated channels, depolarising the postsynaptic cell."
+    },
+    {
+      "front": "What produces an IPSP?",
+      "back": "Cl- influx or K+ efflux, hyperpolarising or shunting the postsynaptic membrane."
+    },
+    {
+      "front": "What is the difference between temporal and spatial summation?",
+      "back": "Temporal summation is repeated inputs from one synapse over time; spatial summation is simultaneous inputs from different synapses."
+    },
+    {
+      "front": "What is the main excitatory neurotransmitter in the CNS and its key receptors?",
+      "back": "Glutamate, acting on AMPA and NMDA ionotropic receptors and metabotropic receptors."
+    },
+    {
+      "front": "What is the main inhibitory neurotransmitter in the brain?",
+      "back": "GABA; GABA-A receptors are Cl- channels that inhibit postsynaptic firing."
+    },
+    {
+      "front": "Which inhibitory transmitter is especially important in the spinal cord?",
+      "back": "Glycine, which opens Cl- channels on motor neurons."
+    },
+    {
+      "front": "How do nicotinic and muscarinic acetylcholine receptors differ?",
+      "back": "Nicotinic receptors are ligand-gated cation channels; muscarinic receptors are G-protein-coupled receptors."
+    },
+    {
+      "front": "How is synaptic transmitter action terminated?",
+      "back": "By reuptake into terminals or glia, enzymatic breakdown in the cleft, and diffusion away."
+    },
+    {
+      "front": "What enzyme breaks down acetylcholine in the synaptic cleft?",
+      "back": "Acetylcholinesterase, splitting it into acetate and choline."
+    },
+    {
+      "front": "What is presynaptic inhibition?",
+      "back": "Reduced transmitter release from a terminal, often via reduced Ca2+ influx, without directly hyperpolarising the postsynaptic cell."
+    },
+    {
+      "front": "Why is the NMDA receptor special?",
+      "back": "It is blocked by Mg2+ at rest; depolarisation removes the block, allowing Ca2+ influx important for synaptic plasticity."
+    },
+    {
+      "front": "What receptor mediates the end-plate potential at the neuromuscular junction?",
+      "back": "Nicotinic acetylcholine receptors on the muscle end plate."
+    },
+    {
+      "front": "What is a quantum of acetylcholine release?",
+      "back": "The contents of one synaptic vesicle, producing a miniature end-plate potential."
+    },
+    {
+      "front": "Why does the neuromuscular junction have a high safety factor?",
+      "back": "The end-plate potential is normally much larger than needed to reach muscle threshold."
+    },
+    {
+      "front": "How does botulinum toxin cause paralysis?",
+      "back": "It prevents acetylcholine vesicle release from motor nerve terminals."
+    },
+    {
+      "front": "What is the defect in myasthenia gravis?",
+      "back": "Autoantibodies reduce functional nicotinic acetylcholine receptors, causing fatigable weakness."
+    },
+    {
+      "front": "How does curare-type blockade work?",
+      "back": "Competitive antagonism of nicotinic receptors prevents end-plate depolarisation."
+    },
+    {
+      "front": "How does succinylcholine block transmission?",
+      "back": "It persistently depolarises the end plate, inactivating Na+ channels and preventing further action potentials."
+    },
+    {
+      "front": "What happens when acetylcholinesterase is inhibited by organophosphates?",
+      "back": "Acetylcholine accumulates, causing excessive cholinergic stimulation then depolarisation block and weakness."
+    },
+    {
+      "front": "What is a motor unit?",
+      "back": "One alpha motor neuron and all the skeletal muscle fibres it innervates."
+    },
+    {
+      "front": "What is the size principle of motor unit recruitment?",
+      "back": "Small, fatigue-resistant motor units are recruited first, then larger more powerful units as force demand rises."
+    },
+    {
+      "front": "What defines a sarcomere?",
+      "back": "The segment of a myofibril between two adjacent Z discs."
+    },
+    {
+      "front": "Which band stays constant in length during skeletal muscle shortening?",
+      "back": "The A band, corresponding to the length of thick myosin filaments."
+    },
+    {
+      "front": "What happens to the I band and H zone during contraction?",
+      "back": "Both narrow or disappear as thin filaments slide over thick filaments; filament lengths themselves do not shorten."
+    },
+    {
+      "front": "Which troponin subunit binds Ca2+?",
+      "back": "Troponin C binds Ca2+, initiating movement of tropomyosin."
+    },
+    {
+      "front": "What does tropomyosin do at rest?",
+      "back": "It covers myosin-binding sites on actin, preventing cross-bridge formation."
+    },
+    {
+      "front": "What role does ATP binding play in the cross-bridge cycle?",
+      "back": "ATP binding to myosin causes detachment from actin."
+    },
+    {
+      "front": "What role does ATP hydrolysis play in the cross-bridge cycle?",
+      "back": "It cocks the myosin head into its high-energy position, ready for the power stroke."
+    },
+    {
+      "front": "When does the myosin power stroke occur?",
+      "back": "On release of Pi and ADP after myosin binds actin, pulling the thin filament toward the sarcomere centre."
+    },
+    {
+      "front": "Why does rigor mortis occur?",
+      "back": "After death ATP is depleted, so myosin heads cannot detach from actin and muscles stiffen."
+    },
+    {
+      "front": "How does excitation reach Ca2+ release in skeletal muscle?",
+      "back": "The action potential travels down T-tubules, DHPR voltage sensors activate RyR1 channels, releasing Ca2+ from the sarcoplasmic reticulum."
+    },
+    {
+      "front": "How does skeletal muscle relax?",
+      "back": "SERCA pumps Ca2+ back into the sarcoplasmic reticulum using ATP, so troponin releases Ca2+ and tropomyosin re-covers actin."
+    },
+    {
+      "front": "What are type I muscle fibres like?",
+      "back": "Slow, oxidative, rich in mitochondria and myoglobin, and fatigue-resistant."
+    },
+    {
+      "front": "What are type IIx muscle fibres like?",
+      "back": "Fast, glycolytic, powerful, and rapidly fatiguing."
+    },
+    {
+      "front": "What is the difference between isometric and isotonic contraction?",
+      "back": "Isometric contraction generates force without length change; isotonic contraction shortens against a constant load."
+    },
+    {
+      "front": "Why is there an optimal sarcomere length for force?",
+      "back": "Optimal overlap maximises cross-bridges; too stretched or too shortened reduces effective overlap."
+    },
+    {
+      "front": "What is fused tetanus?",
+      "back": "Sustained maximal contraction when stimuli arrive so frequently that Ca2+ stays elevated and twitches merge."
+    },
+    {
+      "front": "How is smooth muscle contraction switched on without troponin?",
+      "back": "Ca2+-calmodulin activates myosin light-chain kinase, which phosphorylates myosin so it can interact with actin."
+    },
+    {
+      "front": "What is the latch state in smooth muscle?",
+      "back": "A low-ATP state maintaining tone economically after initial contraction."
+    },
+    {
+      "front": "What distinguishes single-unit from multiunit smooth muscle?",
+      "back": "Single-unit smooth muscle has many gap junctions and contracts as a syncytium; multiunit fibres are more independently controlled by nerves."
+    },
+    {
+      "front": "Why does cardiac muscle have a long plateau and refractory period?",
+      "back": "L-type Ca2+ influx sustains depolarisation, preventing tetanus and allowing filling between beats."
+    },
+    {
+      "front": "What generates the SA node pacemaker potential?",
+      "back": "Funny If Na+ current, declining K+ efflux, and T- then L-type Ca2+ currents gradually depolarise the cell to threshold."
+    },
+    {
+      "front": "What do intercalated discs do in cardiac muscle?",
+      "back": "Gap junctions electrically couple cells and desmosomes mechanically join them, so the heart acts as a functional syncytium."
+    },
+    {
+      "front": "Where does Ca2+ for smooth muscle contraction come from?",
+      "back": "Both extracellular influx through voltage- and ligand-gated channels and release from the sarcoplasmic reticulum, often via IP3."
+    },
+    {
+      "front": "How do cardiac and skeletal muscle cells differ structurally?",
+      "back": "Cardiac cells are branched, striated, usually single central nucleus and involuntary; skeletal fibres are long, multinucleated with peripheral nuclei and voluntary."
+    },
+    {
+      "front": "What is the stretch reflex pathway?",
+      "back": "Muscle spindle Ia afferents monosynaptically excite alpha motor neurons of the same muscle, causing contraction when stretched."
+    },
+    {
+      "front": "What does the Golgi tendon organ do?",
+      "back": "It senses tension via Ib afferents and inhibits the same muscle, protecting against excessive force."
+    },
+    {
+      "front": "What is the flexor withdrawal reflex?",
+      "back": "A polysynaptic nociceptive reflex flexing the stimulated limb, with crossed extension of the opposite limb for support."
+    },
+    {
+      "front": "What do muscle spindles and gamma motor neurons do?",
+      "back": "Spindles sense muscle length and rate of stretch; gamma neurons adjust spindle sensitivity during contraction."
+    },
+    {
+      "front": "What are the five components of a reflex arc?",
+      "back": "Receptor, afferent neuron, integrating centre, efferent neuron, and effector."
+    },
+    {
+      "front": "What reflex changes suggest an upper motor neuron lesion?",
+      "back": "Brisk reflexes, clonus, increased tone, and an extensor plantar response."
+    },
+    {
+      "front": "What reflex changes suggest a lower motor neuron lesion?",
+      "back": "Reduced or absent reflexes, flaccid weakness, and muscle wasting."
+    },
+    {
+      "front": "How does the baroreceptor reflex respond to raised blood pressure?",
+      "back": "Carotid and aortic baroreceptors increase vagal and decrease sympathetic outflow, slowing heart rate and vasodilating."
+    },
+    {
+      "front": "Where does sympathetic outflow arise and how are its neurons arranged?",
+      "back": "Thoracolumbar T1-L2; short preganglionic and long postganglionic fibres."
+    },
+    {
+      "front": "Where does parasympathetic outflow arise and how are its neurons arranged?",
+      "back": "Craniosacral, via cranial nerves III, VII, IX, X and S2-S4; long preganglionic and short postganglionic fibres."
+    },
+    {
+      "front": "What transmitters do autonomic pre- and postganglionic neurons use?",
+      "back": "All preganglionic neurons release acetylcholine onto nicotinic receptors; sympathetic postganglionic mainly noradrenaline, parasympathetic postganglionic acetylcholine."
+    },
+    {
+      "front": "Which receptors mediate parasympathetic effects on target organs?",
+      "back": "Muscarinic receptors."
+    },
+    {
+      "front": "What does alpha-1 receptor activation do?",
+      "back": "Gq signalling causes vasoconstriction, pupillary dilation, and sphincter contraction."
+    },
+    {
+      "front": "What does alpha-2 receptor activation do?",
+      "back": "Gi signalling, mainly presynaptically, inhibits noradrenaline release and reduces sympathetic outflow."
+    },
+    {
+      "front": "What does beta-1 receptor activation do?",
+      "back": "Gs signalling increases heart rate, contractility, conduction velocity, and renin release."
+    },
+    {
+      "front": "What does beta-2 receptor activation do?",
+      "back": "Gs signalling relaxes bronchial, uterine and some vascular smooth muscle and promotes glycogenolysis."
+    },
+    {
+      "front": "What does M2 receptor activation do in the heart?",
+      "back": "Gi signalling slows SA node firing and AV conduction."
+    },
+    {
+      "front": "What does M3 receptor activation do?",
+      "back": "Gq signalling constricts the pupil and bronchi, increases gut motility and secretions, and contracts the bladder detrusor."
+    },
+    {
+      "front": "Why is the adrenal medulla like a sympathetic ganglion?",
+      "back": "Its chromaffin cells receive preganglionic cholinergic input and secrete adrenaline and noradrenaline into blood."
+    },
+    {
+      "front": "How do sympathetic and parasympathetic activity differ overall?",
+      "back": "Sympathetic prepares for fight or flight; parasympathetic supports rest, digestion, and energy storage."
+    },
+    {
+      "front": "What is sensory transduction and adaptation?",
+      "back": "Transduction converts a stimulus into a receptor potential; adaptation is declining response during a maintained stimulus, rapid in phasic and slow in tonic receptors."
+    },
+    {
+      "front": "What do Meissner corpuscles and Pacinian corpuscles detect?",
+      "back": "Meissner corpuscles detect light touch and flutter; Pacinian corpuscles detect deep pressure and high-frequency vibration."
+    },
+    {
+      "front": "Which receptors provide proprioception?",
+      "back": "Muscle spindles, Golgi tendon organs, and joint receptors signal position and movement."
+    },
+    {
+      "front": "How do A-delta and C fibres differ in pain?",
+      "back": "A-delta fibres carry fast, sharp, well-localised pain; C fibres carry slow, dull, poorly localised pain."
+    },
+    {
+      "front": "What does the dorsal column-medial lemniscus pathway carry and where does it cross?",
+      "back": "Fine touch, vibration and proprioception; it crosses in the medulla."
+    },
+    {
+      "front": "What does the spinothalamic tract carry and where does it cross?",
+      "back": "Pain, temperature and crude touch; it crosses near its spinal segment in the anterior white commissure."
+    },
+    {
+      "front": "What is gate control of pain?",
+      "back": "Activity in large touch fibres activates inhibitory interneurons in the dorsal horn, reducing pain transmission."
+    },
+    {
+      "front": "Why does visceral pain get referred to skin?",
+      "back": "Visceral and somatic afferents converge on the same spinal neurons, so the brain misattributes the source."
+    },
+    {
+      "front": "How does light hyperpolarise a photoreceptor?",
+      "back": "Light activates rhodopsin and transducin, lowering cGMP and closing Na+ channels that were open in darkness."
+    },
+    {
+      "front": "How do rods and cones differ?",
+      "back": "Rods mediate sensitive dim-light vision mainly in the periphery; cones mediate colour and high acuity, concentrated in the fovea."
+    },
+    {
+      "front": "Trace the visual pathway to cortex.",
+      "back": "Retina, optic nerve, chiasm where nasal fibres cross, optic tract, lateral geniculate nucleus, optic radiations, occipital visual cortex."
+    },
+    {
+      "front": "What happens during accommodation for near vision?",
+      "back": "Ciliary muscle contracts, zonular tension falls, and the lens becomes rounder and more powerful."
+    },
+    {
+      "front": "How do cochlear hair cells transduce sound?",
+      "back": "Bending stereocilia opens tip-link channels; K+ influx from K+-rich endolymph depolarises the hair cell."
+    },
+    {
+      "front": "What is tonotopy in the cochlea and how does the middle ear help?",
+      "back": "The basilar membrane base responds to high frequencies and apex to low; ossicles match impedance from air to cochlear fluid."
+    },
+    {
+      "front": "What does the cerebellum do and what happens when it is damaged?",
+      "back": "It coordinates movement, balance and error correction; damage causes ataxia, intention tremor and dysmetria."
+    },
+    {
+      "front": "What do the basal ganglia do and what happens in Parkinson disease?",
+      "back": "They facilitate desired movement and suppress unwanted movement; dopamine loss causes bradykinesia, rigidity and resting tremor."
+    },
+    {
+      "front": "Where are primary motor and somatosensory cortex?",
+      "back": "Motor cortex is in the precentral gyrus; somatosensory cortex is in the postcentral gyrus, both somatotopically organised."
+    },
+    {
+      "front": "What do Broca and Wernicke areas do?",
+      "back": "Broca area supports speech production; Wernicke area supports language comprehension, usually in the dominant hemisphere."
+    },
+    {
+      "front": "How do NREM and REM sleep differ?",
+      "back": "NREM includes slow-wave deep sleep with reduced activity; REM has rapid eye movements, vivid dreaming, brain activation and skeletal muscle atonia, in roughly 90-minute cycles."
+    }
+  ],
+  "mcqs": [
+    {
+      "question": "A neuron at rest is most permeable to which ion?",
+      "options": [
+        "K+",
+        "Na+",
+        "Ca2+",
+        "Cl-"
+      ],
+      "answer": 0,
+      "explanation": "Resting permeability is highest for K+ through leak channels, pulling the potential toward EK."
+    },
+    {
+      "question": "The Na+/K+-ATPase moves ions in which ratio?",
+      "options": [
+        "2 Na+ out, 3 K+ in",
+        "3 Na+ in, 2 K+ out",
+        "3 Na+ out, 2 K+ in",
+        "1 Na+ out, 1 K+ in"
+      ],
+      "answer": 2,
+      "explanation": "Each ATP exports three sodium ions and imports two potassium ions."
+    },
+    {
+      "question": "If extracellular K+ rises markedly, the resting potential will:",
+      "options": [
+        "Hyperpolarise",
+        "Depolarise",
+        "Become exactly 0 mV always",
+        "Not change"
+      ],
+      "answer": 1,
+      "explanation": "Raised extracellular K+ makes EK less negative, depolarising the membrane."
+    },
+    {
+      "question": "The upstroke of a neuronal action potential is mainly due to:",
+      "options": [
+        "Voltage-gated K+ efflux",
+        "Ca2+ efflux",
+        "Cl- influx",
+        "Voltage-gated Na+ influx"
+      ],
+      "answer": 3,
+      "explanation": "Rapid Na+ channel opening drives the membrane toward ENa."
+    },
+    {
+      "question": "Repolarisation is mainly due to:",
+      "options": [
+        "Na+ influx",
+        "K+ efflux and Na+ channel inactivation",
+        "Ca2+ influx through NMDA receptors",
+        "Closure of all K+ channels"
+      ],
+      "answer": 1,
+      "explanation": "Delayed K+ channels open while Na+ channels inactivate."
+    },
+    {
+      "question": "During the absolute refractory period, a second action potential:",
+      "options": [
+        "Cannot be fired at any stimulus strength",
+        "Needs a weaker stimulus",
+        "Has double amplitude",
+        "Travels backwards only"
+      ],
+      "answer": 0,
+      "explanation": "Inactivated Na+ channels must recover before another spike is possible."
+    },
+    {
+      "question": "Saltatory conduction occurs because action potentials regenerate at:",
+      "options": [
+        "Internodes",
+        "Synaptic boutons",
+        "Dendritic spines",
+        "Nodes of Ranvier"
+      ],
+      "answer": 3,
+      "explanation": "Myelin insulates internodes, so regeneration is nodal."
+    },
+    {
+      "question": "Increasing stimulus strength above threshold mainly increases:",
+      "options": [
+        "Action potential amplitude",
+        "Resting potential",
+        "Action potential frequency",
+        "Myelin thickness"
+      ],
+      "answer": 2,
+      "explanation": "Action potentials are all-or-none; coding is by frequency."
+    },
+    {
+      "question": "A local anaesthetic such as lidocaine blocks conduction by:",
+      "options": [
+        "Blocking voltage-gated Na+ channels",
+        "Blocking acetylcholinesterase",
+        "Opening GABA-A channels",
+        "Inhibiting SERCA"
+      ],
+      "answer": 0,
+      "explanation": "Na+ channel blockade prevents action potential propagation."
+    },
+    {
+      "question": "Hyperkalaemia can cause weakness mainly by:",
+      "options": [
+        "Hyperpolarising membranes permanently",
+        "Blocking Ca2+ release only",
+        "Depolarising membranes and inactivating Na+ channels",
+        "Destroying myelin"
+      ],
+      "answer": 2,
+      "explanation": "Sustained depolarisation leaves Na+ channels inactivated."
+    },
+    {
+      "question": "An EPSP is most often produced by opening channels permeable to:",
+      "options": [
+        "Cl- only",
+        "Na+ and K+ cations",
+        "Ca2+ only in the postsynaptic density always",
+        "H+ only"
+      ],
+      "answer": 1,
+      "explanation": "Glutamate receptors allow cation influx, net depolarising the cell."
+    },
+    {
+      "question": "An IPSP can result from opening:",
+      "options": [
+        "Voltage-gated Na+ channels",
+        "L-type Ca2+ channels",
+        "Funny channels",
+        "Cl- channels"
+      ],
+      "answer": 3,
+      "explanation": "Cl- influx or K+ efflux inhibits firing."
+    },
+    {
+      "question": "Repeated stimuli from one synapse adding together is:",
+      "options": [
+        "Spatial summation",
+        "Temporal summation",
+        "Saltatory conduction",
+        "Facilitation of myelin"
+      ],
+      "answer": 1,
+      "explanation": "Inputs close in time summate at the axon hillock."
+    },
+    {
+      "question": "The main excitatory transmitter in the CNS is:",
+      "options": [
+        "Glutamate",
+        "GABA",
+        "Glycine",
+        "Dopamine only"
+      ],
+      "answer": 0,
+      "explanation": "Glutamate mediates most fast excitatory transmission."
+    },
+    {
+      "question": "The main inhibitory transmitter in the cerebral cortex is:",
+      "options": [
+        "Glutamate",
+        "Acetylcholine",
+        "Noradrenaline",
+        "GABA"
+      ],
+      "answer": 3,
+      "explanation": "GABA-A Cl- channels mediate fast inhibition."
+    },
+    {
+      "question": "NMDA receptor Ca2+ influx requires:",
+      "options": [
+        "Hyperpolarisation",
+        "Absence of glutamate",
+        "Depolarisation to remove Mg2+ block",
+        "Blockade of AMPA receptors"
+      ],
+      "answer": 2,
+      "explanation": "Mg2+ blocks NMDA channels at resting potential."
+    },
+    {
+      "question": "Presynaptic transmitter release requires influx of:",
+      "options": [
+        "Ca2+",
+        "Na+ into vesicles",
+        "Cl-",
+        "K+ into the cleft"
+      ],
+      "answer": 0,
+      "explanation": "Ca2+ entry triggers vesicle fusion with the membrane."
+    },
+    {
+      "question": "Acetylcholine in the cleft is removed mainly by:",
+      "options": [
+        "Reuptake of intact acetylcholine",
+        "Monoamine oxidase",
+        "Acetylcholinesterase",
+        "SERCA"
+      ],
+      "answer": 2,
+      "explanation": "The enzyme splits acetylcholine into acetate and choline."
+    },
+    {
+      "question": "Serotonin and dopamine synaptic action is commonly terminated by:",
+      "options": [
+        "Acetylcholinesterase",
+        "Presynaptic reuptake transporters",
+        "Myelin",
+        "Gap junctions"
+      ],
+      "answer": 1,
+      "explanation": "Monoamine transporters recycle transmitter into terminals."
+    },
+    {
+      "question": "Presynaptic inhibition typically reduces:",
+      "options": [
+        "Postsynaptic receptor number instantly",
+        "Axon diameter",
+        "Resting potential of all cells",
+        "Transmitter release"
+      ],
+      "answer": 3,
+      "explanation": "Less Ca2+ entry means fewer vesicles released."
+    },
+    {
+      "question": "At the neuromuscular junction, acetylcholine binds:",
+      "options": [
+        "Muscarinic M2 receptors",
+        "Nicotinic receptors",
+        "Beta-1 receptors",
+        "GABA-A receptors"
+      ],
+      "answer": 1,
+      "explanation": "End-plate nicotinic channels depolarise muscle."
+    },
+    {
+      "question": "A miniature end-plate potential reflects:",
+      "options": [
+        "Release of one vesicle of acetylcholine",
+        "One muscle action potential",
+        "One motor unit twitch",
+        "Opening of RyR channels"
+      ],
+      "answer": 0,
+      "explanation": "Each quantum produces a small depolarisation."
+    },
+    {
+      "question": "Myasthenia gravis causes weakness because of antibodies against:",
+      "options": [
+        "Voltage-gated Ca2+ channels in muscle only",
+        "Myosin heads",
+        "Acetylcholinesterase genes",
+        "Nicotinic acetylcholine receptors"
+      ],
+      "answer": 3,
+      "explanation": "Fewer receptors reduce the end-plate potential safety factor."
+    },
+    {
+      "question": "Botulinum toxin paralyses muscle by:",
+      "options": [
+        "Blocking nicotinic receptors competitively",
+        "Inhibiting acetylcholinesterase",
+        "Preventing acetylcholine release",
+        "Blocking SERCA"
+      ],
+      "answer": 2,
+      "explanation": "Cleavage of release proteins stops vesicle fusion."
+    },
+    {
+      "question": "A non-depolarising neuromuscular blocker such as vecuronium:",
+      "options": [
+        "Competitively antagonises nicotinic receptors",
+        "Persistently depolarises the end plate",
+        "Increases acetylcholine release",
+        "Blocks RyR1"
+      ],
+      "answer": 0,
+      "explanation": "It occupies receptors without activating them."
+    },
+    {
+      "question": "Succinylcholine initially causes fasciculations because it:",
+      "options": [
+        "Blocks acetylcholine release",
+        "Hyperpolarises muscle",
+        "Depolarises the end plate",
+        "Inhibits myosin ATPase"
+      ],
+      "answer": 2,
+      "explanation": "Persistent depolarisation first triggers then blocks firing."
+    },
+    {
+      "question": "Organophosphate poisoning features excess:",
+      "options": [
+        "Dopamine blockade",
+        "Cholinergic stimulation",
+        "GABA excess only",
+        "Insulin secretion alone"
+      ],
+      "answer": 1,
+      "explanation": "Acetylcholinesterase inhibition raises acetylcholine everywhere."
+    },
+    {
+      "question": "A motor unit consists of:",
+      "options": [
+        "One sarcomere",
+        "All fibres in a muscle",
+        "One sensory neuron and a spindle",
+        "One motor neuron and its muscle fibres"
+      ],
+      "answer": 3,
+      "explanation": "Force is graded by recruiting motor units."
+    },
+    {
+      "question": "Recruitment order normally follows:",
+      "options": [
+        "Large units before small",
+        "Small units before large units",
+        "Random order",
+        "Fast units only"
+      ],
+      "answer": 1,
+      "explanation": "The size principle gives fine control at low force."
+    },
+    {
+      "question": "Lambert-Eaton syndrome weakens muscle by antibodies against:",
+      "options": [
+        "Presynaptic voltage-gated Ca2+ channels",
+        "Nicotinic receptors",
+        "Troponin C",
+        "Dystrophin"
+      ],
+      "answer": 0,
+      "explanation": "Reduced Ca2+ entry reduces acetylcholine release."
+    },
+    {
+      "question": "During sarcomere shortening, which structure does not change length?",
+      "options": [
+        "I band",
+        "H zone",
+        "Distance between Z discs",
+        "A band"
+      ],
+      "answer": 3,
+      "explanation": "Thick filament length is constant; sliding changes overlap."
+    },
+    {
+      "question": "Ca2+ initiates skeletal contraction by binding:",
+      "options": [
+        "Tropomyosin directly as an enzyme",
+        "Myosin light-chain kinase",
+        "Troponin C",
+        "Calmodulin only"
+      ],
+      "answer": 2,
+      "explanation": "Troponin C binding moves tropomyosin off actin sites."
+    },
+    {
+      "question": "ATP binding to myosin causes:",
+      "options": [
+        "Detachment from actin",
+        "Power stroke",
+        "Ca2+ release",
+        "Tropomyosin movement"
+      ],
+      "answer": 0,
+      "explanation": "Without ATP, cross-bridges remain attached in rigor."
+    },
+    {
+      "question": "The power stroke is associated with release of:",
+      "options": [
+        "ATP binding",
+        "Ca2+ from troponin",
+        "Pi and ADP",
+        "Acetylcholine"
+      ],
+      "answer": 2,
+      "explanation": "Product release drives the myosin head swing."
+    },
+    {
+      "question": "Excitation-contraction coupling in skeletal muscle uses:",
+      "options": [
+        "IP3 only",
+        "DHPR activation of RyR1",
+        "Calmodulin-MLCK",
+        "M3 receptors"
+      ],
+      "answer": 1,
+      "explanation": "T-tubule voltage sensors open sarcoplasmic reticulum Ca2+ channels."
+    },
+    {
+      "question": "Relaxation requires SERCA to:",
+      "options": [
+        "Release Ca2+ into cytosol",
+        "Break down acetylcholine",
+        "Phosphorylate myosin",
+        "Pump Ca2+ into the sarcoplasmic reticulum"
+      ],
+      "answer": 3,
+      "explanation": "Lower cytosolic Ca2+ lets tropomyosin re-block actin."
+    },
+    {
+      "question": "Rigor mortis is due to:",
+      "options": [
+        "Excess ATP",
+        "ATP depletion preventing cross-bridge detachment",
+        "Ca2+ removal",
+        "Myelin loss"
+      ],
+      "answer": 1,
+      "explanation": "Myosin stays bound to actin without ATP."
+    },
+    {
+      "question": "Type I fibres are best suited for:",
+      "options": [
+        "Sustained posture and endurance",
+        "Brief maximal sprinting",
+        "Anaerobic power only",
+        "Rapid eye movement"
+      ],
+      "answer": 0,
+      "explanation": "Oxidative fibres resist fatigue."
+    },
+    {
+      "question": "Force is maximal at optimal sarcomere length because:",
+      "options": [
+        "Filaments are longest",
+        "Ca2+ is absent",
+        "ATP is not needed",
+        "Cross-bridge overlap is optimal"
+      ],
+      "answer": 3,
+      "explanation": "Too much or too little overlap reduces force."
+    },
+    {
+      "question": "Fused tetanus in skeletal muscle occurs when:",
+      "options": [
+        "A single twitch is very large",
+        "ATP is absent",
+        "Stimuli repeat before relaxation, keeping Ca2+ high",
+        "Motor neurons are cut"
+      ],
+      "answer": 2,
+      "explanation": "Summation merges twitches into sustained force."
+    },
+    {
+      "question": "Smooth muscle contraction is activated by Ca2+ binding to:",
+      "options": [
+        "Calmodulin",
+        "Troponin C",
+        "Tropomyosin",
+        "Dystrophin"
+      ],
+      "answer": 0,
+      "explanation": "Ca2+-calmodulin activates myosin light-chain kinase."
+    },
+    {
+      "question": "Myosin light-chain kinase in smooth muscle:",
+      "options": [
+        "Pumps Ca2+ into SR",
+        "Breaks down acetylcholine",
+        "Phosphorylates myosin",
+        "Opens nicotinic channels"
+      ],
+      "answer": 2,
+      "explanation": "Phosphorylated myosin can interact with actin."
+    },
+    {
+      "question": "The latch state allows smooth muscle to:",
+      "options": [
+        "Contract faster than skeletal muscle",
+        "Maintain tone with low ATP use",
+        "Fire action potentials continuously",
+        "Avoid Ca2+ entirely"
+      ],
+      "answer": 1,
+      "explanation": "Slow cross-bridge cycling economises energy."
+    },
+    {
+      "question": "Cardiac muscle cannot be tetanised mainly because of its:",
+      "options": [
+        "Lack of actin",
+        "Lack of Ca2+",
+        "Multinucleated fibres",
+        "Long refractory period"
+      ],
+      "answer": 3,
+      "explanation": "The plateau prevents summation of beats."
+    },
+    {
+      "question": "The cardiac action potential plateau is maintained by:",
+      "options": [
+        "Funny current only",
+        "L-type Ca2+ influx",
+        "Cl- influx",
+        "Na+/K+-ATPase stopping"
+      ],
+      "answer": 1,
+      "explanation": "Ca2+ entry balances K+ efflux during phase 2."
+    },
+    {
+      "question": "SA node pacemaking involves the funny current carried mainly by:",
+      "options": [
+        "Na+ influx through HCN channels",
+        "Cl- efflux",
+        "Ca2+ efflux",
+        "K+ influx only"
+      ],
+      "answer": 0,
+      "explanation": "If depolarises the cell during diastole."
+    },
+    {
+      "question": "Gap junctions in cardiac muscle allow:",
+      "options": [
+        "Tendon attachment",
+        "Acetylcholine storage",
+        "Myelin formation",
+        "Electrical coupling between cells"
+      ],
+      "answer": 3,
+      "explanation": "Current spreads cell to cell for coordinated contraction."
+    },
+    {
+      "question": "Single-unit smooth muscle is found in:",
+      "options": [
+        "Iris sphincter mainly as multiunit",
+        "Skeletal muscle",
+        "Gut wall",
+        "Cardiac Purkinje fibres"
+      ],
+      "answer": 2,
+      "explanation": "Gap-junction coupling produces coordinated peristalsis."
+    },
+    {
+      "question": "Beta-2 stimulation would most likely:",
+      "options": [
+        "Relax bronchial smooth muscle",
+        "Constrict bronchi",
+        "Slow the heart via M2",
+        "Constrict pupils"
+      ],
+      "answer": 0,
+      "explanation": "Beta-2 Gs signalling relaxes airway smooth muscle."
+    },
+    {
+      "question": "M3 stimulation would most likely:",
+      "options": [
+        "Dilate pupils",
+        "Increase heart rate",
+        "Increase gut motility and secretions",
+        "Relax detrusor"
+      ],
+      "answer": 2,
+      "explanation": "Parasympathetic M3 effects promote digestion and bladder emptying."
+    },
+    {
+      "question": "The knee-jerk reflex is an example of a:",
+      "options": [
+        "Polysynaptic withdrawal reflex",
+        "Monosynaptic stretch reflex",
+        "Autonomic reflex only",
+        "Conditioned reflex"
+      ],
+      "answer": 1,
+      "explanation": "Ia afferents directly excite alpha motor neurons."
+    },
+    {
+      "question": "Muscle spindles primarily detect:",
+      "options": [
+        "Tendon tension only",
+        "Blood pressure",
+        "Temperature",
+        "Muscle length and stretch velocity"
+      ],
+      "answer": 3,
+      "explanation": "Spindle firing drives the stretch reflex."
+    },
+    {
+      "question": "Golgi tendon organs primarily detect:",
+      "options": [
+        "Muscle length only",
+        "Muscle tension",
+        "Joint angle only",
+        "Light touch"
+      ],
+      "answer": 1,
+      "explanation": "Ib afferents inhibit the contracting muscle."
+    },
+    {
+      "question": "Flexor withdrawal from a painful stimulus is:",
+      "options": [
+        "Polysynaptic",
+        "Monosynaptic",
+        "Purely hormonal",
+        "Without interneurons"
+      ],
+      "answer": 0,
+      "explanation": "Interneurons coordinate flexion and crossed extension."
+    },
+    {
+      "question": "Gamma motor neurons function to:",
+      "options": [
+        "Contract extrafusal fibres directly",
+        "Inhibit all reflexes",
+        "Supply sweat glands",
+        "Maintain spindle sensitivity during contraction"
+      ],
+      "answer": 3,
+      "explanation": "They contract intrafusal fibres so spindles stay taut."
+    },
+    {
+      "question": "Brisk reflexes with clonus suggest:",
+      "options": [
+        "Lower motor neuron lesion",
+        "Myasthenia gravis",
+        "Upper motor neuron lesion",
+        "Peripheral neuropathy"
+      ],
+      "answer": 2,
+      "explanation": "Loss of descending inhibition exaggerates reflexes."
+    },
+    {
+      "question": "Absent reflexes with wasting suggest:",
+      "options": [
+        "Lower motor neuron lesion",
+        "Upper motor neuron lesion",
+        "Cerebellar lesion",
+        "Basal ganglia lesion"
+      ],
+      "answer": 0,
+      "explanation": "The reflex arc efferent limb is damaged."
+    },
+    {
+      "question": "The pupillary light reflex efferent limb is via:",
+      "options": [
+        "Sympathetic T1 fibres",
+        "Cranial nerve II motor fibres",
+        "Parasympathetic fibres in cranial nerve III",
+        "Vagus nerve"
+      ],
+      "answer": 2,
+      "explanation": "Light constricts the pupil via sphincter pupillae."
+    },
+    {
+      "question": "Raised arterial pressure via baroreceptors causes:",
+      "options": [
+        "Increased sympathetic outflow only",
+        "Increased vagal and decreased sympathetic outflow",
+        "No autonomic change",
+        "Increased renin immediately as sole response"
+      ],
+      "answer": 1,
+      "explanation": "This slows heart rate and reduces vasoconstriction."
+    },
+    {
+      "question": "Sympathetic preganglionic neurons arise from:",
+      "options": [
+        "S2-S4 only",
+        "Cranial nerves III, VII, IX, X",
+        "Cervical cord only",
+        "T1-L2 spinal cord"
+      ],
+      "answer": 3,
+      "explanation": "Sympathetic outflow is thoracolumbar."
+    },
+    {
+      "question": "Parasympathetic preganglionic fibres are generally:",
+      "options": [
+        "Short, with long postganglionic fibres",
+        "Long, with short postganglionic fibres",
+        "Absent",
+        "Myelinated postganglionic only"
+      ],
+      "answer": 1,
+      "explanation": "Ganglia lie near or in target organs."
+    },
+    {
+      "question": "All autonomic ganglia use which receptor?",
+      "options": [
+        "Nicotinic acetylcholine",
+        "Muscarinic M3",
+        "Beta-1",
+        "Alpha-1"
+      ],
+      "answer": 0,
+      "explanation": "Preganglionic acetylcholine activates ganglionic nicotinic receptors."
+    },
+    {
+      "question": "Alpha-1 activation causes:",
+      "options": [
+        "Bronchodilation",
+        "Bradycardia",
+        "Increased gut motility",
+        "Vasoconstriction and pupillary dilation"
+      ],
+      "answer": 3,
+      "explanation": "Alpha-1 Gq signalling contracts smooth muscle."
+    },
+    {
+      "question": "Beta-1 activation causes:",
+      "options": [
+        "Bronchoconstriction",
+        "Pupillary constriction",
+        "Increased heart rate and contractility",
+        "Decreased renin"
+      ],
+      "answer": 2,
+      "explanation": "Beta-1 Gs signalling acts on heart and juxtaglomerular cells."
+    },
+    {
+      "question": "Alpha-2 presynaptic activation:",
+      "options": [
+        "Inhibits noradrenaline release",
+        "Increases noradrenaline release",
+        "Opens nicotinic channels",
+        "Contracts detrusor"
+      ],
+      "answer": 0,
+      "explanation": "It provides negative feedback on sympathetic terminals."
+    },
+    {
+      "question": "M2 activation in the heart:",
+      "options": [
+        "Speeds AV conduction",
+        "Increases contractility strongly",
+        "Slows SA node and AV conduction",
+        "Dilates bronchi"
+      ],
+      "answer": 2,
+      "explanation": "Vagal M2 Gi signalling slows the heart."
+    },
+    {
+      "question": "The adrenal medulla secretes mainly:",
+      "options": [
+        "Acetylcholine into synapses",
+        "Adrenaline into the bloodstream",
+        "Insulin",
+        "Aldosterone"
+      ],
+      "answer": 1,
+      "explanation": "Chromaffin cells act like postganglionic sympathetic neurons."
+    },
+    {
+      "question": "Fight-or-flight responses include:",
+      "options": [
+        "Bradycardia and bronchoconstriction",
+        "Increased gut motility as main effect",
+        "Pupillary constriction",
+        "Bronchodilation, tachycardia and pupillary dilation"
+      ],
+      "answer": 3,
+      "explanation": "Sympathetic activation prepares for exertion."
+    },
+    {
+      "question": "Rest-and-digest responses include:",
+      "options": [
+        "Tachycardia and vasoconstriction",
+        "Increased gut motility and pupillary constriction",
+        "Bronchodilation as main effect",
+        "Piloerection"
+      ],
+      "answer": 1,
+      "explanation": "Parasympathetic activity favours digestion and conservation."
+    },
+    {
+      "question": "A phasic receptor is one that:",
+      "options": [
+        "Adapts rapidly to a maintained stimulus",
+        "Never adapts",
+        "Responds only to pain",
+        "Has no threshold"
+      ],
+      "answer": 0,
+      "explanation": "Pacinian corpuscles signal change and vibration."
+    },
+    {
+      "question": "Pacinian corpuscles are especially sensitive to:",
+      "options": [
+        "Light touch flutter only",
+        "Temperature",
+        "Muscle length",
+        "Vibration and deep pressure"
+      ],
+      "answer": 3,
+      "explanation": "Their layered capsule filters sustained pressure."
+    },
+    {
+      "question": "Fine touch and proprioception ascend in the:",
+      "options": [
+        "Spinothalamic tract",
+        "Corticospinal tract",
+        "Dorsal columns",
+        "Rubrospinal tract"
+      ],
+      "answer": 2,
+      "explanation": "They cross in the medulla before reaching thalamus."
+    },
+    {
+      "question": "Pain and temperature fibres cross the midline:",
+      "options": [
+        "Near their spinal segment",
+        "In the medulla only",
+        "In the thalamus",
+        "They never cross"
+      ],
+      "answer": 0,
+      "explanation": "Spinothalamic fibres decussate in the anterior white commissure."
+    },
+    {
+      "question": "Fast sharp pain is carried mainly by:",
+      "options": [
+        "C fibres",
+        "Ia fibres",
+        "A-delta fibres",
+        "B fibres"
+      ],
+      "answer": 2,
+      "explanation": "Myelinated A-delta fibres conduct rapidly."
+    },
+    {
+      "question": "Slow dull pain is carried mainly by:",
+      "options": [
+        "A-delta fibres",
+        "C fibres",
+        "Alpha motor fibres",
+        "Ia fibres"
+      ],
+      "answer": 1,
+      "explanation": "Unmyelinated C fibres conduct slowly."
+    },
+    {
+      "question": "Referred cardiac pain to the arm occurs because of:",
+      "options": [
+        "Damage to arm muscle",
+        "Sympathetic vasodilation only",
+        "Cortical blindness",
+        "Convergence of visceral and somatic afferents"
+      ],
+      "answer": 3,
+      "explanation": "Shared spinal neurons mislocalise visceral pain."
+    },
+    {
+      "question": "Gate control theory proposes touch fibres can:",
+      "options": [
+        "Increase nociceptor firing always",
+        "Inhibit pain transmission in the dorsal horn",
+        "Block thalamus",
+        "Destroy C fibres"
+      ],
+      "answer": 1,
+      "explanation": "Large-fibre input activates inhibitory interneurons."
+    },
+    {
+      "question": "Proprioception is provided mainly by:",
+      "options": [
+        "Muscle spindles, tendon organs and joint receptors",
+        "Rods and cones",
+        "Olfactory receptors",
+        "Taste buds"
+      ],
+      "answer": 0,
+      "explanation": "These signal position and movement."
+    },
+    {
+      "question": "In darkness, photoreceptors are relatively:",
+      "options": [
+        "Hyperpolarised",
+        "Silent with no transmitter release",
+        "Firing action potentials",
+        "Depolarised with Na+ channels open"
+      ],
+      "answer": 3,
+      "explanation": "The dark current keeps them depolarised and releasing glutamate."
+    },
+    {
+      "question": "Light causes photoreceptors to:",
+      "options": [
+        "Depolarise via Na+ influx",
+        "Fire faster action potentials",
+        "Hyperpolarise",
+        "Release more glutamate"
+      ],
+      "answer": 2,
+      "explanation": "cGMP falls and Na+ channels close."
+    },
+    {
+      "question": "Rods are most important for:",
+      "options": [
+        "Dim-light vision",
+        "Colour vision",
+        "High-acuity foveal vision",
+        "Accommodation"
+      ],
+      "answer": 0,
+      "explanation": "Rods are sensitive but do not give colour."
+    },
+    {
+      "question": "Cones are concentrated in the:",
+      "options": [
+        "Optic disc",
+        "Peripheral retina only",
+        "Fovea",
+        "Ciliary body"
+      ],
+      "answer": 2,
+      "explanation": "Foveal cones give sharp colour vision."
+    },
+    {
+      "question": "Nasal retinal fibres cross at the:",
+      "options": [
+        "Lateral geniculate nucleus",
+        "Optic chiasm",
+        "Optic disc",
+        "Superior colliculus only"
+      ],
+      "answer": 1,
+      "explanation": "Crossing gives each hemisphere the opposite visual field."
+    },
+    {
+      "question": "Accommodation for near objects requires:",
+      "options": [
+        "Ciliary relaxation and flatter lens",
+        "Pupillary dilation only",
+        "Zonules tightening",
+        "Ciliary contraction and a rounder lens"
+      ],
+      "answer": 3,
+      "explanation": "Reduced zonular tension lets the lens thicken."
+    },
+    {
+      "question": "The blind spot corresponds to the:",
+      "options": [
+        "Fovea",
+        "Optic disc with no photoreceptors",
+        "Macula",
+        "Ora serrata"
+      ],
+      "answer": 1,
+      "explanation": "Axons exit there, leaving no rods or cones."
+    },
+    {
+      "question": "Hair cell depolarisation in the cochlea is driven by influx of:",
+      "options": [
+        "K+ from endolymph",
+        "Na+ from perilymph only",
+        "Cl- from endolymph",
+        "Ca2+ efflux"
+      ],
+      "answer": 0,
+      "explanation": "Endolymph is K+-rich and electrically positive."
+    },
+    {
+      "question": "High-frequency sounds maximally vibrate the basilar membrane at its:",
+      "options": [
+        "Apex",
+        "Middle only",
+        "Helicotrema",
+        "Base near the oval window"
+      ],
+      "answer": 3,
+      "explanation": "Tonotopy maps high frequencies basally."
+    },
+    {
+      "question": "Middle ear ossicles mainly:",
+      "options": [
+        "Amplify by generating action potentials",
+        "Produce endolymph",
+        "Match impedance between air and cochlear fluid",
+        "Detect rotation"
+      ],
+      "answer": 2,
+      "explanation": "They concentrate force onto the oval window."
+    },
+    {
+      "question": "Cerebellar damage typically causes:",
+      "options": [
+        "Ataxia and intention tremor",
+        "Resting tremor and rigidity",
+        "Flaccid paralysis",
+        "Loss of pain sensation"
+      ],
+      "answer": 0,
+      "explanation": "Coordination and error correction are impaired."
+    },
+    {
+      "question": "Parkinson disease motor features arise from loss of:",
+      "options": [
+        "Cerebellar Purkinje cells",
+        "Alpha motor neurons",
+        "Dopaminergic nigrostriatal neurons",
+        "Cortical visual neurons"
+      ],
+      "answer": 2,
+      "explanation": "Basal ganglia movement facilitation falls."
+    },
+    {
+      "question": "Huntington disease primarily involves degeneration of:",
+      "options": [
+        "Substantia nigra dopamine cells only",
+        "Striatal neurons",
+        "Muscle spindles",
+        "Retinal rods"
+      ],
+      "answer": 1,
+      "explanation": "Striatal loss causes chorea and cognitive decline."
+    },
+    {
+      "question": "Primary motor cortex lies in the:",
+      "options": [
+        "Postcentral gyrus",
+        "Occipital lobe",
+        "Temporal lobe",
+        "Precentral gyrus"
+      ],
+      "answer": 3,
+      "explanation": "It gives rise to much of the corticospinal tract."
+    },
+    {
+      "question": "Primary somatosensory cortex lies in the:",
+      "options": [
+        "Precentral gyrus",
+        "Postcentral gyrus",
+        "Insula only",
+        "Cerebellum"
+      ],
+      "answer": 1,
+      "explanation": "It receives thalamic touch and proprioception input."
+    },
+    {
+      "question": "Broca area damage mainly impairs:",
+      "options": [
+        "Speech production",
+        "Language comprehension",
+        "Vision",
+        "Balance"
+      ],
+      "answer": 0,
+      "explanation": "Speech becomes effortful and non-fluent."
+    },
+    {
+      "question": "Wernicke area damage mainly impairs:",
+      "options": [
+        "Speech production only",
+        "Hearing of pure tones",
+        "Muscle strength",
+        "Language comprehension"
+      ],
+      "answer": 3,
+      "explanation": "Speech may be fluent but meaningless."
+    },
+    {
+      "question": "REM sleep is characterised by:",
+      "options": [
+        "Slow waves and no eye movements",
+        "Highest muscle tone",
+        "Muscle atonia, rapid eye movements and vivid dreams",
+        "Absence of brain activity"
+      ],
+      "answer": 2,
+      "explanation": "The brain is active while skeletal muscles are paralysed."
+    },
+    {
+      "question": "Deep slow-wave sleep is part of:",
+      "options": [
+        "NREM sleep",
+        "REM sleep",
+        "Wakefulness",
+        "Only infancy"
+      ],
+      "answer": 0,
+      "explanation": "NREM stages progress to slow-wave sleep."
+    },
+    {
+      "question": "A typical sleep cycle lasts about:",
+      "options": [
+        "10 minutes",
+        "8 hours",
+        "90 minutes",
+        "24 hours"
+      ],
+      "answer": 2,
+      "explanation": "NREM-REM cycles repeat through the night."
+    },
+    {
+      "question": "The main circadian pacemaker is the:",
+      "options": [
+        "Basal ganglia",
+        "Suprachiasmatic nucleus",
+        "Cerebellum",
+        "Medulla only"
+      ],
+      "answer": 1,
+      "explanation": "It receives retinal light input and sets daily rhythms."
+    },
+    {
+      "question": "Prefrontal cortex is especially important for:",
+      "options": [
+        "Primary visual processing",
+        "Reflex withdrawal",
+        "Hearing pure tones",
+        "Planning, decision-making and working memory"
+      ],
+      "answer": 3,
+      "explanation": "It supports executive function and goal-directed behaviour."
+    }
+  ]
+}

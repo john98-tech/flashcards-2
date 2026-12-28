@@ -102,6 +102,11 @@ export function HomeHub({ groups, hasPaid }: Props) {
         <HubQuizCard />
       </div>
 
+      <div className="flex flex-wrap justify-center gap-3" dir="rtl">
+        <Link href="/bank/flashcards" className="rounded-full bg-primary px-5 py-2 text-sm font-semibold text-primary-foreground transition-opacity hover:opacity-85">1000 فلاش كارد</Link>
+        <Link href="/quiz" className="rounded-full border bg-card px-5 py-2 text-sm font-semibold transition-colors hover:border-primary/40">1000 سؤال MCQ</Link>
+      </div>
+
       {/* Live stats */}
       <div className="grid grid-cols-3 gap-3 text-center" dir="rtl">
         <div className="rounded-2xl border bg-card p-4">
@@ -158,8 +163,8 @@ export function HomeHub({ groups, hasPaid }: Props) {
             <span className="grid size-11 place-items-center rounded-xl border border-primary/30 bg-primary/10 text-primary">
               <Trophy className="size-5" aria-hidden />
             </span>
-            <span className="font-bold">تحدي الأسئلة</span>
-            <span className="text-sm leading-relaxed text-muted-foreground">مباريات لايف وتحدي بالنقاط وملك القمة — وجوائز شهرية من الإعلانات.</span>
+            <span className="font-bold">أسئلة MCQ</span>
+            <span className="text-sm leading-relaxed text-muted-foreground">1000 سؤال اختيار من متعدد بنفس طريقة الفلاش كاردس.</span>
           </Link>
           <Link
             href="/active-recall"
@@ -181,7 +186,7 @@ export function HomeHub({ groups, hasPaid }: Props) {
           {[
             { icon: FolderOpen, title: '1. اختار المادة', desc: 'اختار المادة والمجموعة اللي عايز تراجعها من الكروت.' },
             { icon: Layers, title: '2. ذاكر بالكروت', desc: 'راجع الجمل وسمّع الكلمات الفاضية لحد ما تتقنها.' },
-            { icon: Trophy, title: '3. اختبر نفسك', desc: 'ادخل تحدي الأسئلة واكسب نقاط ونافس زمايلك.' },
+            { icon: Trophy, title: '3. اختبر نفسك', desc: 'ادخل أسئلة MCQ واكسب نقاط ونافس زمايلك.' },
           ].map((step) => (
             <div key={step.title} className="flex flex-col items-center gap-2 rounded-2xl border bg-card p-5 text-center">
               <span className="grid size-11 place-items-center rounded-full bg-primary text-primary-foreground">
@@ -236,10 +241,10 @@ function HubQuizCard() {
     >
       <span className="hub-card-glow" aria-hidden />
       <span className="hub-icon"><Trophy className="size-8" aria-hidden /></span>
-      <span className="hub-card-title" dir="rtl">تحدي الأسئلة</span>
-      <span className="hub-card-desc" dir="rtl">مباريات لايف وتحدي بالنقاط وملك القمة — اختبر نفسك قدام زمايلك واكسب نقاط.</span>
+      <span className="hub-card-title" dir="rtl">أسئلة MCQ</span>
+      <span className="hub-card-desc" dir="rtl">1000 سؤال MCQ بنفس ستايل الكروت وزرايرها.</span>
       <span className="hub-cta" dir="rtl">
-        ادخل التحدي
+        ابدأ الأسئلة
         <ArrowRight className="size-4 rotate-180" aria-hidden />
       </span>
     </a>
